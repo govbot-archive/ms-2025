@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB345",
+  "title": "Mississippi Secure Choice Savings Program; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Business and Commerce"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb345"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Paden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Paden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0345IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0345IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0345IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Paden.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0345.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE MISSISSIPPI SECURE CHOICE SAVINGS PROGRAM, WHICH IS A RETIREMENT SAVINGS PROGRAM SPONSORED BY THE STATE OF MISSISSIPPI FOR CERTAIN EMPLOYERS WHO DO NOT ALREADY OFFER A RETIREMENT PLAN, IN THE FORM OF AN AUTOMATIC ENROLLMENT PAYROLL DEDUCTION INDIVIDUAL RETIREMENT ACCOUNT (IRA), FOR THE PURPOSE OF PROMOTING GREATER RETIREMENT SAVINGS FOR PRIVATE-SECTOR EMPLOYEES IN A CONVENIENT, LOW-COST AND PORTABLE MANNER; TO CREATE THE MISSISSIPPI SECURE CHOICE SAVINGS PROGRAM FUND, WHICH WILL CONSIST OF MONIES RECEIVED FROM ENROLLEES AND PARTICIPATING EMPLOYERS THROUGH AUTOMATIC PAYROLL DEDUCTIONS; TO CREATE THE MISSISSIPPI SECURE CHOICE ADMINISTRATIVE FUND TO PAY FOR THE ADMINISTRATIVE EXPENSES OF THE BOARD; TO CREATE THE MISSISSIPPI SECURE CHOICE SAVINGS BOARD, PROVIDE FOR THE MEMBERSHIP OF THE BOARD AND PRESCRIBE THE DUTIES OF THE BOARD; TO REQUIRE THE BOARD TO ENGAGE INVESTMENT MANAGERS TO INVEST THE PROGRAM FUND; TO REQUIRE THE BOARD TO ESTABLISH INVESTMENT OPTIONS FOR ENROLLEES; TO REQUIRE THE BOARD TO DESIGN AND PROVIDE TO ALL EMPLOYERS AN EMPLOYER INFORMATION PACKET AND AN EMPLOYEE INFORMATION PACKET; TO PROVIDE THAT THE PROGRAM WILL BE IMPLEMENTED AND ENROLLMENT OF EMPLOYEES WILL BEGIN IN 2027, AND REQUIRE THAT ALL EMPLOYEES BE ENROLLED AFTER DECEMBER 31, 2029; TO PROVIDE THAT THE STATE HAS NO DUTY OR LIABILITY TO ANY PARTY FOR THE PAYMENT OF ANY RETIREMENT SAVINGS BENEFITS ACCRUED BY ANY INDIVIDUAL UNDER THE PROGRAM; TO REQUIRE ANNUAL REPORTS BY THE BOARD AND AUDITS OF THE PROGRAM; TO PROVIDE FOR PENALTIES ON EMPLOYERS WHO FAIL TO COMPLY WITH THE REQUIREMENTS OF THIS ACT; TO PROVIDE THAT THE DEPARTMENT OF REVENUE WILL ENFORCE THE COLLECTIONS OF THE PENALTIES; TO AUTHORIZE THE BOARD TO ADOPT ANY RULES AS NECESSARY TO IMPLEMENT THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

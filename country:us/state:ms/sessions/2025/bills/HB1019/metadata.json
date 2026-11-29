@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1019",
+  "title": "Land banks; authorize counties and municipalities to create to convert certain property to productive use.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "County Affairs",
+    "Municipalities"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1019"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To County Affairs;Municipalities",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Banks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Banks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1000-1099/HB1019IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1019IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1019IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Banks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1019.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"LAND BANK ACT\" TO FACILITATE THE CONVERSION OF VACANT, ABANDONED OR LAND STRUCK OFF TO THE STATE PROPERTY INTO PRODUCTIVE USE; TO AUTHORIZE THE CREATION OF MUNICIPAL AND COUNTY LAND BANK AUTHORITIES AND TO AUTHORIZE COUNTIES AND MUNICIPALITIES TO CREATE JOINT LAND BANK AUTHORITIES; TO PROVIDE THE POWERS AND DUTIES OF SUCH AUTHORITIES; TO AUTHORIZE SUCH AUTHORITIES TO ACQUIRE AND DISPOSE OF PROPERTY; TO PROVIDE AN EXPEDITED PROCEDURE TO CONFIRM AND QUIET TITLE TO PROPERTY ACQUIRED BY SUCH AUTHORITIES; TO AUTHORIZE AUTHORITIES CREATED UNDER THIS ACT TO ENTER INTO INTERGOVERNMENTAL AGREEMENTS FOR CERTAIN PURPOSES; TO AUTHORIZE COUNTIES AND MUNICIPALITIES TO CREATE LOCAL LAND BANK AUTHORITIES TO BORROW MONEY AND ISSUE BONDS AND NOTES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2048",
+  "title": "Safeguarding Teens from Out-of-State Procedures Act; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2048"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McLendon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McLendon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2001-2099/SB2048IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2048IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2048IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/McLendon.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2048.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE SAFEGUARDING TEENS FROM OUT-OF-STATE PROCEDURES ACT; TO STATE LEGISLATIVE FINDINGS; TO DEFINE TERMS; TO CRIMINALIZE THE PROCUREMENT OF AN ABORTION FOR A MINOR GIRL, OBTAINING OF AN ABORTION-INDUCING DRUG OR THE AIDING OR ABETTING THE MINOR GIRL IN DOING SO BY HARBORING OR TRANSPORTING THE GIRL WITHIN THIS STATE; TO PROVIDE THAT SUCH A CRIME SHALL BE A FELONY; TO PROVIDE CRIMINAL PENALTIES; TO PROVIDE AN AFFIRMATIVE OFFENSE; TO CREATE A PRIVATE CAUSE OF ACTION; TO PROVIDE FOR SEVERABILITY OF THE ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

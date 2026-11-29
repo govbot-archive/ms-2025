@@ -1,0 +1,302 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2606",
+  "title": "Educational Facilities Revolving Loan Fund Program; provide for DFA to receive payments on approved loans from.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations",
+    "Appropriations A",
+    "Appropriations E"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2606"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Appropriations",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Referred To Appropriations E;Appropriations A",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "DR - TSDPAA: A4 To AP",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "DR - TSDPAA: AP To A4",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Returned For Concurrence",
+      "date": "2025-03-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Decline to Concur/Invite Conf",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Conferees Named Hopson,DeBar,Butler",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Conferees Named Read,Cockerham,Roberson",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Conference",
+      "date": "2025-03-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "DeBar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeBar\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sparks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sparks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2606PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2606PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2606IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2606IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment Report for Senate Bill No. 2606",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/Amendment_Report_for_SB2606.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/Amendment_Report_for_SB2606.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/SB2606_H_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/SB2606_H_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2606PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/DeBar.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Sparks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2606.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE THE DEPARTMENT OF FINANCE AND ADMINISTRATION TO RECEIVE REPAYMENTS ON APPROVED LOANS FROM THE EDUCATIONAL FACILITIES REVOLVING LOAN FUND PROGRAM; TO DIRECT THE DEPARTMENT OF EDUCATION TO PROVIDE THE DEPARTMENT OF FINANCE AND ADMINISTRATION WITH ALL EDUCATIONAL FACILITIES REVOLVING LOAN FUND PROGRAM TERMS OF REPAYMENT AND BALANCES OWED FROM SCHOOL DISTRICTS; TO DIRECT THE DEPARTMENT OF FINANCE AND ADMINISTRATION TO DEPOSIT THOSE REPAYMENTS INTO THE EDUCATION ENHANCEMENT FUND; TO PROVIDE THAT, IF A SCHOOL DISTRICT IS IN ARREARS ON LOAN REPAYMENTS, THE DEPARTMENT OF EDUCATION SHALL REMIT THE AMOUNT OWED TO THE DEPARTMENT OF FINANCE AND ADMINISTRATION AND SHALL WITHHOLD THAT AMOUNT FROM FUTURE PAYMENTS OF TOTAL FUNDING FORMULA FUNDS TO THE SCHOOL DISTRICT; TO DIRECT THE STATE TREASURER, IN CONJUNCTION WITH THE STATE FISCAL OFFICER, TO TRANSFER TO THE EDUCATION ENHANCEMENT FUND ALL REMAINING FUNDS IN THE EDUCATIONAL FACILITIES REVOLVING LOAN FUND; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

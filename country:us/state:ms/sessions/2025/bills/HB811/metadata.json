@@ -1,0 +1,413 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB811",
+  "title": "Candidate qualifications; revise process for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections",
+    "Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb811"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Elections",
+      "date": "2025-02-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Returned For Concurrence",
+      "date": "2025-03-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Decline to Concur/Invite Conf",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conferees Named Sanford,Tullos,Yates",
+      "date": "2025-03-25T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conferees Named England,Blackwell,Fillingane",
+      "date": "2025-03-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Filed",
+      "date": "2025-03-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Filed",
+      "date": "2025-03-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Adopted",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered (Summers, Sanford, Tullos)",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Adopted",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Tabled",
+      "date": "2025-04-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Tabled",
+      "date": "2025-04-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-04-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-04-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Approved by Governor",
+      "date": "2025-04-23T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Felsher",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Felsher\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Yates",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yates\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0811SG.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0811SG.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0811IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0811IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed the lower",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0811PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0811PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment Report for House Bill No.  811",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/Amendment_Report_for_HB0811.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/Amendment_Report_for_HB0811.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB0811_S_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB0811_S_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Amendment No 1 to Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB0811_S_Amend_01_to_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB0811_S_Amend_01_to_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0811SG.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Felsher.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Yates.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0811.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-299, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT IN ORDER TO QUALIFY TO RUN FOR OFFICE, A CANDIDATE MUST SUBMIT, ALONG WITH THE QUALIFICATION FEES, A FORM PRESCRIBED BY THE SECRETARY OF STATE, AND A WRITTEN STATEMENT; TO REQUIRE EXECUTIVE COMMITTEES TO TRANSMIT ANY WRITTEN STATEMENTS AND REQUIRED DOCUMENTS AND ACCOMPANYING FEES TO THE SECRETARY OF STATE BY 6:00 P.M. ON THE DATE OF THE QUALIFYING DEADLINE; TO PROVIDE A TIMELINE FOR AN EXECUTIVE COMMITTEE OR THE SECRETARY OF STATE, WHICHEVER IS APPLICABLE, TO DETERMINE WHETHER A CANDIDATE MEETS THE QUALIFICATIONS TO HOLD THE OFFICE HE OR SHE SEEKS; TO PROVIDE THAT ONCE AN EXECUTIVE COMMITTEE HAS DETERMINED WHETHER A CANDIDATE IS QUALIFIED TO HOLD THE OFFICE HE OR SHE SEEKS, THE SECRETARY OF THE EXECUTIVE COMMITTEE SHALL TRANSMIT A LIST OF ALL OF THOSE CANDIDATES AND HOW THE EXECUTIVE COMMITTEE RULED ON THEIR QUALIFICATIONS TO THE SECRETARY OF STATE FOR REVIEW; TO PROVIDE THE SECRETARY OF STATE A TIMELINE TO DETERMINE IF THE CANDIDATES WERE PROPERLY QUALIFIED OR DISQUALIFIED; TO PROVIDE THAT IF THE SECRETARY OF STATE DISAGREES WITH A DECISION MADE BY AN EXECUTIVE COMMITTEE, THE SECRETARY OF STATE SHALL NOTIFY THE EXECUTIVE COMMITTEE AND CANDIDATE AND GIVE THE EXECUTIVE COMMITTEE AND CANDIDATE TEN DAYS TO APPEAL THAT DETERMINATION; TO PROVIDE THE SECRETARY OF STATE TEN DAYS TO CONSIDER THE APPEAL OF THE EXECUTIVE COMMITTEE OR CANDIDATE; TO PROVIDE THAT IF THE SECRETARY OF STATE UPHOLDS HIS OR HER DETERMINATION, THE CANDIDATE MAY APPEAL THAT DETERMINATION; TO PROVIDE THAT IF A CANDIDATE HAS VOTED IN ANY ELECTION OUTSIDE OF THE JURISDICTION IN WHICH HE OR SHE SEEKS TO REPRESENT DURING THE PERIOD IN WHICH THE CANDIDATE IS REQUIRED TO HAVE RESIDED WITHIN THE JURISDICTION, THE NAME OF SUCH CANDIDATE SHALL NOT APPEAR ON THE BALLOT; TO PROVIDE AN EXCEPTION TO THE CANDIDATE RESIDENCY REQUIREMENT WHEN REDISTRICTING HAS CHANGED A CANDIDATES JURISDICTION AND WOULD OTHERWISE MAKE HIM OR HER INELIGIBLE TO RUN AS A CANDIDATE IN THE JURISDICTION WHERE HE OR SHE CURRENTLY RESIDES; TO AMEND SECTION 23-15-961, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTION; TO AMEND SECTION 23-15-359, MISSISSIPPI CODE OF 1972, TO PROVIDE THE PROCESS FOR THAT JUDICIAL REVIEW; TO PROVIDE THAT A CANDIDATE AGGRIEVED BY THE DECISION OF THE APPROPRIATE ELECTION COMMISSION MAY FILE A PETITION FOR JUDICIAL REVIEW TO THE CIRCUIT COURT OF THE COUNTY IN WHICH THE ELECTION COMMISSION WHOSE DECISION IS BEING REVIEWED SITS; TO AMEND SECTION 23-15-1093, MISSISSIPPI CODE OF 1972, TO CHANGE THE DEADLINE TO QUALIFY TO RUN FOR PRESIDENT FROM JANUARY 1 THROUGH JANUARY 15 TO NOVEMBER 15 THROUGH DECEMBER 15; TO BRING FORWARD SECTIONS 23-15-963, 23-15-1085 AND 23-15-1089, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

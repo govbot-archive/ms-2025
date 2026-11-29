@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1475",
+  "title": "Sheriffs who house state offenders; authorize to establish work program with Dept. of Transportation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations C",
+    "Corrections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1475"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Corrections;Appropriations C",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: CN To A2",
+      "date": "2025-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Currie",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Currie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nelson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nelson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1475IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1475IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1475IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Currie.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Nelson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1475.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE THE SHERIFFS OF COUNTY REGIONAL CORRECTIONAL FACILITIES AND COUNTY JAILS THAT HOUSE STATE INMATES, TO ESTABLISH A WORK PROGRAM WITH THE MISSISSIPPI DEPARTMENT OF TRANSPORTATION WHERE INMATES WORK FOR THE DEPARTMENT; TO REQUIRE THE DEPARTMENT OF CORRECTIONS TO PAY A DAILY PER DIEM OF $34.00 TO THE CORRECTIONAL FACILITIES THAT HAVE INMATES THAT WORK FOR THE DEPARTMENT OF TRANSPORTATION; TO AMEND SECTION 47-5-933, MISSISSIPPI CODE OF 1972, TO INCREASE FROM $32.71 TO $34.00 THE CONTRACT RATE THAT THE DEPARTMENT OF CORRECTIONS MAY PAY REGIONALS FOR THE HOUSING OF STATE INMATES; TO PROVIDE THAT ALL REGIONAL CORRECTIONAL FACILITIES AND ALL COUNTY JAILS THAT HOUSE STATE OFFENDERS SHALL RECEIVE A DAILY PER DIEM OF $34.00 PER DAY FROM THE DEPARTMENT OF CORRECTIONS; TO AMEND SECTIONS 47-5-901 AND 47-5-909, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTION; TO AMEND SECTION 65-1-8, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE DEPARTMENT OF TRANSPORTATION TO ENTER INTO A CERTAIN AGREEMENT WITH SHERIFFS FOR A CERTAIN WORK PROGRAM THAT UTILIZES STATE INMATES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

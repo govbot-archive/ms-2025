@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB730",
+  "title": "Retirement; PERS members convicted of job-related felonies shall be terminated from system.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb730"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B;Appropriations A",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rushing",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rushing\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0730IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0730IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0730IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Rushing.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0730.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 25-11-105, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A MEMBER OF THE PUBLIC EMPLOYEES' RETIREMENT SYSTEM SHALL BE TERMINATED FROM MEMBERSHIP IN THE SYSTEM IF THE MEMBER IS CONVICTED OF OR PLEADS GUILTY OR NOLO CONTENDERE TO A FELONY THAT IS RELATED TO OR IN CONNECTION WITH THE MEMBER'S EMPLOYMENT IN THE STATE SERVICE AND WHICH IS COMMITTED ON OR AFTER JULY 1, 2025; TO AMEND SECTION 25-11-111, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A MEMBER WHO IS CHARGED WITH SUCH CRIME WHO RETIRES AND RECEIVES A RETIREMENT ALLOWANCE AFTER BEING CHARGED WITH THE CRIME SHALL CONTINUE TO RECEIVE THE RETIREMENT ALLOWANCE UNTIL SUCH TIME AS THE MEMBER IS CONVICTED OF OR PLEADS GUILTY OR NOLO CONTENDERE TO THE CRIME, AT WHICH TIME THE MEMBER'S RETIREMENT ALLOWANCE SHALL BE TERMINATED; TO AMEND SECTION 25-11-117, MISSISSIPPI CODE OF 1972, TO PROVIDE FOR THE REFUND WITHOUT INTEREST OF THE ACCUMULATED CONTRIBUTIONS OF A MEMBER WHO IS CONVICTED OF SUCH CRIME; TO AMEND SECTIONS 25-15-3 AND 25-15-13, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT AN ACTIVE MEMBER OF THE SYSTEM WHO IS PARTICIPATING IN THE STATE AND SCHOOL EMPLOYEES LIFE AND HEALTH INSURANCE PLAN, AND WHO OTHERWISE WOULD BE ELIGIBLE TO RECEIVE A RETIREMENT ALLOWANCE BUT IS TERMINATED FROM MEMBERSHIP IN THE SYSTEM BECAUSE OF THE MEMBER'S CONVICTION OF OR PLEA OF GUILTY OR NOLO CONTENDERE TO SUCH CRIME, IS ELIGIBLE TO CONTINUE TO PARTICIPATE IN THE PLAN UNDER THE SAME CONDITIONS AND COVERAGES FOR RETIRED EMPLOYEES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB528",
+  "title": "Automated license plate recognition systems; prohibit use of in the state subject to certain exceptions.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb528"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Massengill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Massengill\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0528IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0528IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0528IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Massengill.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0528.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 17-25-19, MISSISSIPPI CODE OF 1972, TO PROHIBIT THE USE OF AUTOMATED RECORDING EQUIPMENT OR AUTOMATED LICENSE PLATE RECOGNITION SYSTEMS FOR THE PURPOSE OF ENFORCING COMPLIANCE WITH TRAFFIC SIGNALS, TRAFFIC SPEEDS OR OTHER TRAFFIC LAWS, RULES OR REGULATIONS, INCLUDING MOTOR VEHICLE LIABILITY RESPONSIBILITY, ON THE PUBLIC ROADWAY WITHIN THIS STATE; TO PROVIDE THAT ENFORCEMENT OF TRAFFIC LAWS OF THE STATE SHALL ONLY BE EFFECTUATED BY SWORN LAW ENFORCEMENT OFFICERS ACTING WITHIN THE SCOPE OF HIS OR HER EMPLOYMENT WITH A LOCAL LAW ENFORCEMENT AGENCY; TO REQUIRE LOCAL JURISDICTIONS USING AUTOMATED RECORDING EQUIPMENT OR AUTOMATED LICENSE PLATE RECOGNITION SYSTEMS TO REMOVE THE EQUIPMENT OR SYSTEM BEFORE JULY 1, 2025; TO PROVIDE FOR AN EXCEPTION TO THE USE OF AUTOMATED LICENSE PLATE RECOGNITION SYSTEMS BY LOCAL LAW ENFORCEMENT AGENCIES, AND THE CONDITIONS AND PURPOSE FOR WHICH THEY MAY BE USED; TO PERMIT COUNTY AND MUNICIPAL GOVERNING AUTHORITIES TO ADOPT, ENACT OR ENFORCE ANY ORDINANCE AUTHORIZING THE USE OF MOBILE AUTOMATED LICENSE PLATE RECOGNITION SYSTEMS MOUNTED ON A LAW ENFORCEMENT VEHICLE AND WHICH ARE WHOLLY OWNED AND OPERATED BY THE LAW ENFORCEMENT AGENCY FOR OFFICIAL LAW ENFORCEMENT PURPOSES; TO PROVIDE THAT A POSITIVE MATCH BY AN AUTOMATED LICENSE PLATE RECOGNITION SYSTEM ALONE DOES NOT CONSTITUTE REASONABLE SUSPICION, WHICH AMOUNTS TO PROBABLE CAUSE, AS GROUNDS FOR A LAW ENFORCEMENT OFFICER TO STOP A VEHICLE; TO REQUIRE LAW ENFORCEMENT AGENCIES TO UPDATE THE SYSTEM EVERY 24 HOURS IF AN UPDATE IS AVAILABLE OR AS SOON AS PRACTICABLE AFTER AN UPDATE BECOMES AVAILABLE; TO DEFINE CERTAIN TERMS FOR PURPOSES OF CLARIFYING ANY AMBIGUITIES IN INTERPRETATION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

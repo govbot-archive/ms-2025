@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB912",
+  "title": "Arson; revise penalties when the owner commits.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb912"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sanford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sanford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0912IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0912IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0912IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Sanford.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0912.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 97-17-1 AND 97-17-5, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT FIRST AND SECOND DEGREE ARSON ONLY INCLUDE BURNING THE PROPERTY OF ANOTHER PERSON; TO AMEND SECTION 97-17-7, MISSISSIPPI CODE OF 1972, TO REVISE THE ELEMENTS OF THIRD DEGREE ARSON TO INCLUDE THE BURNING OF A BUILDING OR STRUCTURE BY THE OWNER OR AN AGENT OF THE OWNER; TO BRING FORWARD SECTION 97-17-3, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR ARSON OF A CHURCH OR RELIGIOUS BUILDING, FOR PURPOSES OF AMENDMENT; TO AMEND SECTION 97-17-4, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR FORFEITURE OF PROPERTY USED IN COMMISSION OF ARSON; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

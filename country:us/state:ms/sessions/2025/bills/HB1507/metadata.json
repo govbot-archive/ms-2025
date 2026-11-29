@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1507",
+  "title": "TVA Service Area Utilities Grant Program; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1507"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lancaster",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lancaster\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1507IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1507IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1507IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Lancaster.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1507.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE TENNESSEE VALLEY AUTHORITY (TVA) SERVICE AREA UTILITIES GRANT FUND AS A SPECIAL FUND IN THE STATE TREASURY; TO DIRECT THE OFFICE OF ENERGY AT THE MISSISSIPPI DEVELOPMENT AUTHORITY (MDA) TO ESTABLISH THE TVA SERVICE AREA UTILITIES GRANT PROGRAM TO PROVIDE GRANTS TO LOCAL UTILITIES SERVICE PROVIDERS IN THE TVA SERVICE AREA IN MISSISSIPPI; TO PROVIDE THAT ELIGIBLE ENTITIES SHALL APPLY TO MDA'S OFFICE OF ENERGY FOR GRANT FUNDING; TO PROVIDE FOR THE DISTRIBUTION OF $25,000,000.00 IN THE SPECIAL FUND DERIVED FROM THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS UNDER THIS ACT; TO PROVIDE FOR THE DISTRIBUTION OF FUTURE MONIES IN EXCESS OF THE FIRST $25,000,000.00 AS DETERMINED BY THE MDA; TO PROVIDE THAT NO MONIES MAY BE PROVIDED TO THE OKOLONA ELECTRIC DEPARTMENT, UNLESS IT SIGNS AN AGREEMENT COMMITTING TO SPENDING FROM OTHER SOURCES AN AMOUNT EQUAL TO HALF THE STATE GRANT TO IMPROVE DISTRIBUTION LINES OUTSIDE THE CITY OF OKOLONA; TO DIRECT THE MDA TO DECLARE BY RESOLUTION, AS SOON AS PRACTICABLE, THE NECESSITY FOR ISSUANCE OF STATE GENERAL OBLIGATION BONDS IN THE AMOUNT OF $25,000,000.00 FOR THE TVA SERVICE AREA UTILITIES GRANT FUND; TO AUTHORIZE THE MDA TO PROMULGATE RULES AND REGULATIONS TO IMPLEMENT THIS ACT; TO DIRECT THE MDA TO FILE AN ANNUAL REPORT WITH THE GOVERNOR AND THE LEGISLATURE DESCRIBING ALL ASSISTANCE PROVIDED UNDER THIS ACT; TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS IN THE AMOUNT OF $25,000,000.00 TO PROVIDE MONIES FOR THE TVA SERVICE AREA UTILITIES GRANT FUND; TO AMEND SECTION 27-37-301, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT, OF THE PAYMENTS TO BE RECEIVED BY THE STATE OF MISSISSIPPI AND ITS COUNTIES FROM THE TENNESSEE VALLEY AUTHORITY IN LIEU OF TAXES UNDER THE TENNESSEE VALLEY AUTHORITY ACT OF 1933, AFTER THE PRINCIPAL, REDEMPTION PREMIUM AND INTEREST ON THE GENERAL OBLIGATION BONDS ISSUED UNDER SECTION 65-26-15 HAVE BEEN PAID IN FULL, THE 10% THAT HAS BEEN PAID INTO THE STATE GENERAL FUND SHALL HEREAFTER BE PAID INTO THE TVA SERVICE AREA UTILITIES GRANT FUND CREATED IN THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

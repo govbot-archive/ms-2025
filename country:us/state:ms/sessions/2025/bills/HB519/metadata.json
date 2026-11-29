@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB519",
+  "title": "Highway privilege tax on buses and carriers of property; authorize distribution to cities and towns for roads and bridges.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Transportation",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb519"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Transportation;Ways and Means",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0519IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0519IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0519IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scott.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0519.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-19-11, MISSISSIPPI CODE OF 1972, TO ALLOW A COUNTY, IN THE DISCRETION OF THE BOARD OF SUPERVISORS, TO DISTRIBUTE A PORTION OF THE PROCEEDS OF THE HIGHWAY PRIVILEGE TAX ON BUSES AND CARRIERS OF PROPERTY AUTHORIZED TO BE SPENT ON ROAD AND BRIDGE CONSTRUCTION TO ANY CITY OR TOWN WITHIN THE COUNTY FOR ROAD OR BRIDGE CONSTRUCTION, IMPROVEMENT OR REPAIR WITHIN THAT CITY OR TOWN; TO AUTHORIZE THE BOARD OF SUPERVISORS TO DESIGNATE, AS A CONDITION OF SUCH DISCRETIONARY DISTRIBUTION, PARTICULAR ROAD OR BRIDGE PROJECTS ON WHICH THE CITY OR TOWN MAY SPEND THE DISTRIBUTION OR ANY SPECIFIED AMOUNTS THEREOF; TO BRING FORWARD SECTION 27-39-303, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

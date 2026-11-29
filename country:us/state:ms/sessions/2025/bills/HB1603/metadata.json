@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1603",
+  "title": "Polygraph law; revise to authorize use of computer voice stress analyzer examination as option to standard polygraph.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1603"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B;Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hobgood-Wilkes",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hobgood-Wilkes\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1603IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1603IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1603IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hobgood-Wilkes.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1603.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 73-29-1, 73-29-3, 73-29-5, 73-29-7, 73-29-11, 73-29-13, 73-29-19, 73-29-21, 73-29-23, 73-29-25, 73-29-27, 73-29-29, 73-29-31, 73-29-33, 73-29-35, 73-29-37, 73-29-45 AND 73-29-47, MISSISSIPPI CODE OF 1972, WHICH ARE PROVISIONS OF \"THE POLYGRAPH EXAMINERS LAW\", TO RENAME THE LAW AS \"THE POLYGRAPH AND COMPUTER VOICE STRESS ANALYZER EXAMINERS LAW\"; TO AUTHORIZE THE USE OF POLYGRAPH EXAMINATIONS OR COMPUTER VOICE STRESS ANALYZER (CVSA) TO VERIFY TRUTH IN STATEMENTS OR DETECTING DECEPTIONS MADE BY INDIVIDUALS SUBJECT TO SUCH EXAMINATIONS; TO CONFORM RELATED PROVISIONS RELATED TO THE EXAMINER'S BOARD, QUALIFICATIONS OF INDIVIDUALS TO BE LICENSED AS POLYGRAPH OR CVSA EXAMINERS, LICENSURE RECIPROCITY, SCHEDULING OF FEES, TERMS OF LICENSE AND DISCIPLINARY ACTIONS AGAINST EXAMINERS LEADING TO THE DENIAL SUSPENSION OR REVOCATION OF SAID LICENSE, AND ILLEGAL ACTIVITIES OF EXAMINERS; TO BRING FORWARD SECTIONS 73-29-9, 73-29-15, 73-29-17, 73-29-39, 73-29-41, 73-29-43, MISSISSIPPI CODE OF 1972, FOR PURPOSE OF POSSIBLE AMENDMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

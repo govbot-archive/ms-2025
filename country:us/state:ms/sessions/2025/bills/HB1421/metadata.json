@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1421",
+  "title": "Landlord Tenant provisions; revise time periods for eviction and removal.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1421"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Remak",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Remak\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1421IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1421IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1421IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Remak.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1421.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 89-8-35, MISSISSIPPI CODE OF 1972, TO REQUIRE A SHERIFF OR PROCESS SERVER TO LEAVE THE SUMMONS AND SWORN AFFIDAVIT OR COMPLAINT FOR EVICTION WITH A PERSON OR POSTED ON THE DOOR OF THE PREMISES THAT IS THE SUBJECT OF THE EVICTION; TO PROVIDE THAT THE SUMMONS AND COMPLAINT SHALL BE SERVED NO MORE THAN 72 CONSECUTIVE HOURS AFTER THE SWORN AFFIDAVIT OR COMPLAINT IS SERVED; TO PROVIDE THAT THE COURT DATE TO ADDRESS THE SWORN AFFIDAVIT OR COMPLAINT SHALL BE NO MORE THAN 14 DAYS FROM THE DATE ON WHICH THE SWORN AFFIDAVIT OR COMPLAINT IS FILED; TO AMEND SECTION 89-8-39, MISSISSIPPI CODE OF 1972, TO REMOVE THE PROVISION OF LAW THAT AUTHORIZES THE COURT TO EXPAND THE PERIOD OF TIME FOR THE DATE OF REMOVAL FOR EVICTIONS; TO AMEND SECTION 89-8-13, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE NONBREACHING PARTY TO TERMINATE THE RENTAL AGREEMENT UPON 7 DAYS NOTICE; TO AMEND SECTION 89-8-41, MISSISSIPPI CODE OF 1972, TO REVISE THE TIME PERIODS FOR POSSIBLE ADJOURNMENT OF EVICTION HEARINGS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1116",
+  "title": "Acquittals and dismissals; require automatic expunction of records of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1116"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nelson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nelson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James-Jones",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James-Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1116IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1116IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1116IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Nelson.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/James-Jones.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1116.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 99-15-26 AND 99-15-59, MISSISSIPPI CODE OF 1972, TO REQUIRE THE APPROPRIATE COURT TO AUTOMATICALLY EXPUNGE THE RECORD OF ANY CASES IN WHICH AN ARREST WAS MADE, THE PERSON ARRESTED WAS RELEASED AND THE CASE WAS DISMISSED OR THE CHARGES WERE DROPPED, THERE WAS NO DISPOSITION OF SUCH CASE, OR THE PERSON WAS FOUND NOT GUILTY AT TRIAL; TO AMEND SECTION 45-27-9, MISSISSIPPI CODE OF 1972, TO REQUIRE ALL LAW ENFORCEMENT AGENCIES TO REPORT SUCH EXPUNGEMENTS TO THE MISSISSIPPI JUSTICE INFORMATION CENTER; TO BRING FORWARD SECTIONS 45-27-5 AND 45-27-21, MISSISSIPPI CODE OF 1972, WHICH REGULATE DUTIES OF THE MISSISSIPPI JUSTICE INFORMATION CENTER, FOR PURPOSES OF AMENDMENT; TO BRING FORWARD SECTION 99-19-72, MISSISSIPPI CODE OF 1972, WHICH PROVIDES A FEE SCHEDULE FOR EXPUNGEMENT PETITIONS, FOR PURPOSES OF AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

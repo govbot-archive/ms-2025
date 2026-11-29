@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1104",
+  "title": "Abortion; provide for statewide referendum on question of prohibiting abortions in Mississippi.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections",
+    "Constitution"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1104"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Constitution;Apportionment and Elections",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Banks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Banks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1104IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1104IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1104IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Banks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1104.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REPEAL SECTIONS 41-41-45 AND 97-3-3, MISSISSIPPI CODE OF 1972, WHICH PROHIBIT THE PERFORMING OR INDUCING OF AN ABORTION EXCEPT WHERE NECESSARY FOR THE PRESERVATION OF THE MOTHER'S LIFE OR WHERE THE PREGNANCY WAS CAUSED BY RAPE; TO PROVIDE FOR A STATEWIDE SPECIAL ELECTION TO BE HELD ON TUESDAY, NOVEMBER 4, 2025, FOR THE PURPOSE OF DETERMINING WHETHER ABORTIONS SHALL BE PROHIBITED IN MISSISSIPPI; TO PROVIDE THAT IF A MAJORITY OF THE QUALIFIED ELECTORS VOTING ON THE QUESTION IN THE SPECIAL ELECTION VOTE FOR PROHIBITING ABORTIONS IN MISSISSIPPI, THEN THIS ACT SHALL NOT TAKE EFFECT; TO PROVIDE THAT IF A MAJORITY OF THE QUALIFIED ELECTORS VOTING ON THE QUESTION IN THE ELECTION VOTE AGAINST PROHIBITING ABORTIONS IN MISSISSIPPI, THEN THIS ACT SHALL TAKE EFFECT ON JANUARY 1, 2026; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

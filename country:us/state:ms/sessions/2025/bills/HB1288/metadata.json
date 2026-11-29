@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1288",
+  "title": "Ivermectin; authorize pharmacists to provide to adults pursuant to collaborative pharmacy practice agreement.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1288"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Crawford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Crawford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1288IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1288IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1288IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Crawford.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1288.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE PHARMACISTS TO PROVIDE IVERMECTIN TO PATIENTS WHO ARE EIGHTEEN YEARS OF AGE OR OLDER PURSUANT TO A VALID COLLABORATIVE PHARMACY PRACTICE AGREEMENT CONTAINING A NON-PATIENT-SPECIFIC PRESCRIPTIVE ORDER AND STANDARDIZED PROCEDURES DEVELOPED AND EXECUTED BY ONE OR MORE AUTHORIZED PRACTITIONERS; TO DIRECT THE BOARD OF PHARMACY TO ADOPT RULES TO ESTABLISH STANDARD PROCEDURES FOR THE PROVISION OF IVERMECTIN BY PHARMACISTS, INCLUDING PROVIDING THE PATIENT WITH A SCREENING RISK ASSESSMENT TOOL, PROVIDING THE PATIENT WITH A STANDARDIZED FACTSHEET, AND EITHER DISPENSING THE IVERMECTIN OR REFERRING THE PATIENT TO A PHARMACY THAT MAY DISPENSE THE MEDICATION AS SOON AS PRACTICAL; TO AUTHORIZE THE CHARGING OF AN ADMINISTRATIVE FEE FOR SERVICES PROVIDED PURSUANT TO THIS ACT IN ADDITION TO COSTS ASSOCIATED WITH THE DISPENSING OF IVERMECTIN AND PAID BY THE PHARMACY BENEFIT; TO PROVIDE THAT A PHARMACIST OR PRACTITIONER ACTING IN GOOD FAITH AND WITH REASONABLE CARE INVOLVED IN THE PROVISION OF IVERMECTIN PURSUANT TO THIS ACT IS IMMUNE FROM DISCIPLINARY OR ADVERSE ADMINISTRATIVE ACTIONS FOR ACTS OR OMISSIONS DURING THE PROVISION OF IVERMECTIN; TO PROVIDE THAT A PHARMACIST OR PRACTITIONER INVOLVED IN THE PROVISION OF IVERMECTIN PURSUANT TO THIS ACT IS IMMUNE FROM CIVIL LIABILITY IN THE ABSENCE OF GROSS NEGLIGENCE OR WILLFUL MISCONDUCT FOR ACTIONS AUTHORIZED BY THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

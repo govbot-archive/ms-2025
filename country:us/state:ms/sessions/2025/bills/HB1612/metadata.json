@@ -1,0 +1,138 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1612",
+  "title": "DUI provisions; bring forward all.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1612"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Read the Third Time",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died On Calendar",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Horan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Horan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1612CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1612CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1612IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1612IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1612CS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Horan.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1612.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO BRING FORWARD SECTIONS 63-11-1, 63-11-3, 63-11-7, 63-11-8, 63-11-9, 63-11-11, 63-11-13, 63-11-15, 63-11-17, 63-11-19, 63-11-21, 63-11-25, 63-11-26, 63-11-27, 63-11-30, 63-11-31, 63-11-31.1, 63-11-32, 63-11-33,  63-11-37, 63-11-39, 63-11-40, 63-11-41, 63-11-45 AND 63-11-47, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR IMPLIED CONSENT LAWS, FOR PURPOSES OF AMENDMENT; TO BRING FORWARD SECTIONS 63-11-5 AND 63-11-23, MISSISSIPPI CODE OF 1972, TO CLARIFY CERTAIN LANGUAGE; TO BRING FORWARD SECTIONS 63-1-216, 63-1-217, 63-1-218, 63-1-219, 63-1-220, 63-1-224 AND 63-1-225, MISSISSIPPI CODE OF 1972, WHICH PROVIDE FOR DISQUALIFICATION AND SUSPENSION OF COMMERCIAL DRIVER'S LICENSE, FOR PURPOSES OF AMENDMENT; TO BRING FORWARD SECTIONS 99-19-72, AND 99-19-73, MISSISSIPPI CODE OF 1972, WHICH PROVIDE FOR MONETARY ASSESSMENTS AND FEES FOR VIOLATIONS OF IMPLIED CONSENT LAWS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

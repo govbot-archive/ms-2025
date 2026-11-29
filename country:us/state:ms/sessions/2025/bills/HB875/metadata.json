@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB875",
+  "title": "Electronic automatic renewals and continuous service offers; require businesses to provide online link and other methods to cancel.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb875"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Read the Third Time",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died On Calendar",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McKnight",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McKnight\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0875IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0875IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0875IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McKnight.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0875.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE BUSINESSES THAT MAKE AUTOMATIC RENEWAL OFFERS OR CONTINUOUS SERVICE OFFERS TO CONSUMERS TO PRESENT THE TERMS OF SUCH AUTOMATIC RENEWALS OR CONTINUOUS SERVICE OFFERS IN A CLEAR AND CONSPICUOUS MANNER BEFORE THE SUBSCRIPTION OR PURCHASING AGREEMENT IS FULFILLED; TO PROHIBIT THE CHARGING OF A CONSUMER'S CREDIT OR DEBIT CARD, OR ACCOUNT WITH A THIRD PARTY, FOR AN AUTOMATIC RENEWAL OR CONTINUOUS SERVICE WITHOUT FIRST OBTAINING THE CONSUMER'S AFFIRMATIVE CONSENT TO THE AGREEMENT; TO PRESCRIBE THE METHODS BY WHICH A BUSINESS SHALL PROVIDE CONSUMERS WITH THE ABILITY TO CANCEL ANY AUTOMATIC RENEWAL OR CONTINUOUS SERVICE OFFER; TO REQUIRE BUSINESS TO NOTIFY CONSUMERS OF A MATERIAL CHANGE IN THE TERMS OF THE AUTOMATIC RENEWAL OR CONTINUOUS SERVICE; TO REQUIRE THOSE BUSINESSES THAT ALLOW CONSUMERS TO ACCEPT AN AUTOMATIC RENEWAL OR CONTINUOUS SERVICE OFFER ONLINE TO ALSO ALLOW THE CONSUMERS TO TERMINATE THE AUTOMATIC RENEWAL OR CONTINUOUS SERVICE EXCLUSIVELY ONLINE, AT WILL, AND WITHOUT ENGAGING ANY FURTHER STEPS THAT OBSTRUCT OR DELAY THE CONSUMER'S ABILITY TO TERMINATE THE AUTOMATIC RENEWAL OR CONTINUOUS SERVICE IMMEDIATELY; TO REQUIRE THOSE BUSINESSES TO PROVIDE A METHOD OF TERMINATION THAT IS EITHER ONLINE IN THE FORM OF A PROMINENTLY LOCATED DIRECT LINK OR BUTTON TO CANCEL OR BY A TERMINATION EMAIL; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

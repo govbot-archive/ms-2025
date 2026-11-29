@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB10",
+  "title": "Worker's compensation; require state to continue to provide health insurance for an employee who files a claim for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Insurance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb10"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tullos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tullos\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0001-0099/HB0010IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0010IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0010IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Tullos.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0010.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 71-3-15, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT NO STATE EMPLOYEE, WHO IS INSURED UNDER THE STATE AND SCHOOL EMPLOYEES LIFE AND HEALTH INSURANCE PLAN, SHALL BE REMOVED FROM THAT INSURANCE PLAN SOLELY BECAUSE THE EMPLOYEE FILED A WORKERS' COMPENSATION CLAIM; TO PROVIDE THAT THE EMPLOYER OF THAT EMPLOYEE SHALL CONTINUE TO PAY ITS PORTION OF THE EMPLOYEE'S STATE AND SCHOOL EMPLOYEES LIFE AND HEALTH INSURANCE PLAN WHILE THAT EMPLOYEE IS RECEIVING WORKERS' COMPENSATION; TO AMEND SECTION 25-15-9, MISSISSIPPI CODE OF 1972, TO CONFORM; TO BRING FORWARD SECTIONS 71-3-13 AND 71-3-17, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

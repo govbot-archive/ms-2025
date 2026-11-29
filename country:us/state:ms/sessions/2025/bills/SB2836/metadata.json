@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2836",
+  "title": "Local governments; allow local governments and schools to publish notices on their websites in addition to newspapers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2836"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hill\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2800-2899/SB2836IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2836IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2836IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Hill.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2836.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 17-3-3, 17-5-1, 17-5-7, 17-11-37, 17-11-45, 17-17-107, 17-17-109, 17-17-227, 17-17-237, 17-17-309, 17-17-311, 17-17-329, 17-17-337, 17-17-348, 17-18-17, 17-21-53, 19-3-1, 19-3-11, 19-3-19, 19-3-33, 19-3-35, 19-3-67, 19-3-79, 19-5-9, 19-5-21, 19-5-23, 19-5-81, 19-5-92.1, 19-5-155, 19-5-157, 19-5-189, 19-5-199, 19-5-207, 19-5-219, 19-5-221, 19-7-3, 19-7-21, 19-9-11, 19-9-13, 19-9-27, 19-9-111, 19-9-114, 19-11-7, 19-13-53, 19-15-3, 19-23-5, 19-27-31, 19-29-7, 19-29-9, 19-29-18, 19-29-33, 19-31-7, 19-31-9, 19-31-23, 19-31-39, 21-1-7, 21-1-15, 21-3-7, 21-5-15, 21-13-11, 21-17-1, 21-17-9, 21-17-11, 21-17-17, 21-17-19, 21-19-2, 21-19-13, 21-19-20, 21-19-25, 21-19-51, 29-19-61, 21-25-21, 21-27-33, 21-27-43, 21-29-203, 21-33-29, 21-33-47, 21-33-89, 21-33-207, 21-33-307, 21-33-553, 21-35-5, 21-35-25, 21-35-31, 21-38-9, 21-41-5, 21-41-13, 21-41-51, 21-43-9, 21-43-117 AND 21-45-11, MISSISSIPPI CODE OF 1972, TO MODERNIZE AND SIMPLIFY THE NOTICE PUBLICATION PROCESS FOR COUNTIES AND MUNICIPALITIES BY ALLOWING ONLINE PUBLICATION AS AN ALTERNATIVE TO NEWSPAPER PUBLICATION; TO AMEND SECTION 21-39-3, MISSISSIPPI CODE OF 1972, TO MAKE TECHNICAL REVISIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

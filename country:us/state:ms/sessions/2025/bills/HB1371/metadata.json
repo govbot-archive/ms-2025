@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1371",
+  "title": "\"Released-Time Court Act; enact to require school districts to adopt policy to excuse students for religious study.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1371"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eubanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eubanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1371IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1371IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1371IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Eubanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1371.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE EACH LOCAL SCHOOL BOARD TO ADOPT CERTAIN POLICY EXCUSING A STUDENT TO ATTEND CERTAIN RELEASED-TIME COURSES; TO PROVIDE REQUIREMENTS FOR STUDENTS TO ATTEND CERTAIN COURSES; TO PROVIDE CERTAIN IMMUNITY FROM LIABILITY; TO EXEMPTING INSTRUCTORS OF CERTAIN RELEASED-TIME COURSES FROM LICENSURE OR CERTIFICATION; TO PROVIDE THAT STUDENTS SHALL BE CONSIDERED IN ATTENDANCE WITH A SCHOOL DISTRICT WHILE ATTENDING CERTAIN RELEASED-TIME COURSES; TO PROVIDE FOR THE AWARD OF ELECTIVE CREDIT FOR COMPLETION OF CERTAIN RELEASED-TIME COURSES; TO PROVIDE FOR EVALUATION OF CERTAIN COURSES; TO PROVIDE AN EXEMPTION FOR CHARTER SCHOOLS AND VIRTUAL CHARTER SCHOOLS; TO AMEND SECTION 37-13-91, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

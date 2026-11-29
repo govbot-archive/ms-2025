@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1440",
+  "title": "MS Immigration Enforcement Act of 2025; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1440"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce;Ways and Means",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Shanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Shanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1440IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1440IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1440IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Shanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1440.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE NEW SECTION 45-1-171, MISSISSIPPI CODE OF 1972, TO CREATE THE \"MISSISSIPPI IMMIGRATION ENFORCEMENT ACT OF 2025\"; TO REQUIRE A PERSON LICENSED TO DO BUSINESS AS A MONEY TRANSMISSION BUSINESS TO COLLECT A FEE FOR EACH TRANSACTION; TO REQUIRE FEES TO BE REMITTED TO THE DEPARTMENT OF REVENUE FOR DEPOSIT INTO THE ILLEGAL IMMIGRATION ENFORCEMENT FUND; TO AUTHORIZE THE DEPARTMENT TO SUSPEND THE LICENSE OF A MONEY TRANSMISSION BUSINESS FOR FAILURE TO COMPLY WITH THE FEE REQUIREMENTS; TO CREATE NEW SECTION 45-1-173, MISSISSIPPI CODE OF 1972, TO CREATE THE ILLEGAL IMMIGRATION ENFORCEMENT UNIT WITHIN THE DEPARTMENT OF PUBLIC SAFETY; TO CREATE NEW SECTION 45-1-175, MISSISSIPPI CODE OF 1972, TO REQUIRE A LAW ENFORCEMENT AGENCY OPERATING A COUNTY DETENTION CENTER TO ENTER INTO A WRITTEN AGREEMENT WITH THE U.S. IMMIGRATION AND CUSTOMS ENFORCEMENT TO PARTICIPATE IN THE FEDERAL IMMIGRATION PROGRAM; TO CREATE NEW SECTION 45-1-177, MISSISSIPPI CODE OF 1972, TO PROHIBIT A GOVERNMENTAL ENTITY FROM EXECUTING A CONTRACT FOR SERVICES WITH A COMMON CARRIER IF THE CARRIER IS TRANSPORTING A PERSON KNOWN TO BE AN UNAUTHORIZED ALIEN INTO MISSISSIPPI; TO CREATE A TAX CREDIT FOR MONEY TRANSMISSION FEES PAID BY A TAXPAYER DURING THE TAX YEAR; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

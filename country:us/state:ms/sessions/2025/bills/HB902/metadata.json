@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB902",
+  "title": "Abortion; repeal statutes prohibiting after 15 weeks' gestation and after detection of fetal heartbeat.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Constitution",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb902"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B;Constitution",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Banks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Banks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0902IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0902IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0902IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Banks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0902.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REPEAL SECTION 41-41-191, MISSISSIPPI CODE OF 1972, WHICH PROHIBITS AN ABORTION AFTER FIFTEEN WEEKS' GESTATION EXCEPT IN CASES OF MEDICAL EMERGENCY OR SEVERE FETAL ABNORMALITY; TO REPEAL SECTION 41-41-34.1, MISSISSIPPI CODE OF 1972, WHICH PROHIBITS AN ABORTION OF AN UNBORN HUMAN INDIVIDUAL WITH A DETECTABLE FETAL HEARTBEAT EXCEPT WHEN NECESSARY TO PREVENT THE DEATH OF THE PREGNANT WOMAN OR TO PREVENT A SERIOUS RISK OF THE SUBSTANTIAL AND IRREVERSIBLE IMPAIRMENT OF A MAJOR BODILY FUNCTION OF THE WOMAN; TO AMEND SECTION 73-25-29, MISSISSIPPI CODE OF 1972, TO DELETE THE PROVISION THAT SUBJECTS A PHYSICIAN PERFORMING AN ABORTION ON A PREGNANT WOMAN AFTER DETERMINING THAT THE UNBORN HUMAN INDIVIDUAL HAS A DETECTABLE FETAL HEARTBEAT TO LICENSE REVOCATION OR DISCIPLINARY ACTION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

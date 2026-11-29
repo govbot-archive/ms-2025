@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2440",
+  "title": "Mississippi Minimum Wage Act; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Labor"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2440"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Labor;Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Simmons (12th)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Simmons (12th)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2440IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2440IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2440IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Simmons_(12th).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2440.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT A MINIMUM WAGE LAW FOR THE STATE OF MISSISSIPPI, WITH ANNUAL INCREMENTAL INCREASES OVER A THREE-YEAR PERIOD; TO DEFINE EMPLOYERS AND EMPLOYEES SUBJECT TO THE MINIMUM WAGE LAW; TO EMPOWER THE MISSISSIPPI DEPARTMENT OF EMPLOYMENT SECURITY, OFFICE OF THE GOVERNOR, TO ENFORCE AND ADMINISTER THE PROVISIONS OF THE MINIMUM WAGE LAW; TO PROVIDE CRIMINAL PENALTIES AND A CIVIL CAUSE OF ACTION AGAINST EMPLOYERS FOR VIOLATIONS OF THE MINIMUM WAGE LAW; TO AMEND SECTION 17-1-51, MISSISSIPPI CODE OF 1972, TO AUTHORIZE MUNICIPAL AND COUNTY GOVERNING AUTHORITIES, IN THEIR DISCRETION, TO MANDATE A WAGE THAT IS MORE THAN THE STATE MINIMUM WAGE; TO AMEND SECTION 25-3-40, MISSISSIPPI CODE OF 1972, TO CONFORM; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

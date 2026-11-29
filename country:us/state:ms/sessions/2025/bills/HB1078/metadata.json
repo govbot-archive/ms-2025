@@ -1,0 +1,162 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1078",
+  "title": "\"Equal Opportunity for Students with Special Needs Act\"; remove wait list requirement and restrictive certification of services language.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1078"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Education",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "White",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"White\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1000-1099/HB1078PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1078PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1000-1099/HB1078IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1078IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1078PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/White.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1078.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 37-181-5, 37-181-7, 37-181-9, 37-181-11, 37-181-15 AND 37-181-19, MISSISSIPPI CODE OF 1972, TO REMOVE OVERLY RESTRICTIVE LANGUAGE WHICH REQUIRED THE PARENT OR GUARDIAN OF AN ELIGIBLE STUDENT RECEIVING ESA FUNDS TO CERTIFY TO THE STATE DEPARTMENT OF EDUCATION THAT THE STUDENT HAS BEEN ACCEPTED INTO AN ELIGIBLE SCHOOL QUALIFIED TO PROVIDE SERVICES FOR THE PARTICIPATING STUDENT'S DISABILITY OR SPECIAL EDUCATION NEEDS, OR PROVIDE SERVICES ADDRESSING A PARTICIPATING STUDENT'S IEP; TO REMOVE THE REQUIREMENT THAT AN ELIGIBLE SCHOOL THAT FAILS TO COMPLY WITH THE CERTIFICATION REQUIREMENTS OF ITS ABILITY TO PROVIDE SERVICES FOR THE PARTICIPATING STUDENT'S DISABILITY OR SPECIAL EDUCATION NEEDS, OR PROVIDE SERVICES ADDRESSING A PARTICIPATING STUDENT'S IEP SHALL BE INELIGIBLE TO PARTICIPATE IN THE ESA PROGRAM THE FOLLOWING YEAR; TO REMOVE THE WAITLIST REQUIREMENT FOR STUDENTS ELIGIBLE TO RECEIVE AN EDUCATIONAL SCHOLARSHIP ACCOUNT UNDER THE \"EQUAL OPPORTUNITY FOR STUDENTS WITH SPECIAL NEEDS ACT\"; TO PROVIDE THAT, SUBJECT TO APPROPRIATION, EACH STUDENT'S ESA SHALL BE FUNDED AT THE STUDENT BASE AMOUNT AS DETERMINED UNDER THE \"MISSISSIPPI STUDENT FUNDING FORMULA\"; TO RESTRUCTURE THE FREQUENCY BY WHICH REIMBURSEMENT PAYMENTS SHALL BE MADE TO SERVICE PROVIDERS AND PARENTS FROM QUARTERLY TO MONTHLY; TO AUTHORIZE THE DEPARTMENT TO ENTER INTO A CONTRACTUAL AGREEMENT WITH A THIRD-PARTY VENDOR TO ADMINISTER THE ESA PROGRAM; TO CREATE THE \"MISSISSIPPI FOSTER CHILD EDUCATION SCHOLARSHIP ACCOUNT PROGRAM ACT\" FOR THE PURPOSE OF ESTABLISHING EDUCATION SCHOLARSHIP ACCOUNTS (FESAS) FOR FOSTER PARENTS, GUARDIANS OR RESPONSIBLE AGENCY OFFICIALS OF THE DEPARTMENT OF CHILD PROTECTION SERVICES FOR FOSTER CHILDREN; TO PRESCRIBE THE CRITERIA FOR DETERMINING ELIGIBILITY FOR PARTICIPATION IN THE PROGRAM AND RECEIPT OF PROGRAM FUNDS; TO PROVIDE FOR THE FUNDING OF EACH STUDENT'S FESA; TO STIPULATE THE OBLIGATIONS OF FOSTER PARENTS, LEGAL GUARDIANS, RESPONSIBLE CPS OFFICIALS, STUDENTS AND SCHOOLS TO BECOME AND REMAIN ELIGIBLE FOR PARTICIPATION; TO PRESCRIBE THE DUTIES OF THE DEPARTMENT OF EDUCATION REGARDING THE ADMINISTRATION OF THE FUNDS; TO REQUIRE PEER TO PREPARE A BIENNIAL REPORT ON THE SUFFICIENCY OF FUNDING FOR FESAS AND STUDENT PERFORMANCE AND ASSESSMENT EVALUATION BEGINNING IN 2027 AND EVERY TWO YEARS THEREAFTER; TO PROVIDE FOR THE ADMINISTRATIVE, FINANCIAL AND ACADEMIC ACCOUNTABILITY STANDARDS TO BE ADHERED TO BY PARTICIPATING SCHOOLS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

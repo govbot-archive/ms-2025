@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2186",
+  "title": "Cardiac Emergency Response Plans and Automated External Defibrillators; expand access and provide funding.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2186"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2100-2199/SB2186IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2100-2199/SB2186IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2100-2199/SB2186IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2186.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 37-11-85, MISSISSIPPI CODE OF 1972, TO DEFINE \"HIGH-NEEDS SCHOOL\" FOR PURPOSES OF PRIORITIZING FUNDING FOR IMPLEMENTING CARDIAC EMERGENCY RESPONSE PLANS (CERPs); TO AMEND SECTION 37-11-87, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT CERPs SHALL ENCOMPASS ATHLETIC VENUE GROUNDS, AND THAT AN AUTOMATED EXTERNAL DEFIBRILLATOR (AED) SHALL BE PLACED WITHIN THREE MINUTES OF EACH SCHOOL ATHLETIC VENUE; TO CREATE NEW SECTION 37-11-89, MISSISSIPPI CODE OF 1972, TO DIRECT THE STATE DEPARTMENT OF EDUCATION TO DESIGNATE $2,499,000.00 TO AID IN IMPLEMENTING CERPs; TO SPECIFY THAT FUNDING SHALL BE USED FOR ACTIVITIES AND EQUIPMENT PROMOTING CERP PREPAREDNESS IN SCHOOLS, AND THAT HIGH-NEEDS SCHOOLS SHALL BE GIVEN FUNDING PRIORITY; TO AUTHORIZE THE DEPARTMENT OF EDUCATION TO ESTABLISH A PROCEDURE FOR MONITORING SCHOOL COMPLIANCE WITH FUNDING REQUIREMENTS; TO AUTHORIZE SCHOOLS TO ACCEPT GIFTS, GRANTS AND DONATIONS FOR THE PURCHASE OF AEDs THAT MEET THE STANDARDS ESTABLISHED BY THE UNITED STATES FOOD AND DRUG ADMINISTRATION, AND FOR THE COSTS INCURRED IN INSPECTING AND MAINTAINING, AND TRAINING STAFF IN THE USE OF, SUCH DEVICES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

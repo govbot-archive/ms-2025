@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1311",
+  "title": "Administrative forfeiture; to reenact and amend to request those who wish to contest to file written notice.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1311"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Owen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Owen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1311IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1311IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1311IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Owen.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1311.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REENACT AND AMEND SECTION 41-29-176, MISSISSIPPI CODE OF 1972, WHICH WAS REPEALED BY OPERATION OF LAW ON JULY 1, 2018; TO PROVIDE ADMINISTRATIVE FORFEITURE PROCEDURES FOR CERTAIN SEIZED PROPERTY UNDER THE UNIFORM CONTROLLED SUBSTANCES LAW THAT HAS A VALUE OF LESS THAN TWENTY THOUSAND DOLLARS; TO PROVIDE THAT IF THE VALUE OF FORFEITED PROPERTY DOES NOT EXCEED TEN THOUSAND DOLLARS, SUBSTITUTE NOTICE OF INTENTION TO ADMINISTRATIVELY FORFEIT THE PROPERTY MAY BE MADE BY POSTING A NOTICE ON AN OFFICIAL STATE GOVERNMENT FORFEITURE SITE FOR AT LEAST THIRTY CONSECUTIVE DAYS; TO PROVIDE THAT SUCH SITE SHALL BE CREATED AND MAINTAINED BY THE MISSISSIPPI BUREAU OF NARCOTICS; TO AUTHORIZE THE BUREAU TO CHARGE A REASONABLE FEE IF OTHER SEIZING LAW ENFORCEMENT AGENCIES CHOOSE TO UTILIZE SUCH SITE FOR INTERNET PUBLICATION; TO PROVIDE CERTAIN REQUIREMENTS FOR SUCH NOTICE OF PUBLICATION; TO AUTHORIZE ANY PERSON CLAIMING AN INTEREST IN PROPERTY WHICH IS THE SUBJECT OF A NOTICE TO FILE A PETITION TO CONTEST FORFEITURE WITHIN THIRTY DAYS AFTER RECEIPT OF SUCH NOTICE OR OF THE DATE OF THE FIRST PUBLICATION OF SUCH NOTICE; TO REQUIRE THE DISTRICT ATTORNEY OR HIS OR HER DESIGNEE TO PREPARE A WRITTEN DECLARATION OF FORFEITURE OF THE SUBJECT PROPERTY IF NO PETITION TO CONTEST FORFEITURE IS TIMELY FILED AND A SEIZURE WARRANT WAS PROPERLY OBTAINED; TO PROVIDE THAT THE FORFEITED PROPERTY SHALL BE USED, DISTRIBUTED OR DISPOSED OF IF NO PETITION TO CONTEST FORFEITURE IS TIMELY FILED AND A SEIZURE WARRANT WAS PROPERLY OBTAINED; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

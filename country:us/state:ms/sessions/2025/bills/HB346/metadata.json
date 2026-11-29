@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB346",
+  "title": "School districts; require each school to have epinephrine auto-injectors and AEDs in every building and cafeteria.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb346"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Public Health and Human Services",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Paden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Paden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0346IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0346IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0346IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Paden.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0346.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE EACH SCHOOL IN EVERY SCHOOL DISTRICT TO HAVE AN EPINEPHRINE AUTO-INJECTOR AND AN AUTOMATED EXTERNAL DEFIBRILLATOR (AED) IN EACH EDUCATIONAL BUILDING, CENTRAL ADMINISTRATIVE OFFICE AND CAFETERIA, STORED IN A SECURE AND EASILY ACCESSIBLE LOCATION WITHIN EACH RESPECTIVE BUILDING; TO DEFINE THE TERMS USED IN THIS ACT; TO REQUIRE EACH LOCAL SCHOOL BOARD TO ADOPT AND IMPLEMENT A POLICY REGARDING THE MAINTENANCE, STORAGE, ADMINISTRATION AND DISPOSAL OF EPINEPHRINE AUTO-INJECTORS, AND THE MAINTENANCE, STORAGE, TESTING AND USE OF AEDS; TO PRESCRIBE THE MINIMUM REQUIREMENTS OF THE POLICY; TO PROVIDE THAT ONLY LICENSED MEDICAL PROFESSIONALS OR SCHOOL PERSONNEL TRAINED BY LICENSED MEDICAL PROFESSIONALS SHALL BE AUTHORIZED TO ADMINISTER EPINEPHRINE AUTO-INJECTORS OR USE AN AED FOR A PERSON IN EMERGENCY ANAPHYLAXIS OR CARDIAC ARREST; TO REQUIRE THE STATE DEPARTMENT OF HEALTH, IN CONSULTATION WITH THE STATE SUPERINTENDENT OF PUBLIC EDUCATION, TO ESTABLISH GUIDELINES FOR THE DEVELOPMENT OF POLICIES BY LOCAL SCHOOL DISTRICTS; TO REQUIRE THE STATE DEPARTMENT OF HEALTH TO ADOPT RULES REGARDING THE MAINTENANCE, STORAGE, ADMINISTRATION AND DISPOSAL OF AN EPINEPHRINE AUTO-INJECTOR, AND THE MAINTENANCE, STORAGE, TESTING AND USE OF AEDS IN PUBLIC SCHOOLS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

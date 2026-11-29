@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2419",
+  "title": "Mississippi Savings Initiative; create.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Financial Institutions"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2419"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Financial Institutions",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Horhn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Horhn\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2419IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2419IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2419IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Horhn.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2419.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI SAVINGS INITIATIVE; TO AUTHORIZE THE CREATION OF INDIVIDUAL DEVELOPMENT ACCOUNTS (IDAS) FOR LOW-INCOME INDIVIDUALS THAT MAY BE UTILIZED BY THE ACCOUNT HOLDER FOR CERTAIN PURPOSES; TO AUTHORIZE THE MISSISSIPPI DEPARTMENT OF BANKING AND CONSUMER FINANCE TO CONTRACT WITH FIDUCIARY ORGANIZATIONS TO SERVE AS INTERMEDIARIES BETWEEN INDIVIDUAL DEVELOPMENT ACCOUNT (IDA) HOLDERS AND FINANCIAL INSTITUTIONS HOLDING ACCOUNT FUNDS; TO PROVIDE THAT THE GROSS HOUSEHOLD INCOME OF IDA HOLDERS MAY NOT EXCEED 185% OF THE POVERTY LEVEL AND THE ACCOUNT HOLDER'S NET WORTH MAY NOT EXCEED $10,000.00; TO REQUIRE INDIVIDUALS OPENING AN IDA TO ENTER INTO AN AGREEMENT WITH A FIDUCIARY ORGANIZATION; TO PROVIDE THAT THE DEPARTMENT OF HUMAN SERVICES SHALL PROVIDE MATCHING FUNDS FOR AMOUNTS CONTRIBUTED TO THE IDA BY THE IDA HOLDER; TO LIMIT THE AMOUNT OF MATCHING FUNDS THAT MAY BE PROVIDED FOR AN IDA; TO PROVIDE THE PURPOSES FOR WHICH IDAS MAY BE UTILIZED; TO PROVIDE CIVIL PENALTIES FOR THE WITHDRAWAL OF IDA FUNDS FOR PURPOSES OTHER THAN THOSE AUTHORIZED UNDER THIS ACT; TO REQUIRE FIDUCIARY ORGANIZATIONS TO MAKE QUARTERLY REPORTS TO THE MISSISSIPPI DEPARTMENT OF BANKING AND CONSUMER FINANCE CONTAINING CERTAIN INFORMATION; TO PROVIDE THAT FUNDS DEPOSITED IN AN IDA SHALL NOT BE COUNTED AS INCOME, ASSETS OR RESOURCES OF THE INDIVIDUAL IN DETERMINING FINANCIAL ELIGIBILITY FOR ASSISTANCE OR SERVICES PURSUANT TO ANY FEDERAL, FEDERALLY ASSISTED, STATE OR MUNICIPAL PROGRAM BASED ON NEED; TO AUTHORIZE THE USE OF TEMPORARY ASSISTANCE OF NEEDY FAMILY FUNDS AS MATCHING FUNDS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

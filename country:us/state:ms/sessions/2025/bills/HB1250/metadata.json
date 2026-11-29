@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1250",
+  "title": "Campaign finance law; revise certain provisions of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections",
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1250"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections;Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPAA: AE To JA",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tullos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tullos\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1250IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1250IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1250IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Tullos.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1250.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REVISE THE CAMPAIGN FINANCE LAWS; TO AMEND SECTION 23-15-801, MISSISSIPPI CODE OF 1972, TO DEFINE \"CORPORATION\" AND \"CORPORATE CONTRIBUTION\"; TO AMEND SECTION 23-15-803, MISSISSIPPI CODE OF 1972, TO REVISE THE AUTHORITY TO ASSESS FINES AND PURSUE JUDICIAL ENFORCEMENT FROM THE MISSISSIPPI ETHICS COMMISSION TO THE SECRETARY OF STATE; TO AMEND SECTION 23-15-805, MISSISSIPPI CODE OF 1972, TO ENSURE THAT CANDIDATE CAMPAIGN FINANCE REPORTS ARE COMPLETE AND LEGIBLE ON THE SECRETARY OF STATE'S WEBSITE; TO REQUIRE PENALTY OF PERJURY LANGUAGE FOR THE FILING OF ALL CAMPAIGN FINANCE REPORTS; TO AMEND SECTION 23-15-813, MISSISSIPPI CODE OF 1972, TO REVISE HOW CIVIL AND ADMINISTRATIVE PENALTIES ARE DETERMINED AND ASSESSED; TO AMEND SECTIONS 23-15-811 AND 23-15-817, MISSISSIPPI CODE OF 1972, TO REVISE CRIMINAL PENALTIES AND THE AUTHORITY FOR THE MANDAMUS; TO AMEND SECTION 97-13-15, MISSISSIPPI CODE OF 1972, TO REVISE THE DEFINITION OF PROHIBITED POLITICAL CONTRIBUTIONS BY CORPORATIONS; TO AMEND SECTION 97-13-17, MISSISSIPPI CODE OF 1972, TO INCREASE THE PENALTY FOR ACCEPTING ILLEGAL CORPORATE CONTRIBUTIONS; TO BRING FORWARD SECTIONS 23-15-807, 23-15-809, 23-15-815, 23-15-819 AND 23-15-821, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

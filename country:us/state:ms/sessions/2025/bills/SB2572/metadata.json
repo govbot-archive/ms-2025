@@ -1,0 +1,112 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2572",
+  "title": "Ballot initiative measure process; revise the statutory provisions of.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Constitution"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2572"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Accountability, Efficiency, Transparency;Constitution",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McCaughn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McCaughn\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2572IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2572IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2572IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McCaughn.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2572.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 23-17-1, 23-17-3, 23-17-5, 23-17-8, 23-17-9, 23-17-11, 23-17-17, 23-17-19, 23-17-21, 23-17-29, 23-17-35, 23-17-37, 23-17-39, 23-17-42, 23-17-43 AND 23-17-45, MISSISSIPPI CODE OF 1972, TO REVISE THE INITIATIVE MEASURE PROCESS TO PROVIDE THAT AMENDMENTS TO THE MISSISSIPPI CONSTITUTION MAY ONLY BE PROPOSED BY THE LEGISLATURE, BUT THAT THE PEOPLE SHALL HAVE THE RIGHT TO PROPOSE NEW LAWS AND TO AMEND OR REPEAL EXISTING LAWS BY INITIATIVE, AND TO APPROVE OR REJECT THE SAME IN AN ELECTION INDEPENDENT OF THE LEGISLATURE; TO CREATE NEW SECTION 23-17-4, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE SECRETARY OF STATE SHALL SUBMIT ANY PROPOSED INITIATIVE MEASURE THAT IT RECEIVES TO THE CHIEF LEGISLATIVE BUDGET OFFICER FOR THE PREPARATION OF A FISCAL ANALYSIS; TO CREATE NEW SECTION 23-17-20, MISSISSIPPI CODE OF 1972, TO PROVIDE THE DUTIES OF A PETITION CIRCULATOR; TO REPEAL SECTIONS 23-17-31 AND 23-17-33, MISSISSIPPI CODE OF 1972, WHICH PROVIDE FOR A LEGISLATIVE ALTERNATIVE TO AN INITIATIVE MEASURE; TO BRING FORWARD SECTION 23-17-60, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

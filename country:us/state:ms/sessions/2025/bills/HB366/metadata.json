@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB366",
+  "title": "STEM Pilot Program; require SDE to create in certain school districts for students in Grades 4-8.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb366"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0366IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0366IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0366IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scott.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0366.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THE STATE DEPARTMENT OF EDUCATION TO CREATE A SCIENCE, TECHNOLOGY, ENGINEERING AND MATHEMATICS (STEM) PILOT PROGRAM IN CERTAIN SCHOOL DISTRICTS PRIMARILY IN THE DELTA FOR HIGH PERFORMING STUDENTS IN GRADES 4 THROUGH 8; TO PRESCRIBE CERTAIN COMPONENTS OF THE STEM PILOT PROGRAM; TO AUTHORIZE SCHOOL DISTRICTS TO PAY AN ANNUAL SALARY SUPPLEMENT TO A TEACHER SERVING AS THE ADVISOR TO THE STEM PILOT PROGRAM; TO REQUIRE PARTICIPATING SCHOOL DISTRICTS TO ANNUALLY SUBMIT DATA ON THE PILOT PROGRAM TO THE STATE DEPARTMENT OF EDUCATION; TO REQUIRE THE DEPARTMENT TO COMPILE THE SCHOOL DISTRICT DATA INTO A REPORT FOR THE HOUSE AND SENATE EDUCATION COMMITTEES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

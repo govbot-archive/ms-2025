@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2732",
+  "title": "Mississippi Gestational Carrier, Surrogacy and In Vitro and Parent Act; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2732"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fillingane",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fillingane\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2732IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2732IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2732IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Fillingane.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2732.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE MISSISSIPPI GESTATIONAL CARRIER, SURROGACY AND IN VITRO CHILD AND PARENT ACT; TO PROVIDE FOR CERTAIN TECHNICAL DEFINITIONS RELATED TO GESTATIONAL CARRIER, SURROGACY AND IN VITRO PREGNANCIES; TO PROVIDE FOR CERTAIN REQUIREMENTS RELATED TO THE DONATION OF EGGS, SPERM OR EMBRYOS; TO ESTABLISH THE REQUIREMENTS FOR GESTATIONAL CARRIER, AGREEMENTS AND GESTATIONAL CARRIER CONTRACTS; TO SET CERTAIN PARENTAL RIGHTS INVOLVING CHILDREN PRODUCED AS A RESULT OF ARTIFICIAL OR IN VITRO INSEMINATION; TO PROVIDE FOR AN EXPEDITED AFFIRMATION PROCEDURE FOR PARENTAL STATUS INVOLVING GESTATIONAL CARRIER SURROGACY; TO PROVIDE CERTAIN REQUIREMENTS FOR THE DISPOSITION OF EGGS, SPERM OR PRE-EMBRYOS; TO SET CERTAIN TECHNICAL REQUIREMENTS INVOLVING SURROGACY AND IN VITRO PREGNANCIES; TO AMEND SECTIONS 93-17-5, 93-17-6 AND 93-17-13, MISSISSIPPI CODE OF 1972, TO CONFORM WITH THE PROVISIONS OF THE ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

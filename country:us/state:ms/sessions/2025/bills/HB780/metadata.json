@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB780",
+  "title": "Bonds; create small municipalities security cameras and equipment grant program and authorize bonds to provide funds.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb780"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rosebud",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rosebud\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0780IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0780IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0780IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Rosebud.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0780.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH A GRANT PROGRAM FOR THE PURPOSE OF MAKING GRANTS TO ASSIST CERTAIN MUNICIPALITIES IN PAYING COSTS ASSOCIATED WITH ACQUISITION AND INSTALLATION OF SECURITY CAMERAS AND EQUIPMENT; TO PROVIDE THAT THE DEPARTMENT OF PUBLIC SAFETY SHALL ADMINISTER THE GRANT PROGRAM CREATED IN THIS ACT; TO CREATE A SPECIAL FUND IN THE STATE TREASURY, DESIGNATED AS THE \"SMALL MUNICIPALITIES SECURITY CAMERAS AND EQUIPMENT FUND\"; TO AUTHORIZE THE ISSUANCE OF $5,000,000.00 OF STATE GENERAL OBLIGATION BONDS TO PROVIDE FUNDS FOR THE \"SMALL MUNICIPALITIES SECURITY CAMERAS AND EQUIPMENT FUND\"; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

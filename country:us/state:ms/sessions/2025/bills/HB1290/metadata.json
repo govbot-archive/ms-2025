@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1290",
+  "title": "Increasing Reading Efficiency and Accountability Development (iREAD) Pilot Program; establish for \"D\" and \"F\" schools.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1290"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Creekmore IV",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1290IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1290IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1290IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1290.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE INCREASING READING EFFICIENCY AND ACCOUNTABILITY DEVELOPMENT (IREAD) PILOT PROGRAM WITHIN THE STATE DEPARTMENT OF EDUCATION FOR THE PURPOSE OF IMPROVING EARLY CHILDHOOD LITERACY IN \"D\" AND \"F\" RATED SCHOOLS WITH EVIDENTIARY DATA REPORTS OF CHRONIC READING INEFFICIENCY AND UNDERPERFORMING READERS BEGINNING WITH THE 2025-2026 SCHOOL YEAR; TO PROVIDE THAT THE PROGRAM SHALL FOCUS ON ENHANCING THE OUTPUTS OF LITERACY PROFICIENCY AMONG ELEMENTARY STUDENTS IN SCHOOLS WITH \"D\" AND \"F\" ACCOUNTABILITY RATINGS; TO REQUIRE THE STATE BOARD OF EDUCATION TO DEVELOP AND IMPLEMENT IREAD PILOT PROGRAM AS AN EDUCATIONAL TECHNOLOGY PLATFORM TO ASSIST TEACHERS, LITERACY COACHES AND PARENTS IN PROMOTING READING; TO REQUIRE THE BOARD TO ADOPT POLICIES GOVERNING THE PROGRAM AND ESTABLISH MINIMUM CRITERIA; TO PRESCRIBE THE MINIMUM CRITERIA FOR SERVICES AND PROGRAM ELEMENTS TO BE PROVIDED BY THE SELECTED TECHNOLOGY VENDOR; TO REQUIRE THE LEGISLATURE TO APPROPRIATE $750,000.00 TO THE STATE DEPARTMENT OF EDUCATION FOR THE IMPLEMENTATION, SUPPORT AND CONTINUATION OF THE IREAD PILOT PROGRAM; TO REQUIRE THE STATE BOARD OF EDUCATION TO SUBMIT A REPORT ON THE IREAD PILOT PROGRAM TO THE EDUCATION AND APPROPRIATIONS COMMITTEES OF THE HOUSE OF REPRESENTATIVES AND SENATE BY JANUARY 1, 2027; TO PROVIDE THAT THE PILOT PROGRAM SHALL BE MADE AVAILABLE TO ALL ELEMENTARY STUDENTS IN KINDERGARTEN THROUGH GRADE 3 IN SCHOOLS WITHIN THE JACKSON PUBLIC SCHOOL DISTRICT; TO PROVIDE THAT PRIORITY FOR INCLUSION IN AN EXPANSION OF THE PILOT PROGRAM SHALL BE GIVEN TO SCHOOLS WITHIN EACH CONGRESSIONAL DISTRICT IN ELIGIBLE SCHOOLS IN \"D\" AND \"F\" RATED SCHOOL DISTRICTS HAVING PROPORTIONALLY THE LARGEST POPULATION OF UNDERSERVED AT-RISK FOUR-YEAR-OLD CHILDREN; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

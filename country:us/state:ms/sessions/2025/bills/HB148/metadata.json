@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB148",
+  "title": "Safeguarding Teens from Out-of-State (abortion) Procedures Act; create felony for assisting minors in procuring abortion.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb148"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tullos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tullos\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0148IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0148IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0148IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Tullos.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0148.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"SAFEGUARDING TEENS FROM OUT-OF-STATE (ABORTION) PROCEDURES (STOP) ACT\"; TO DECLARE CERTAIN LEGISLATIVE FINDINGS; TO DEFINE CERTAIN TERMS; TO CREATE A FELONY OFFENSE FOR PROCURING AN ABORTION OR ABORTION-INDUCING DRUG FOR A MINOR GIRL OR FOR AIDING IN THE PROCUREMENT OF AN ABORTION BY HARBORING OR TRANSPORTING A MINOR GIRL WITH THE INTENT TO CONCEAL THE ABORTION FROM THE CHILD'S PARENTS; TO DECLARE THAT IT IS NOT AN AFFIRMATIVE DEFENSE THAT THE ABORTION OCCURRED IN ANOTHER STATE; TO AUTHORIZE CIVIL REMEDIES FOR VIOLATIONS OF THIS ACT; TO AUTHORIZE THE LEGISLATURE TO APPOINT MEMBERS TO INTERVENE IN ANY CASE CHALLENGING THE CONSTITUTIONALITY AND ENFORCEABILITY OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

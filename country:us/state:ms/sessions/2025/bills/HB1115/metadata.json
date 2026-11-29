@@ -1,0 +1,135 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1115",
+  "title": "Disruptive students; prescribe procedures for alternative placement and eventual reintegration into traditional school setting.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1115"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tubb",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tubb\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blackwell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Blackwell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Byrd",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Byrd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Morgan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Morgan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1115IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1115IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1115IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Tubb.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Blackwell.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Byrd.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Morgan.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1115.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THE STATE DEPARTMENT OF EDUCATION AND THE MISSISSIPPI DEPARTMENT OF MENTAL HEALTH SHALL DEVELOP THE FRAMEWORK AND GUIDELINES TO BE USED BY PUBLIC SCHOOLS FOR THE PURPOSE OF PROVIDING MENTAL HEALTH ASSESSMENTS AND SCREENINGS TO PUBLIC SCHOOL STUDENTS IN KINDERGARTEN THROUGH GRADE 12 IN ORDER TO ADEQUATELY ASSESS, ADDRESS AND PREVENT HABITUALLY DISRUPTIVE STUDENT BEHAVIOR, APPROACHES TO ALTERNATIVE PLACEMENT AND REINTEGRATION INTO THE TRADITIONAL CLASSROOM SETTING; TO REQUIRE THE STATE BOARD OF EDUCATION AND THE MISSISSIPPI DEPARTMENT OF MENTAL HEALTH TO DEVELOP THE FRAMEWORK AND GUIDELINES FOR USE BY PUBLIC SCHOOLS IN PROVIDING COMPREHENSIVE, COORDINATED MENTAL HEALTH PREVENTION, SCREENINGS AND ASSESSMENTS, EARLY INTERVENTION AND TREATMENT SERVICES FOR PUBLIC SCHOOL STUDENTS; TO PRESCRIBE THE MINIMUM REQUIREMENTS FOR THE FRAMEWORK AND GUIDELINES; TO CREATE THE CHILDREN'S MENTAL HEALTH PARTNERSHIP, WHICH SHALL BE RESPONSIBLE FOR DEVELOPING THE ASSESSMENTS AND SCREENERS TO BE USED BY CERTIFIED SCHOOL EMPLOYEES TO DETECT ANY MENTAL HEALTH DEFICIENCIES IN STUDENTS; TO PRESCRIBE THE COMPOSITION OF THE PARTNERSHIP; TO REQUIRE THE STATE BOARD OF EDUCATION TO DEVELOP AND IMPLEMENT A POLICY REQUIRING ALL PUBLIC SCHOOL DISTRICTS TO PROVIDE MENTAL HEALTH SCREENINGS AND ASSESSMENTS TO STUDENTS IN KINDERGARTEN THROUGH GRADE 12, WHO EXHIBIT SIGNS OF MENTAL DISTRESS, INCAPACITY AND HABITUALLY DISRUPTIVE BEHAVIOR; TO PRESCRIBE THE MINIMUM REQUIREMENTS OF THE POLICY CONTENT; TO REQUIRE EVERY PUBLIC SCHOOL DISTRICT TO DEVELOP A POLICY FOR INCORPORATING SOCIAL AND EMOTIONAL DEVELOPMENT INTO THE DISTRICT'S EDUCATIONAL PROGRAM; TO AMEND SECTIONS 37-3-85, 37-7-301, 37-11-1, 37-11-18.1, 37-11-55, 37-11-57, 37-13-92, MISSISSIPPI CODE OF 1972, TO PRESCRIBE AUTHORITY TO AND THE PROCESSES REQUIRED BY THE STATE BOARD OF EDUCATION AND THE LOCAL GOVERNING SCHOOL BOARDS TO IMPLEMENT POLICIES AND PROCEDURES TO ADDRESS HABITUALLY DISRUPTIVE STUDENTS, THE COMPONENTS TO BE INCLUDED IN ANY BEHAVIOR MODIFICATION PLAN DEVELOPED FOR THE STUDENT, CONSIDERATIONS FOR ALTERNATIVE PLACEMENT AND PETITIONING THE YOUTH COURT FOR CONSIDERATION OF PLACEMENT IN THE YOUTH CHALLENGE PROGRAM; TO BRING FORWARD SECTION 37-11-29, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENTS; TO AMEND SECTION 43-27-203, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

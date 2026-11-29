@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB904",
+  "title": "Abortion; repeal prohibition of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb904"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Banks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Banks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0904IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0904IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0904IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Banks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0904.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REPEAL SECTION 41-41-45, MISSISSIPPI CODE OF 1972, WHICH PROHIBITS ABORTION EXCEPT FOR THE PRESERVATION OF THE MOTHER'S LIFE OR WHERE THE PREGNANCY IS CAUSED BY RAPE; TO REPEAL SECTION 97-3-3, MISSISSIPPI CODE OF 1972, WHICH CREATES A FELONY CRIME FOR ANY PERSON WHO WILLFULLY AND KNOWINGLY CAUSES ANY PREGNANT WOMAN TO ABORT OR MISCARRY A CHILD; TO REPEAL SECTION 97-3-4, MISSISSIPPI CODE OF 1972, WHICH CREATES A FELONY CRIME FOR ALLOWING A CHILD DELIVERED IN FAILED ABORTION TO DIE; TO REPEAL SECTION 97-3-5, MISSISSIPPI CODE OF 1972, WHICH CREATES A MISDEMEANOR CRIME FOR ANY PERSON WHO PROVIDES AN INSTRUMENT OR MEDICINE TO ASSIST A WOMAN IN OBTAINING AN ABORTION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

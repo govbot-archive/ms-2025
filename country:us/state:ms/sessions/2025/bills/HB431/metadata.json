@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB431",
+  "title": "Housing Loan Assistance Pilot Program; create and authorize issuance of bonds to provide funds for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Housing",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb431"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Housing;Ways and Means",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0400-0499/HB0431IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0431IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0431IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Clark.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0431.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE HOUSING LOAN ASSISTANCE PILOT PROGRAM TO BE ADMINISTERED BY THE MISSISSIPPI DEVELOPMENT AUTHORITY FOR THE PURPOSE OF PROVIDING LOANS TO CERTAIN PERSONS TO REPAIR AN EXISTING HOME OR TO CONSTRUCT A NEW HOME; TO AUTHORIZE THE ISSUANCE OF $3,000,000.00 IN STATE GENERAL OBLIGATION BONDS TO PROVIDE FUNDS FOR THE HOUSING LOAN ASSISTANCE PILOT PROGRAM; TO CREATE THE HOUSING LOAN ASSISTANCE BOND SINKING FUND FOR THE PURPOSE OF PROVIDING THAT THE PRINCIPAL AND INTEREST ON THE BONDS AUTHORIZED UNDER THIS ACT WILL BE PAID PRIMARILY FROM CERTAIN FEES AUTHORIZED BY THIS ACT; TO AMEND SECTION 25-7-9, MISSISSIPPI CODE OF 1972, TO CREATE AN ADDITIONAL FEE FOR RECORDING DEEDS AND DEEDS OF TRUSTS WITH THE OFFICE OF THE CHANCERY CLERK; TO REQUIRE THE CHANCERY CLERK TO REMIT SUCH FEES TO THE MISSISSIPPI DEVELOPMENT AUTHORITY TO BE DEPOSITED INTO THE HOUSING LOAN ASSISTANCE BOND SINKING FUND; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

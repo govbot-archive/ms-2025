@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2893",
+  "title": "Health-care decisions; require parental consent for those affecting unemancipated minors with limited exceptions.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2893"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A;Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: JA To PH",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wiggins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wiggins\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Robinson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robinson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2800-2899/SB2893IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2893IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2893IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Wiggins.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Robinson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2893.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 41-41-3, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A PARENT OF AN UNEMANCIPATED MINOR HAS THE FUNDAMENTAL RIGHT TO DIRECT THE UPBRINGING, EDUCATION AND CARE, INCLUDING HEALTH CARE, OF THE MINOR, AND THAT GOVERNMENT SHALL NOT SUBSTANTIALLY BURDEN THAT RIGHT UNLESS IT DEMONSTRATES THAT DOING SO FURTHERS A COMPELLING GOVERNMENTAL INTEREST AND IS THE LEAST RESTRICTIVE MEANS OF FURTHERING SUCH INTEREST; TO REQUIRE PARENTAL CONSENT BEFORE PROVIDING HEALTH CARE TO AN UNEMANCIPATED MINOR, WITH CERTAIN EXCEPTIONS; TO AUTHORIZE AND EMPOWER CERTAIN INDIVIDUALS TO CONSENT ON BEHALF OF AN UNEMANCIPATED MINOR IF A PARENT'S RIGHT TO MAKE HEALTH CARE DECISIONS ON BEHALF OF THE MINOR HAS BEEN SUSPENDED OR TERMINATED; TO PROVIDE THAT THOSE WHO REASONABLY RELY IN GOOD FAITH ON AN INDIVIDUAL'S REPRESENTATION THAT THE INDIVIDUAL IS A MINOR'S PARENT SHALL NOT INCUR LIABILITY; TO REPEAL SECTION 41-41-13, MISSISSIPPI CODE OF 1972, WHICH PROVIDES THAT A LICENSED PHYSICIAN OR NURSE PRACTITIONER WHO TREATS A MINOR FOR A VENEREAL DISEASE IS NOT OBLIGATED TO OBTAIN CONSENT FROM OR TO INFORM A PARENT OR GUARDIAN OF SUCH TREATMENT; TO REPEAL SECTION 41-41-14, MISSISSIPPI CODE OF 1972, WHICH PROVIDES THAT ANY LICENSED PHYSICIAN OR PSYCHOLOGIST WHO CONSULTS WITH OR PRESCRIBES MEDICATION FOR A MINOR OF AT LEAST 15 YEARS OF AGE FOR MENTAL OR EMOTIONAL PROBLEMS CAUSED BY OR RELATED TO ALCOHOL OR DRUGS IS NOT OBLIGATED TO OBTAIN THE CONSENT OF THE SPOUSE, PARENT OR GUARDIAN OF SAID MINOR; TO AMEND SECTION 41-42-7, MISSISSIPPI CODE OF 1972, TO REMOVE FROM CERTAIN INDIVIDUALS AND ENTITIES THE AUTHORITY TO REFER A MINOR FOR CONTRACEPTIVE SUPPLIES AND INFORMATION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

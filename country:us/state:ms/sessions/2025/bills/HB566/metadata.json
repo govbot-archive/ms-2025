@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB566",
+  "title": "\"Mental Awareness Program for School Act\"; enact to require schools to provide mental health service providers and certain trauma-in-formal training.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb566"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Creekmore IV",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Felsher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Felsher\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Anthony",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anthony\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0566IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0566IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0566IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Felsher.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Anthony.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0566.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MENTAL AWARENESS PROGRAM FOR SCHOOLS; TO AMEND SECTION 37-3-89, MISSISSIPPI CODE OF 1972, TO REQUIRE MENTAL AWARENESS AND TRAUMA-INFORMED APPROACHES IN EDUCATOR PREPARATION PROGRAMS; TO DEFINE TRAUMA-INFORMED APPROACHES; TO AMEND SECTION 37-9-79, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT PUBLIC SCHOOL DISTRICTS AND PUBLIC CHARTER SCHOOLS SHALL HAVE AT LEAST ONE SCHOOL COUNSELOR OR MENTAL HEALTH SERVICES PROVIDER PER 250 STUDENTS; TO AUTHORIZE UNDERFUNDED AND UNDERSTAFFED SCHOOLS TO EMPLOY ONE SCHOOL COUNSELOR TO SERVICE ALL THE SCHOOLS IN THE EMPLOYING SCHOOL DISTRICT; TO PROVIDE FOR THE DISTRIBUTION OF TIME AND DUTIES WITHIN SUCH DISTRICTS; TO REQUIRE SCHOOL COUNSELORS OR SCHOOL-BASED MENTAL HEALTH SERVICES PROVIDERS TO CREATE A TRAUMA-INFORMED TEAM FOR EACH SCHOOL; TO REQUIRE SCHOOL DISTRICTS AND PUBLIC CHARTER SCHOOLS TO REPORT THE NUMBER AND PLACEMENT OF SCHOOL COUNSELORS IN THE DISTRICT TO THE DEPARTMENT OF EDUCATION; TO AUTHORIZE SCHOOL DISTRICTS TO ENTER INTO A MEMORANDUM OF AGREEMENT WITH A NATIONALLY RECOGNIZED SOCIAL WORK CONSORTIUM AND CERTAIN STATE INSTITUTIONS OF HIGHER LEARNING TO PLACE MASTER'S LEVEL GRADUATE STUDENTS INTO SCHOOLS AS SCHOOL COUNSELORS UNDER A SUPERVISED INTERNSHIP PROGRAM; TO CREATE NEW SECTION 37-9-80, MISSISSIPPI CODE OF 1972, WHICH REQUIRES THE DEPARTMENT OF EDUCATION, IN COLLABORATION WITH THE DEPARTMENT OF MENTAL HEALTH, TO CREATE A TOOLKIT TO ASSIST SCHOOLS IN IMPLEMENTING TRAUMA-INFORMED APPROACHES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB140",
+  "title": "\"Mobile Personal Hygiene Pilot Program Act of 2025\"; create and authorize JSU to administer.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb140"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bell (65th)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bell (65th)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0140IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0140IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0140IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Bell_(65th).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0140.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE \"MOBILE PERSONAL HYGIENE PILOT PROGRAM ACT OF 2025\"; TO PROVIDE THAT PILOT PROGRAM SHALL BE A THREE-YEAR PROGRAM ADMINISTERED BY THE JACKSON STATE UNIVERSITY SCHOOL OF PUBLIC HEALTH IN CONJUNCTION WITH THE AARON AND OLLYE SHIRLEY FOUNDATION; TO REQUIRE THE UNIVERSITY AND THE FOUNDATION TO ENTER INTO A MEMORANDUM OF UNDERSTANDING FOR THE DONATION, USE, MAINTENANCE AND GARAGING OF A CIRCULATOR BUS, OR OTHER UNIVERSITY-OWNED OR FOUNDATION-OWNED VEHICLE APPROPRIATE FOR THE PURPOSE OF THE PILOT PROGRAM, TO BE USED AS THE MOBILE PERSONAL HYGIENE FACILITY; TO REQUIRE AN ANNUAL REPORT TO BE SUBMITTED TO THE LEGISLATURE AND TO THE MISSISSIPPI INTERAGENCY COUNCIL ON HOMELESSNESS; TO ESTABLISH IN THE STATE TREASURY A SPECIAL FUND TO BE DESIGNATED AS THE MOBILE PERSONAL HYGIENE FACILITY FUND; TO PROVIDE FOR FUNDING TO THE PILOT PROGRAM ON A PHASED-IN BASIS THROUGH LEGISLATIVE APPROPRIATION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

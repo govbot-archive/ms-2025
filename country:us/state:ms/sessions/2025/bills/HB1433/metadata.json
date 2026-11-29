@@ -1,0 +1,126 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1433",
+  "title": "The \"Flexible and Rightful Education Enrollment (FREE) Act;\" establish for students in \"D\" and \"F\" schools and districts.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1433"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died On Calendar",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1433CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1433CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1433IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1433IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1433CS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Roberson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1433.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE \"MISSISSIPPI QUALITY DESERT EDUCATIONAL ENROLLMENT AND TRANSFER SCHOLARSHIP ACT\" (QDESA) FOR THE PURPOSE OF EXPANDING ACCESS TO HIGHER PERFORMING SCHOOLS AND ACCREDITED NONPUBLIC SCHOOLS FOR STUDENTS ENROLLED IN CERTAIN SCHOOLS AND DISTRICTS RATED AS \"D\" OR \"F\" BY THE STATE DEPARTMENT OF EDUCATION; TO PRESCRIBE TERMS AND DEFINITIONS; TO PRESCRIBE THE QUALIFICATIONS OF ELIGIBILITY; TO PROVIDE THAT A PARENT OR LEGAL GUARDIAN WHOSE CHILD HAS BEEN ENROLLED IN A \"D\" OR \"F\" RATED SCHOOL OR DISTRICT WITHIN THE LAST FIVE YEARS, BEGINNING WITH THE 2020 ACADEMIC YEAR, MAY MAKE APPLICATION TO ENROLL HIS OR HER CHILD IN A HIGHER PERFORMING PUBLIC SCHOOL, SCHOOL DISTRICT OR ACCREDITED NONPUBLIC SCHOOL; TO PROVIDE THAT FUNDING FOR TRANSFERRED STUDENTS SHALL BE EQUIVALENT TO THE FULL BASE PER-PUPIL STATE FUNDING AS DETERMINED UNDER MISSISSIPPI STUDENT FUNDING FORMULA; TO PROVIDE THE PURPOSES FOR WHICH QDESA FUNDS MAY BE USED; TO PROVIDE THAT IF A PARENT OR LEGAL GUARDIAN CHOOSES TO ENROLL HIS OR HER CHILD IN AN ACCREDITED NONPUBLIC SCHOOL, QDESA FUNDS SHALL BE PAID AS A REIMBURSEMENT FOR CERTAIN EDUCATIONAL RELATED EXPENSES; TO PROVIDE THAT REIMBURSEMENT PAYMENT SHALL BE MADE ON A MONTHLY BASIS UPON APPROVAL OF SUBMITTED EXPENSES; TO PROVIDE THAT THE SIBLINGS OF ELIGIBLE STUDENTS WHO QUALIFY TO RECEIVE A QDESA MAY ALSO RECEIVE A QDESA UPON THE SUBMISSION OF AN APPLICATION BY THE PARENT OR LEGAL GUARDIAN; TO PROVIDE THAT A TRANSFEREE DISTRICT OR NONPUBLIC SCHOOL MAY, BUT IS NOT REQUIRED TO, PROVIDE TRANSPORTATION FOR TRANSFERRING STUDENTS; TO REQUIRE APPLICATIONS TO BE SUBMITTED TO THE TRANSFEREE SCHOOL, DISTRICT OR NONPUBLIC SCHOOL DURING AN ANNUAL ENROLLMENT PERIOD ESTABLISHED BY THE STATE DEPARTMENT OF EDUCATION; TO PROVIDE THAT A TRANSFEREE SCHOOL DISTRICT OR NONPUBLIC SCHOOL MAY ACCEPT STUDENTS BASED ON  CAPACITY TO ENROLL THE CHILD FOR ATTENDANCE; TO REQUIRE TRANSFEREE DISTRICTS AND NONPUBLIC SCHOOLS TO ESTABLISH PUBLICLY ACCESSIBLE TRANSPARENT CAPACITY POLICIES; TO REQUIRE THAT THE STATE DEPARTMENT OF EDUCATION SHALL DEVELOP RULES, ANNUALLY REVIEW AND REPORT ON SPECIFIED INFORMATION SUBMITTED BY PUBLIC SCHOOLS, DISTRICTS AND ACCREDITED NONPUBLIC SCHOOLS; TO REQUIRE THE STATE DEPARTMENT OF EDUCATION TO AUDIT REIMBURSEMENTS FOR NONPUBLIC SCHOOL EXPENSES TO ENSURE COMPLIANCE AND PUBLISH FINDINGS AND RECOMMENDATIONS FOR LEGISLATIVE OR REGULATORY ADJUSTMENTS; TO ESTABLISH THE QUALITY DESERT ENROLLMENT AND TRANSFER SCHOLARSHIP FUND AND TO PROVIDE FOR ITS MANNER OF FUNDING; TO AMEND SECTIONS 37-15-29 AND 37-15-31, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS, TO AUTHORIZE TRANSFERS WITHOUT SCHOOL BOARD CONSENT IN CERTAIN CIRCUMSTANCES; TO CREATE THE \"MISSISSIPPI FOSTER CHILD EDUCATION SCHOLARSHIP ACCOUNT PROGRAM ACT\" FOR THE PURPOSE OF ESTABLISHING EDUCATION SCHOLARSHIP ACCOUNTS (FESAS) FOR FOSTER PARENTS, GUARDIANS OR RESPONSIBLE AGENCY OFFICIALS OF THE DEPARTMENT OF CHILD PROTECTION SERVICES FOR FOSTER CHILDREN; TO PRESCRIBE THE CRITERIA FOR DETERMINING ELIGIBILITY FOR PARTICIPATION IN THE PROGRAM AND RECEIPT OF PROGRAM FUNDS; TO PROVIDE FOR THE FUNDING OF EACH STUDENT'S FESA; TO STIPULATE THE OBLIGATIONS OF FOSTER PARENTS, LEGAL GUARDIANS, RESPONSIBLE CPS OFFICIALS, STUDENTS AND SCHOOLS TO BECOME AND REMAIN ELIGIBLE FOR PARTICIPATION; TO PRESCRIBE THE DUTIES OF THE DEPARTMENT OF EDUCATION REGARDING THE ADMINISTRATION OF THE FUNDS; TO REQUIRE PEER TO PREPARE A BIENNIAL REPORT ON THE SUFFICIENCY OF FUNDING FOR FESAS AND STUDENT PERFORMANCE AND ASSESSMENT EVALUATION BEGINNING IN 2027 AND EVERY TWO YEARS THEREAFTER; TO PROVIDE FOR THE ADMINISTRATIVE, FINANCIAL AND ACADEMIC ACCOUNTABILITY STANDARDS TO BE ADHERED TO BY PARTICIPATING SCHOOLS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1246",
+  "title": "\"Requiring Efficiency For Our College and Universities System (REFOCUS) Act\"; create to establish task force and to curtail discriminatory indoctrination.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Universities and Colleges"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1246"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Universities and Colleges;Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scoggin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scoggin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1246IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1246IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1246IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scoggin.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1246.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE \"REQUIRING EFFICIENCY FOR OUR COLLEGES AND UNIVERSITIES SYSTEM (REFOCUS) ACT\"; TO ESTABLISH THE \"MISSISSIPPI UNIVERSITY SYSTEM EFFICIENCY TASK FORCE\" TO EXAMINE THE EFFICIENCY AND EFFECTIVENESS OF THE PUBLIC UNIVERSITY SYSTEM IN MISSISSIPPI, AS IT RELATES TO THE UNIVERSITIES' COLLECTIVE MISSION OF ENROLLING AND GRADUATING MORE DEGREED MISSISSIPPIANS AND RETAINING THEM IN THE STATE, AND ANTICIPATED NATIONWIDE CHALLENGES WITH REGARD TO DEMOGRAPHIC SHIFTS AND A PROJECTED OVERALL DECLINE IN ENROLLMENT; TO REQUIRE THE TASK FORCE TO DEVELOP RECOMMENDATIONS TO THE LEGISLATURE ON CHANGES TO POLICY AND LAWS IN MISSISSIPPI WITH A GOAL OF INCREASING THE EFFICIENCY OF THE PUBLIC UNIVERSITY SYSTEM IN THE STATE; TO SET THE MEMBERSHIP OF THE TASK FORCE; TO PROVIDE FOR OTHER PROVISIONS RELATED THERETO, INCLUDING PER DIEM AND VOTING; TO ESTABLISH THE PURPOSE OF SECTION 4 OF THIS ACT; TO DEFINE TERMS; TO REQUIRE PUBLIC INSTITUTIONS OF HIGHER LEARNING AND COMMUNITY COLLEGES TO ENSURE THAT EACH UNIT DOES NOT ESTABLISH OR MAINTAIN A DIVERSITY, EQUITY AND INCLUSION OFFICE; TO ENSURE UNIVERSITIES AND COLLEGES TREAT EACH STUDENT, FACULTY, AND STAFF MEMBER FAIRLY; TO REQUIRE UNIVERSITIES AND COLLEGES TO MAKE A REPORT TO THEIR RESPECTIVE GOVERNING BOARDS; TO REQUIRE THE GOVERNING BOARDS TO MAKE REPORTS TO THE LEGISLATURE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1407",
+  "title": "Mississippi On-Farm Sales and Food Freedom Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Agriculture",
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1407"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Agriculture;Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eubanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eubanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1407IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1407IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1407IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Eubanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1407.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI ON-FARM SALES AND FOOD FREEDOM ACT; TO DEFINE CERTAIN TERMS; TO PROHIBIT ANY COUNTY, MUNICIPALITY OR OTHER POLITICAL SUBDIVISION OF THIS STATE FROM REGULATING CERTAIN PRACTICES INVOLVED IN THE PRODUCTION OF AGRICULTURAL OR FARM PRODUCTS ON ANY PRIVATE PROPERTY; TO PROHIBIT ANY COUNTY, MUNICIPALITY OR OTHER POLITICAL SUBDIVISION FROM RESTRICTING THE RETAIL SALE OR DISTRIBUTION OF UNPROCESSED AGRICULTURAL OR FARM PRODUCTS GROWN OR RAISED IN THIS STATE DIRECTLY FROM THE PRODUCER TO THE CONSUMER; TO PROHIBIT ANY COUNTY, MUNICIPALITY OR OTHER POLITICAL SUBDIVISION FROM REQUIRING ANY PERMIT FOR THE GROWING OR RAISING OF AGRICULTURAL PRODUCTS ON CERTAIN PROPERTIES WHEN THOSE PRODUCTS ARE USED FOR NONCOMMERCIAL PURPOSES; TO CLARIFY THAT THIS ACT MAY NOT BE CONSTRUED TO GIVE INDIVIDUAL RIGHTS THAT SUPERSEDE ANY LOCAL ZONING ORDINANCE OR NUISANCE LAW; TO REQUIRE AGRICULTURAL OR FARM PRODUCTS SOLD UNDER THIS ACT TO BE CLEARLY MARKED AND LABELED WITH A \"BUYERS BEWARE\" LABEL OUTLINING THE INHERENT RISK ASSOCIATED WITH CONSUMING UNPROCESSED PRODUCTS; TO AMEND SECTION 75-31-65, MISSISSIPPI CODE OF 1972, TO REVISE THE PROVISIONS RELATING TO THE INCIDENTAL SALES OF RAW GOAT MILK OR RAW MILK PRODUCTS TO INCLUDE MILK PRODUCED FROM COWS; TO AMEND SECTION 69-3-11, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

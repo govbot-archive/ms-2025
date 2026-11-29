@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2335",
+  "title": "Mississippi Parental Responsibility Act of 2025; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2335"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division B",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fillingane",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fillingane\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2300-2399/SB2335IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2335IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2335IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Fillingane.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2335.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE MISSISSIPPI PARENTAL RESPONSIBILITY ACT OF 2025; TO PROVIDE THAT IT SHALL BE UNLAWFUL FOR ANY PARENT OR GUARDIAN TO NEGLIGENTLY, INTENTIONALLY, KNOWINGLY OR RECKLESSLY COMMIT ANY ACT OR OMITS THE PERFORMANCE OF ANY DUTY, WHICH ACT OR OMISSION CONTRIBUTES TO, OR TENDS TO CONTRIBUTE TO THE CRIMINAL ACTION OF ANY CHILD WHO IS CONVICTED AS AN ADULT IN CIRCUIT COURT; TO PROVIDE CRIMINAL PENALTIES FOR A VIOLATION OF THE SECTION; TO AMEND SECTION 97-5-39, MISSISSIPPI CODE OF 1972, TO REVISE THE INTENT REQUIREMENT OF THE CRIME OF CONTRIBUTING TO THE NEGLECT OR DELINQUENCY OF A CHILD TO INCLUDE CRIMINAL NEGLIGENCE; TO PROVIDE FOR FELONY CRIMINAL PENALTIES FOR A SECOND OR SUBSEQUENT OFFENSE UNDER THIS SECTION; TO AMEND SECTION 93-13-2, MISSISSIPPI CODE OF 1972, TO REMOVE THE LIMIT TO THE AMOUNT OF RECOVERABLE DAMAGES AND COURT COSTS FROM A PARENT OF A MINOR CHILD WHO MALICIOUSLY AND WILLFULLY DAMAGES OR DESTROYS REAL PROPERTY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2651",
+  "title": "Campaign finance laws; SOS to report to the Attorney General regarding judicial enforcement for violations of.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2651"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Elections",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died On Calendar",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "England",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"England\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2651CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2651CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2651IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2651IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2651CS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/England.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2651.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-801, MISSISSIPPI CODE OF 1972, TO AMEND DEFINITIONS RELATED TO THE CHAPTER OF CAMPAIGN FINANCE LAWS; TO AMEND SECTION 23-15-803, MISSISSIPPI CODE OF 1972, TO REQUIRE THAT A CANDIDATE OR POLITICAL COMMITTEE MUST FILE A STATEMENT OF ORGANIZATION BEFORE ACCEPTING ANY CONTRIBUTIONS; TO PROVIDE THE REQUIRED CONTENT OF THE STATEMENT OF ORGANIZATION; TO PROVIDE THAT THE SECRETARY OF STATE SHALL IMPOSE ADMINISTRATIVE PENALTIES AGAINST CANDIDATE AND POLITICAL COMMITTEES FOR FAILING TO COMPLY WITH THE REQUIREMENT OF THIS CHAPTER; TO PROVIDE PENALTIES FOR FAILING TO COMPLY WITH THIS CHAPTER; TO PROVIDE THAT THE ATTORNEY GENERAL OR A DISTRICT ATTORNEY WITH PROPER JURISDICTION SHALL PURSUE JUDICIAL ENFORCEMENT AT THE REQUEST OF THE SECRETARY OF STATE; TO AMEND SECTIONS 23-15-811 AND 23-15-813, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AMEND SECTION 23-15-815, MISSISSIPPI CODE OF 1972, TO PROVIDE THE SECRETARY OF STATE WITH THE DUTY AND POWER TO OVERSEE THE FORMS AND PROCESSES DESCRIBED HEREIN; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB911",
+  "title": "Abandoned motor vehicles on private property; regulate complaint process and removal of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb911"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sanford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sanford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0911IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0911IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0911IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Sanford.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0911.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 63-21-201, MISSISSIPPI CODE OF 1972, TO REVISE DEFINITIONS FOR THE PROVISIONS OF LAW THAT REGULATE ABANDONED MANUFACTURED OR MOBILE HOMES BY ADDING DEFINITIONS FOR ABANDONED MOTOR VEHICLES, LANDOWNERS AND THE COMMISSIONER OF REVENUE; TO AMEND SECTION 63-21-203, MISSISSIPPI CODE OF 1972, TO REQUIRE A REPORT OF ABANDONMENT TO THE LAW ENFORCEMENT AGENCY OF THE MUNICIPALITY OR COUNTY IN WHICH THE ABANDONED MOTOR VEHICLE, MANUFACTURED HOME OR MOBILE HOME IS LOCATED; TO AMEND SECTION 63-21-205, MISSISSIPPI CODE OF 1972, TO ADD MOTOR VEHICLES TO THE COMPLAINT FILING; TO AMEND SECTION 63-21-207, MISSISSIPPI CODE OF 1972, TO REQUIRE A DETERMINATION AS TO WHETHER A MOTOR VEHICLE IS INOPERABLE IN THE FINDINGS; TO AMEND SECTION 63-21-209, MISSISSIPPI CODE OF 1972, TO PROVIDE DUTIES FOR THE COMMISSIONER OF THE DEPARTMENT OF REVENUE; TO AUTHORIZE THE DEPARTMENT OF REVENUE TO CHARGE REASONABLE FEES TO RECEIVE AND PROCESS COMPLAINTS REGARDING ABANDONMENT OF MOTOR VEHICLES, MANUFACTURED HOMES OR MOBILE HOMES; TO AMEND SECTION 63-21-211, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE COMMISSIONER OF THE DEPARTMENT OF REVENUE TO CONTRACT WITH THE SHERIFF OF THE COUNTY IN WHICH THE ABANDONED PROPERTY IS LOCATED TO ADVERTISE FOR THE SALE OF THE ABANDONED PROPERTY; TO AMEND SECTION 63-21-213, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE COMMISSIONER OF THE DEPARTMENT OF REVENUE TO CONTRACT WITH THE SHERIFF OF THE COUNTY IN WHICH THE ABANDONED PROPERTY IS LOCATED TO CONDUCT THE SALE OF THE ABANDONED PROPERTY; TO AMEND SECTION 63-21-215, MISSISSIPPI CODE OF 1972, TO ADD STORAGE FEES AS A FORM OF INDEBTEDNESS TO BE COLLECTED; TO AMEND SECTIONS 63-21-217 AND 63-21-219, MISSISSIPPI CODE OF 1972, TO DESCRIBE HOW STORAGE FEES MUST BE CALCULATED FOR PURPOSES OF THIS ACT; TO AMEND SECTION 63-21-221, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE DEPARTMENT OF REVENUE TO REQUIRE A SURETY BOND IN ITS DISCRETION; TO AMEND SECTION 63-21-223, MISSISSIPPI CODE OF 1972, TO INCLUDE MOTOR VEHICLES IN THE PROVISION OF LAW THAT CREATES A GOOD FAITH DEFENSE AGAINST LIABILITY FOR A PERSON WHO FILES A COMPLAINT; TO AMEND SECTION 63-23-3, MISSISSIPPI CODE OF 1972, TO EXCLUDE ABANDONED MOTOR VEHICLES OF AUTOMOBILE DEALERS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

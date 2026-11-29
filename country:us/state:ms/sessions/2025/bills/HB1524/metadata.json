@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1524",
+  "title": "School district administrative consolidation; require for all public school districts in Washington County.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1524"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1524IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1524IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1524IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Roberson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1524.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CODIFY SECTION 37\u00967\u0096104.9, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT IN WASHINGTON COUNTY THERE SHALL BE AN ADMINISTRATIVE CONSOLIDATION INTO TWO SCHOOL DISTRICTS TO BE DESIGNATED AS THE GREENVILLE PUBLIC SCHOOL DISTRICT AND WASHINGTON CONSOLIDATED SCHOOL DISTRICT; TO AUTHORIZE AND DIRECT THE STATE BOARD OF EDUCATION TO DEVELOP AND PROMULGATE A CONSOLIDATION ORDER FOR THE SCHOOL DISTRICTS IN SAID COUNTY UNDER CERTAIN STANDARDS; TO PROVIDE FOR TWO NEW BOARDS OF TRUSTEES TO BE ELECTED IN SUCH CONSOLIDATED SCHOOL DISTRICT IN A NOVEMBER 2026 SPECIAL ELECTION; TO DIRECT THE STATE BOARD OF EDUCATION TO ADMINISTRATIVELY CONSOLIDATE ANY SCHOOL DISTRICT WHICH DOES NOT VOLUNTARILY FOLLOW THE CONSOLIDATION ORDER; TO ABOLISH THE FORMER SCHOOL BOARDS FOLLOWING THE ADMINISTRATIVE CONSOLIDATION AND PROVIDE FOR THE TRANSFER OF SCHOOL DISTRICT ASSETS AND LIABILITIES; TO PROVIDE FOR EXECUTION OF TEACHER AND SCHOOL DISTRICT EMPLOYEE CONTRACTS IN THE NEW SCHOOL DISTRICTS AND TO PROVIDE FOR THE PREPARATION OF SCHOOL DISTRICT BUDGETS IN THE NEW SCHOOL DISTRICTS; TO DIRECT THE STATE BOARD OF EDUCATION TO PROMULGATE REGULATIONS TO IMPLEMENT SUCH ADMINISTRATIVE CONSOLIDATION; TO AMEND SECTION 37\u00967\u0096103, MISSISSIPPI CODE OF 1972, IN CONFORMITY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

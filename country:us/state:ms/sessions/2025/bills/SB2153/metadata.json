@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2153",
+  "title": "Department of Education; require to review information and make recommendations to improve school district effectiveness.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2153"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Younger",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Younger\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2100-2199/SB2153IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2100-2199/SB2153IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2100-2199/SB2153IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Younger.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2153.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 37-3-5, MISSISSIPPI CODE OF 1972, TO REQUIRE THE DEPARTMENT OF EDUCATION TO COLLECT CERTAIN INFORMATION AND MAKE CERTAIN RECOMMENDATIONS REGARDING SCHOOL DISTRICT TECHNOLOGY AND PLANS ADDRESSING TECHNOLOGY DISASTER RECOVERY; TO AMEND SECTION 37-9-59, MISSISSIPPI CODE OF 1972, TO REQUIRE THE DEPARTMENT OF EDUCATION TO SET STANDARDS REGARDING INVESTIGATIONS OF SCHOOL DISTRICT PERSONNEL; TO AMEND SECTION 37-13-137, MISSISSIPPI CODE OF 1972, TO REQUIRE THE DEPARTMENT OF EDUCATION TO PROVIDE SCHOOL DISTRICTS WITH SUPPORT TO MAKE THEM MORE EFFICIENT AND EFFECTIVE PLANNERS OF SCHOOL NUTRITION PROGRAMS; TO AMEND SECTION 37-37-1, MISSISSIPPI CODE OF 1972, TO REQUIRE THE DEPARTMENT OF EDUCATION TO ANNUALLY REVIEW ITS ACCOUNTING PROCEDURES AND REQUIREMENTS FOR SCHOOL DISTRICTS TO ASSIST DISTRICTS IN PROVIDING GREATER DETAIL, CLARITY AND ACCURACY OF DISTRICT REVENUES AND EXPENSES; TO REQUIRE THE DEPARTMENT OF EDUCATION TO REPORT ANY RECOMMENDATIONS TO THE STATE BOARD OF EDUCATION, THE MISSISSIPPI HOUSE AND SENATE EDUCATION COMMITTEES, AND THE PEER COMMITTEE NO LATER THAN DECEMBER 14 OF EACH YEAR; TO AMEND SECTION 37-41-13, MISSISSIPPI CODE OF 1972, TO REQUIRE THE DEPARTMENT OF EDUCATION TO DEVELOP GUIDANCE FOR SCHOOL DISTRICTS TO USE IN ASSESSING AND OPTIMIZING BUS ROUTES FOR IMPROVING TRANSPORTATION SERVICES AND REDUCING COSTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2538",
+  "title": "Mississippi School Safety Act of 2019; make various updates to.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2538"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Parker",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Parker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Boyd",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Williams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2538IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2538IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2538IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Parker.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Williams.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2538.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 37-3-83, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE SCHOOL SAFETY GRANT PROGRAM MAY OFFER MENTORING OR OTHER COMMUNITY-BASED POLICING PROGRAMS FORMED IN PARTNERSHIP BETWEEN SCHOOL DISTRICTS AND LOCAL LAW ENFORCEMENT AGENCIES, AS WELL AS MENTAL HEALTH SCREENING FOR STUDENTS CONDUCTED BY SCREENERS SELECTED BY THE SCHOOL DISTRICT AND APPROVED BY THE DEPARTMENT OF MENTAL HEALTH; TO REQUIRE THE SCHOOL BOARD OF EACH SCHOOL DISTRICT TO ADOPT AND IMPLEMENT AN \"ERIN'S LAW AWARENESS\" POLICY ADDRESSING SEXUAL ABUSE OF CHILDREN, TO BE BASED ON A MODEL POLICY DEVELOPED BY THE DEPARTMENT OF MENTAL HEALTH, THE DEPARTMENT OF EDUCATION AND THE ATTORNEY GENERAL'S OFFICE WORKING IN CONCERT; TO REQUIRE THE DEPARTMENT OF EDUCATION TO REIMPLEMENT THE PILOT PROGRAMS FOR PROVIDING STUDENTS IN GRADES K-5 WITH SKILLS TO MANAGE STRESS AND ANXIETY IN 12 SCHOOL DISTRICTS FOR THE 2025-2026 AND 2026-2027 SCHOOL YEARS; TO REQUIRE THE DEPARTMENT OF MENTAL HEALTH TO SUBMIT ANNUAL REPORTS TO THE LEGISLATURE REGARDING THE RESULTS OF THE PILOT PROGRAMS; TO AMEND SECTION 37-3-93, MISSISSIPPI CODE OF 1972, TO INCLUDE CHAPLAINS IN THE QUICK RESPONSE TEAM MADE AVAILABLE BY THE OFFICE CREATED BY THE STATE DEPARTMENT OF EDUCATION FOR THE SCHOOL CRISIS MANAGEMENT PROGRAM; TO TRANSFER THE RESPONSIBILITY OF PROVIDING THREAT ASSESSMENT OFFICERS FROM THE MISSISSIPPI OFFICE OF HOMELAND SECURITY TO LOCAL LAW ENFORCEMENT AGENCIES, USING THE TRAINING AND CERTIFICATION CURRICULUM PROVIDED BY THE OFFICE OF HOMELAND SECURITY; TO REQUIRE EACH SCHOOL DISTRICT AND CHARTER SCHOOL TO ENTER INTO A MEMORANDUM OF UNDERSTANDING WITH LOCAL LAW ENFORCEMENT FOR THE PROVISION OF A THREAT ASSESSMENT OFFICER FOR THE DISTRICT OR CHARTER SCHOOL; TO DIRECT THE DEPARTMENT OF EDUCATION TO FORM A COORDINATING COUNCIL TO OVERSEE A BEHAVIORAL THREAT ASSESSMENT AND MANAGEMENT PROGRAM FOR PUBLIC SCHOOLS TO USE FOR IDENTIFYING AND EVALUATING STUDENTS IN NEED OF MENTAL OR BEHAVIORAL HEALTH SUPPORT, AND FOR CONNECTING STUDENTS WITH SUPPORT RESOURCES; TO PROVIDE THAT THE DEPARTMENT OF EDUCATION SHALL SELECT EIGHT PERSONS, TWO FROM EACH CONGRESSIONAL DISTRICT, TO SERVE ON THE COORDINATING COUNCIL EACH CALENDAR YEAR; TO ALLOW COUNCIL MEMBERS TO SERVE SUCCESSIVE TERMS WITHOUT LIMITATION; TO CREATE A NEW CODE SECTION TO AUTHORIZE SCHOOL DISTRICTS AND CHARTER SCHOOLS TO EMPLOY OR ACCEPT AS VOLUNTEERS CHAPLAINS TO PROVIDE SUPPORT, SERVICES AND PROGRAMS FOR STUDENTS; TO REQUIRE EACH SUCH EMPLOYED OR VOLUNTEERING CHAPLAIN TO UNDERGO A CRIMINAL BACKGROUND CHECK BEFORE WORKING FOR THE SCHOOL; TO PROHIBIT SCHOOL DISTRICTS AND CHARTER SCHOOLS FROM ALLOWING INDIVIDUALS WHO ARE REQUIRED TO REGISTER AS SEX OFFENDERS FROM PROVIDING CHAPLAIN SERVICES; TO DIRECT EACH BOARD OF TRUSTEES OF A SCHOOL DISTRICT AND EACH GOVERNING BODY OF A CHARTER SCHOOL TO TAKE A RECORD VOTE ON WHETHER TO ADOPT A POLICY, WHICH SHALL BE IMPLEMENTED FOR THE 2025-2026 SCHOOL YEAR, AUTHORIZING A CAMPUS OF THE DISTRICT OR SCHOOL TO EMPLOY A CHAPLAIN OR ACCEPT THE SAME AS A VOLUNTEER; TO AMEND SECTIONS 37-7-301, 37-11-54 AND 37-28-41, MISSISSIPPI CODE OF 1972, TO CONFORM; TO PROVIDE FOR THE SEVERABILITY OF PROVISIONS OF THIS ACT WHICH MAY BE DEEMED UNCONSTITUTIONAL; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

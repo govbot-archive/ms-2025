@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB320",
+  "title": "Absentee ballots; authorize executive committees to process for primary elections.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb320"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0320IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0320IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0320IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scott.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0320.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-523, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT FOR GENERAL AND SPECIAL ELECTIONS, ALL BALLOTS THAT HAVE BEEN REJECTED BY THE OMR EQUIPMENT AND THAT ARE DAMAGED OR DEFECTIVE, BLANK OR OVERVOTED WILL BE REVIEWED BY THE RESOLUTION BOARD, BUT FOR PRIMARY ELECTIONS, THOSE BALLOTS WILL BE REVIEWED BY THE COUNTY OR MUNICIPAL EXECUTIVE COMMITTEE, AS APPLICABLE; TO AMEND SECTION 23-15-639, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE EXAMINATION AND COUNTING OF ALL ABSENTEE BALLOTS SHALL BE CONDUCTED BY THE RESOLUTION BOARD IN GENERAL AND SPECIAL ELECTIONS AND SHALL BE CONDUCTED BY THE COUNTY OR MUNICIPAL EXECUTIVE COMMITTEE, AS APPROPRIATE, IN PRIMARY ELECTIONS; TO BRING FORWARD SECTIONS 23-15-573 AND 23-15-597, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

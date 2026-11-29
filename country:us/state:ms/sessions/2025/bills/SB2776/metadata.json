@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2776",
+  "title": "Department of Child Protection Services; amend youth court intake provisions related to duties of.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2776"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2776IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2776IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2776IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2776.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 43-21-351, MISSISSIPPI CODE OF 1972, TO DELETE THE AUTHORITY OF ANY PERSON OR AGENCY TO MAKE A WRITTEN REPORT TO THE YOUTH COURT INTAKE UNIT; TO AUTHORIZE THE DEPARTMENT OF CHILD PROTECTION SERVICES TO MAKE THE INTAKE REPORT; TO PROVIDE THAT THE REPORT MAY BE ORAL; TO AMEND SECTION 43-21-353, MISSISSIPPI CODE OF 1972, TO REQUIRE CERTAIN MANDATORY REPORTERS TO MAKE A REPORT TO THE DEPARTMENT OF CHILD PROTECTION SERVICES; TO REQUIRE THE DEPARTMENT OF CHILD PROTECTION SERVICES TO DEVELOP AND IMPLEMENT TRAINING FOR TRIAGE PROCEDURES FOR RECEIVING REPORTS; TO PRESCRIBE A TIMEFRAME FOR THE DEPARTMENT OF CHILD PROTECTION SERVICES TO MAKE A REPORT TO THE YOUTH COURT; TO AMEND SECTION 43-21-357, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AMEND SECTIONS 43-20-17, 43-21-257, 43-21-261 AND 43-21-907, MISSISSIPPI CODE OF 1972, TO REVISE AN INTERNAL REFERENCE TO SECTION 43-21-353 IN CONFORMITY TO THE AMENDMENTS MADE TO THAT SECTION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

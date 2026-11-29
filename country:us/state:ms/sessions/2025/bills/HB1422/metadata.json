@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1422",
+  "title": "Vaccine Discrimination and Transparency Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1422"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services;Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eubanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eubanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1422IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1422IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1422IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Eubanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1422.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROHIBIT HEALTH COVERAGE PLANS FROM PAYING OR OFFERING TO PAY TO ANY HEALTH CARE PROVIDER AN INCENTIVE OR BONUS WITH THE INTENT TO INFLUENCE, PERSUADE OR ENCOURAGE THE PROVIDER TO ADMINISTER ANY VACCINATION; TO PROHIBIT HEALTH COVERAGE PLANS FROM DENYING OR OTHERWISE REFUSING TO REIMBURSE ANY CLAIM FOR A COVERED HEALTH CARE SERVICE SUBMITTED BY A HEALTH CARE PROVIDER OR IMPOSE ANY OTHER PENALTY ON A HEALTH CARE PROVIDER WITH THE INTENT TO INFLUENCE, PERSUADE OR ENCOURAGE THE HEALTH CARE PROVIDER TO ADMINISTER ANY VACCINATION; TO PROHIBIT ANY EMPLOYER, HEALTH CARE ENTITY, SCHOOL OR PERSON FROM COMMITTING CERTAIN ADVERSE ACTIONS BASED ON AN INDIVIDUAL'S REFUSAL OF ANY VACCINATION, BIOLOGIC, PHARMACEUTICAL OR DRUG IF SUCH INDIVIDUAL'S REFUSAL IS FOR REASONS OF CONSCIENCE; TO PROVIDE FOR PERSONS WHO SUFFER ANY DIRECT OR INDIRECT INJURY AS A RESULT OF A VIOLATION THE PRECEDING PROVISION A PRIVATE CAUSE OF ACTION FOR ACTUAL DAMAGES, INJUNCTIVE RELIEF AND ANY OTHER APPROPRIATE RELIEF; TO STANDARDIZE THE PROCESS AND PROCEDURE FOR OBTAINING A MEDICAL EXEMPTION FROM ANY REQUIRED VACCINATIONS; TO PROVIDE A STANDARD FORM FOR A PHYSICIAN, NURSE PRACTITIONER OR PHYSICIAN'S ASSISTANT WHO BELIEVES THAT A VACCINATION MAY BE DETRIMENTAL TO AN INDIVIDUAL'S HEALTH TO COMPLETE FOR THE INDIVIDUAL; TO PROHIBIT DISCRIMINATION ON THE BASIS OF AN INDIVIDUAL'S STATUS OF HAVING A MEDICAL EXEMPTION PROVIDED FOR IN THIS ACT; TO PROVIDE THAT A PHYSICIAN, NURSE PRACTITIONER OR PHYSICIAN'S ASSISTANT SHALL NOT BE SUBJECT TO ANY DISCIPLINARY ACTION OR PENALTY BY ANY STATE OR MUNICIPAL AGENCY, BOARD OR COMMISSION FOR ISSUING A MEDICAL EXEMPTION FORM AS PROVIDED FOR IN THIS ACT; TO AMEND SECTION 41-23-37, MISSISSIPPI CODE OF 1972, TO AUTHORIZE PARENTS OR GUARDIANS OF SCHOOL-AGE CHILDREN TO OBTAIN CERTIFICATES OF EXEMPTION FROM VACCINATIONS FOR CONSCIENTIOUS BELIEFS IN ORDER FOR THE CHILD TO ATTEND SCHOOL; TO PROVIDE THAT IN ORDER TO OBTAIN THE EXEMPTION, THE CHILD'S PARENT OR GUARDIAN MUST COMPLETE AN AFFIDAVIT ON AN EXEMPTION FORM PROVIDED BY THE STATE DEPARTMENT OF HEALTH; TO PROVIDE THAT THE EXEMPTION FORM MUST CONTAIN A STATEMENT INDICATING THAT THE PARENT OR GUARDIAN UNDERSTANDS THE BENEFITS AND RISKS OF VACCINATIONS AND THE BENEFITS AND RISKS OF NOT BEING VACCINATED, AND MUST CONTAIN A SECTION WHERE THE PARENT OR GUARDIAN CAN LIST THE SPECIFIC VACCINATION OR VACCINATIONS FOR WHICH THE EXEMPTION APPLIES; TO PROVIDE THAT THE EXEMPTION WILL BE VALID FOR ONE YEAR; TO BRING FORWARD SECTION 41-23-43, MISSISSIPPI CODE OF 1972, WHICH PROVIDES A VACCINATION PROGRAM FOR FIRST RESPONDERS; SECTIONS 41-23-49 AND 41-23-51, MISSISSIPPI CODE OF 1972, WHICH PROHIBIT STATE AND LOCAL GOVERNMENTAL ENTITIES FROM DISCRIMINATING AGAINST PERSONS BASED ON COVID-19 VACCINATION STATUS, AND SECTIONS 41-107-3, 41-107-5, 41-107-7 AND 41-107-9, MISSISSIPPI CODE OF 1972, WHICH ARE PART OF THE HEALTH CARE RIGHTS OF CONSCIENCE ACT, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

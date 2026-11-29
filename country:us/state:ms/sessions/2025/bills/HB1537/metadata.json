@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1537",
+  "title": "Baby drop-off and safe haven; establish a direct path to adoption for infants relinquished under.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1537"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ford (73rd)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ford (73rd)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1537IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1537IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1537IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ford_(73rd).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1537.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 43-15-203, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT WHEN A CHILD, WHO IS FORTY-FIVE DAYS OF AGE OR YOUNGER AND UNHARMED, IS RELINQUISHED TO AN ADOPTION AGENCY PURSUANT TO THE \"BABY DROP-OFF LAW\" AND SUCH AGENCY DESIRES TO TAKE CUSTODY OF THE CHILD AND PLACE THE CHILD FOR ADOPTION, THEN THE AGENCY MUST TRANSPORT THE CHILD TO THE HOSPITAL FOR AN EXAM; TO REQUIRE THE AGENCY TO CONTACT THE DEPARTMENT OF CHILD PROTECTION SERVICES AND INFORM THE DEPARTMENT THAT A CHILD HAS BEEN LEFT WITH THE ADOPTION AGENCY AND THAT THE AGENCY WILL TAKE CUSTODY OF THE CHILD AFTER THE HOSPITAL EXAMINATION; TO PROVIDE THE PROTOCOL FOR THE HANDLING OF A RELINQUISHED CHILD FOR AN ADOPTION AGENCY, AND OTHER ENTITIES, THAT DO NOT HAVE THE ABILITY TO PLACE THE CHILD FOR ADOPTION; TO REQUIRE THAT WITHIN EIGHT HOURS AFTER THE DEPARTMENT IS INFORMED THAT AN ENTITY IS NOT TAKING CUSTODY OF A CHILD, THE DEPARTMENT SHALL THEN CONTACT THE NEXT LICENSED ADOPTION AGENCY FROM ITS ROTATING LIST UNTIL AN AGENCY AGREES TO TAKE CUSTODY OF THE CHILD; IF AN ADOPTION AGENCY FAILS TO TAKE CUSTODY OF THE CHILD, THEN THE DEPARTMENT SHALL TAKE CUSTODY OF THE CHILD; TO PROVIDE THAT THE ENTITY OR PERSON THAT ULTIMATELY TAKES CUSTODY OF THE CHILD SHALL BE RESPONSIBLE FOR ALL MEDICAL COSTS AND OTHER COSTS INCURRED PRIOR TO THE CHILD BEING PLACED IN THE CARE OF THE ENTITY OR PERSON AND SUCH ENTITY OR PERSON SHALL REIMBURSE THE HOSPITAL FOR SUCH COSTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

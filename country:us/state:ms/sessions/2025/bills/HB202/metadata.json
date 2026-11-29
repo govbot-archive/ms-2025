@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB202",
+  "title": "Candidate qualifying fees; increase for certain candidates in county elections and revise distribution of the fee.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb202"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wallace",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wallace\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0200-0299/HB0202IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0202IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0202IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Wallace.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0202.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-297, MISSISSIPPI CODE OF 1972, TO INCREASE THE CANDIDATE FEES FOR SHERIFF, CHANCERY CLERK, CIRCUIT CLERK, TAX ASSESSOR, TAX COLLECTOR, COUNTY ATTORNEY, COUNTY SUPERINTENDENT OF EDUCATION, BOARD OF SUPERVISORS, COUNTY SURVEYOR, COUNTY CORONER, JUSTICE COURT JUDGE AND CONSTABLE FROM ONE HUNDRED DOLLARS TO TWO HUNDRED FIFTY DOLLARS; TO AMEND SECTION 23-15-299, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE FIRST ONE HUNDRED DOLLARS OF THE FEE SHALL REMAIN WITH THE COUNTY EXECUTIVE COMMITTEE OR THE COUNTY ELECTION COMMISSION, AS APPROPRIATE, AND THE REMAINING ONE HUNDRED FIFTY DOLLARS SHALL BE RETAINED BY THE CIRCUIT CLERK TO BE USED ON ELECTIONS IN THE COUNTY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

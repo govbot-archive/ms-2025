@@ -1,0 +1,190 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2769",
+  "title": "Mississippi Youth Court Chancellor Act of 2025; enact recommendation of Commission on a Uniform Youth Court System and Procedures.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A",
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2769"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wiggins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wiggins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2769PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2769PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2769IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2769IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2769CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2769CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2769PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Wiggins.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2769.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE MISSISSIPPI YOUTH COURT CHANCELLOR ACT OF 2025; TO DEFINE TERMS; TO CREATE YOUTH COURT CHANCELLOR DIVISIONS WITHIN CERTAIN CHANCERY COURT DISTRICTS; TO CREATE THE OFFICE OF YOUTH COURT CHANCELLOR IN EACH OF THE DESIGNATED CHANCERY DISTRICTS; TO PROVIDE THAT ALL CAUSES AND DOCKETS IN THE DESIGNATED CHANCERY DISTRICTS, OTHER THAN THOSE CAUSES AND DOCKETS WITHIN A COUNTY YOUTH COURT ESTABLISHED UNDER SECTION 43-21-107, SHALL BE ASSIGNED TO THE YOUTH COURT CHANCELLOR; TO PROVIDE THAT IN THE CASE OF THE YOUTH COURT CHANCELLOR'S TEMPORARY ABSENCE FROM THE COUNTY OR DISTRICT, ANOTHER CHANCELLOR WITHIN THE DESIGNATED CHANCERY DISTRICT MAY TEMPORARILY SERVE IN THE YOUTH COURT DIVISION; TO PROVIDE THAT IN THE CASE OF ANOTHER CHANCELLOR'S TEMPORARY ABSENCE FROM THE COUNTY OR DISTRICT, THE YOUTH COURT CHANCELLOR MAY TEMPORARILY SERVE IN THE OTHER CHANCELLOR'S PLACE; TO PROVIDE THAT EACH YOUTH COURT CHANCELLOR SHALL RECEIVE AN OFFICE OPERATING ALLOWANCE; TO AUTHORIZE THE ADMINISTRATIVE OFFICE OF COURTS TO UTILIZE MYCIDS OR ANY OTHER CASE MANAGEMENT AND ELECTRONIC FILING SYSTEM TO EFFECTUATE THE PURPOSES OF THIS ACT; TO CREATE IN THE STATE TREASURY A SPECIAL FUND TO BE KNOWN AS THE CHANCERY YOUTH COURT DIVISION FUND; TO AUTHORIZE, AMONG OTHER PURPOSES, CAPITAL DISTRIBUTIONS, FOR THE ESTABLISHMENT OF THE DIVISIONS; TO AMEND SECTION 9-5-7, MISSISSIPPI CODE OF 1972, TO CONFORM; TO CREATE NEW SECTION 9-5-10, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AMEND SECTIONS 9-5-13, 9-5-15, 9-5-22, 9-5-25, 9-5-29, 9-5-33, 9-5-36, 9-5-38, 9-5-40, 9-5-41 AND 9-5-45, MISSISSIPPI CODE OF 1972, TO CONFORM; TO CREATE NEW SECTION 9-5-48, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AMEND SECTION 9-5-50, 9-5-51 AND 9-5-54, MISSISSIPPI CODE OF 1972, TO CONFORM; TO CREATE NEW SECTION 9-5-56, MISSISSIPPI CODE OF 1972, TO CONFORM; TO BRING FORWARD SECTIONS 43-21-801 AND 43-21-803, MISSISSIPPI CODE OF 1972, WHICH ARE PROVISIONS OF LAW RELATED TO THE YOUTH COURT SUPPORT PROGRAM, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO PROVIDE PROCEDURES FOR THE ELECTION OF CANDIDATES FOR THE CHANCELLORSHIPS CREATED BY THIS ACT; TO REPEAL SECTION 43-21-111, MISSISSIPPI CODE OF 1972, WHICH IS THE PROVISION OF LAW AUTHORIZING REGULAR AND SPECIAL YOUTH COURT REFEREES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

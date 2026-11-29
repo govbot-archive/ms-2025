@@ -1,0 +1,226 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1175",
+  "title": "Alcoholic beverages; authorize direct sales and shipments of wine.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance",
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1175"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Finance",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Powell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Powell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McGee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McGee\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hulum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hulum\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hale",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hale\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1175PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1175PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1175IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1175IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1175CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1175CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1175PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Powell.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McGee.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hulum.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hale.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1175.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE A PERSON WHO IS THE HOLDER OF A CLASS 2 MANUFACTURER'S PERMIT UNDER THE LOCAL OPTION ALCOHOLIC BEVERAGE CONTROL LAW, OR WHO IS LICENSED OR PERMITTED OUTSIDE OF THE STATE TO ENGAGE IN THE ACTIVITY OF MANUFACTURING WINE TO SELL AND SHIP WINE DIRECTLY TO RESIDENTS IN THIS STATE, IF THE PERSON OBTAINS A DIRECT SHIPPER'S PERMIT FROM THE DEPARTMENT OF REVENUE; TO PROVIDE FOR THE ISSUANCE OF DIRECT SHIPPER'S PERMITS AND THE ISSUANCE OF WINE FULFILLMENT PROVIDER PERMITS; TO REQUIRE THE HOLDER OF A DIRECT SHIPPER'S PERMIT TO KEEP CERTAIN RECORDS; TO REQUIRE THE HOLDER OF A WINE FULFILLMENT PROVIDER PERMIT TO KEEP CERTAIN RECORDS; TO PROHIBIT THE HOLDER OF A DIRECT SHIPPER'S PERMIT FROM SELLING OR SHIPPING LIGHT WINE, LIGHT SPIRIT PRODUCTS OR BEER OR ANY ALCOHOLIC BEVERAGE OTHER THAN WINE; TO LIMIT THE AMOUNT OF WINE THAT A HOLDER OF A DIRECT SHIPPER'S PERMIT MAY SELL OR SHIP TO AN INDIVIDUAL EACH YEAR; TO PROVIDE FOR THE ANNUAL RENEWAL OF DIRECT SHIPPER'S PERMITS; TO PROVIDE THAT PERSONS PURCHASING OR RECEIVING A DIRECT SHIPMENT OF WINE FROM A DIRECT SHIPPER MUST BE AT LEAST TWENTY-ONE YEARS OF AGE; TO PROVIDE THAT PERSONS RECEIVING A DIRECT SHIPMENT OF WINE FROM A DIRECT SHIPPER SHALL USE THE WINE FOR PERSONAL USE ONLY AND MAY NOT RESELL IT; TO IMPOSE CERTAIN REQUIREMENTS RELATING THE SHIPMENT OF WINE INTO THIS STATE; TO AUTHORIZE THE COMMISSIONER OF REVENUE TO ADOPT ANY RULES OR REGULATIONS AS NECESSARY TO CARRY OUT THIS ACT; TO PROVIDE PENALTIES FOR VIOLATIONS OF THIS ACT; TO AMEND SECTIONS 27-71-5, 27-71-7, 27-71-15 AND 27-71-29, MISSISSIPPI CODE OF 1972, TO PROVIDE THE PRIVILEGE TAX REQUIRED FOR THE ISSUANCE OF A DIRECT SHIPPER'S PERMIT AND FOR THE PRIVILEGE TAX REQUIRED FOR THE ISSUANCE OF A WINE FULFILLMENT PROVIDER PERMIT; TO LEVY A TAX UPON THE SALES AND SHIPMENTS OF WINE MADE BY A DIRECT SHIPPER; TO REQUIRE A CERTAIN AMOUNT OF THE TAXES LEVIED TO BE DEPOSITED INTO THE MENTAL HEALTH PROGRAMS FUND; TO AMEND SECTIONS 67-1-41, 67-1-45, 67-1-51, 67-1-53, 67-1-55, 67-1-57, 67-1-73, 97-31-47 AND 97-31-49, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PROVISIONS OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

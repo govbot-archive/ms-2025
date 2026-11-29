@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB208",
+  "title": "Mississippi Whistleblower Reward Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb208"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Accountability, Efficiency, Transparency",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ford (54th)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ford (54th)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0200-0299/HB0208IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0208IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0208IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ford_(54th).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0208.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI WHISTLEBLOWER REWARD ACT; TO PROVIDE FOR DEFINITIONS; TO PROVIDE THAT WHEN A WHISTLEBLOWER PROVIDES ORIGINAL INFORMATION AND SUBSTANTIAL EVIDENCE OF THE THEFT OR MISUSE OF GOVERNMENT FUNDS OR PROPERTY TO THE DEPARTMENT, AND THAT EVIDENCE LEADS TO THE SUCCESSFUL RECOVERY OF FUNDS BY THE DEPARTMENT, THEN THE STATE OF MISSISSIPPI, THROUGH THE DEPARTMENT OF AUDIT, SHALL PAY SUCH WHISTLEBLOWER FIFTEEN PERCENT OF THE PROCEEDS OF THE RECOVERY; TO PROVIDE THAT SUCH AMOUNT OF THE PROCEEDS PAID TO THE WHISTLEBLOWER SHALL NOT EXCEED TWO HUNDRED FIFTY THOUSAND DOLLARS; TO PROVIDE HOW THE POTENTIAL REWARD SHALL BE RECOVERED; TO PROVIDE THAT ADDITIONALLY, THE COST INCURRED BY THE DEPARTMENT WITH ANY VENDOR WHOSE SERVICES WERE DEEMED NECESSARY BY THE DEPARTMENT TO FULLY INVESTIGATE SHALL ALSO BE RECOVERED; TO PROVIDE THAT THE IDENTITY OF THE WHISTLEBLOWER SHALL REMAIN CONFIDENTIAL EXCEPT IN CERTAIN SITUATIONS; TO PROVIDE THAT COMMUNICATIONS BETWEEN THE DEPARTMENT OF AUDIT AND THE WHISTLEBLOWER SHALL BE EXEMPT FROM THE MISSISSIPPI PUBLIC RECORDS ACT; TO AMEND SECTION 25-61-12, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PROVISIONS OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

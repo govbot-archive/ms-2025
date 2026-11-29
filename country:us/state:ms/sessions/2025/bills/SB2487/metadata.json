@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2487",
+  "title": "Aggravated DUI; order child support to children of deceased victim.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A",
+    "Judiciary, Division B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2487"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division B;Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hill\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2487IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2487IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2487IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Hill.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2487.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE A NEW SECTION WITHIN TITLE 63, CHAPTER 11, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A DEFENDANT CONVICTED OF AGGRAVATED DUI WHERE THE DECEASED VICTIM OF THE OFFENSE WAS THE PARENT OF A MINOR CHILD SHALL PAY RESTITUTION IN THE FORM OF CHILD SUPPORT; TO PROVIDE THAT THE COURT SHALL DETERMINE AN AMOUNT THAT IS REASONABLE AFTER CONSIDERED CERTAIN FACTORS; TO PROVIDE FOR THE DISBURSEMENT OF THE SUPPORT TO THE CHILD'S PARENT OR GUARDIAN; TO PROVIDE FOR THE DEFENDANT'S INABILITY TO PAY DURING INCARCERATION; TO PROVIDE THAT CHILD SUPPORT PAYMENTS SHALL CONTINUE UNTIL PAID IN FULL WITHOUT REGARD TO THE AGE OF THE CHILD; TO PROVIDE THAT A CHILD SUPPORT ORDER UNDER THIS SECTION SHALL BE OFFSET BY A SUBSEQUENT CIVIL JUDGMENT ENTERED AGAINST THE DEFENDANT FOR THE BENEFIT OF THE MINOR CHILD; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

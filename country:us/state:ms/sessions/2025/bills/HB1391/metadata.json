@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1391",
+  "title": "Public schools; allow to employ or accept the service of chaplains.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1391"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Carpenter",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carpenter\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1391IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1391IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1391IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Carpenter.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1391.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ALLOW SCHOOL DISTRICTS AND CHARTER SCHOOLS TO EMPLOY OR ACCEPT AS A VOLUNTEER, A CHAPLAIN TO PROVIDE SUPPORT, SERVICES AND PROGRAMS WITH THE SCHOOL DISTRICT OR CHARTER SCHOOL; TO REQUIRE EACH SCHOOL DISTRICT OR CHARTER EMPLOYING OR ALLOWING A CHAPLAIN TO PROVIDE SERVICES TO ITS STUDENTS TO UNDERGO A CRIMINAL BACKGROUND CHECK BEFORE ENTERING THE SCHOOLS TO CARRY OUT THEIR OBLIGATIONS; TO PROHIBIT SCHOOL DISTRICTS AND CHARTER SCHOOLS FROM EMPLOYING OR ALLOWING INDIVIDUALS WHO ARE REQUIRED TO REGISTER AS SEX OFFENDERS FROM PROVIDING SERVICES WITHIN ITS SCHOOLS; TO AMEND SECTION 37-3-93, MISSISSIPPI CODE OF 1972, TO REQUIRE A QUICK RESPONSE TEAM OF PERSONNEL TRAINED IN SCHOOL SAFETY AND CRISIS MANAGEMENT BY THE STATE DEPARTMENT OF EDUCATION TO INCLUDE CHAPLAINS; TO AMEND SECTION 37-7-301, MISSISSIPPI CODE OF 1972, TO REQUIRE LOCAL SCHOOL DISTRICTS TO FUND AND OPERATE IMPROVED SCHOOL SAFETY AND SECURITY MEASURES, INCLUDING COSTS ASSOCIATED WITH TRAINING AND PLANNING AND PROGRAMS PROVIDED BY CHAPLAINS; TO AMEND SECTION 37-11-54, MISSISSIPPI CODE OF 1972, TO REQUIRE LOCAL SCHOOL BOARDS TO INCORPORATE EMERGENCY AND THREAT MANAGEMENT AWARENESS AND POSITIVE BEHAVIORAL INTERVENTION SUPPORTS WHICH INCLUDE SERVICES PROVIDED BY CHAPLAINS; TO PROVIDE FOR THE SEVERABILITY OF PROVISIONS OF THIS ACT WHICH MAY BE DEEMED UNCONSTITUTIONAL; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

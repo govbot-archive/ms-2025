@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB530",
+  "title": "Retail delivery fees; impose upon customers for deliveries of certain retail items for the purpose of transportation funding.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb530"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Massengill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Massengill\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0530IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0530IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0530IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Massengill.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0530.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO IMPOSE A DELIVERY FEE OF THIRTY CENTS ON EACH COMMERCIAL TRANSACTION WHICH INVOLVES RETAIL DELIVERY IN MISSISSIPPI; TO PROVIDE RETAILERS WITH THE DISCRETION TO COLLECT THE FEE FROM THE PURCHASER; TO PROVIDE THAT THE DELIVERY FEE, IF STATED SEPARATELY ON THE RECEIPT, INVOICE OR BILL OF SALE, SHALL BE EXCLUDED FROM THE SALES PRICES FOR TAX PURPOSES; TO PROVIDE THAT THE RETAIL DELIVERY FEE SHALL BE CHARGED IN ADDITION TO ANY OTHER DELIVERY FEE WHICH, THE TOTAL OF BOTH MUST BE INDICATED AS SEPARATE ITEMS; TO PROVIDE THAT THE DELIVERY FEE IS IMPOSED ONCE PER TRANSACTION AND IS NONREFUNDABLE IF ANY OR ALL OF THE ITEMS PURCHASED ARE RETURNED TO THE RETAILER; TO PROVIDE THAT THE DELIVERY FEE SHALL BE REFUNDED IF FOR ANY REASON THE RETAIL DELIVERY IS CANCELLED; TO EXEMPT CERTAIN ITEMS FROM IMPOSITION OF THE DELIVERY FEE; TO REQUIRE A RETAILER OR MARKET PLACE PROVIDER TO BEGIN COLLECTING AND REMITTING THE DELIVERY FEE TO THE COMMISSIONER OF REVENUE ON THE FIRST DAY OF EACH MONTH; TO REQUIRE THE RETAILER TO REPORT AND REMIT THE FEE ON THE RETAILER'S INCOME TAX RETURN; TO PRESCRIBE THE MANNER BY WHICH THE FEE MUST BE COLLECTED BY THE RETAILER OR A THIRD-PARTY ENTITY AND REMITTED TO THE COMMISSIONER OF REVENUE; TO REQUIRE THE COMMISSIONER OF REVENUE TO PAY INTEREST ON ANY OVERPAYMENT REFUNDED OR CREDITED TO THE RETAILER FROM THE DATE OF PAYMENT OF THE FEE UNTIL THE DATE THE REFUND IS PAID OR CREDITED; TO REQUIRE THE COMMISSIONER TO RETAIN ONE PERCENT OF THE TOTAL DELIVERY FEES COLLECTED FOR THE PURPOSES OF ADMINISTERING ITS ENFORCEMENT OF THE RETAIL DELIVERY FEE COLLECTION; TO REQUIRE THE COMMISSIONER TO DEPOSIT 60% OF THE BALANCE OF THE PROCEEDS OF THE COLLECTED DELIVERY FEES INTO THE \"STATE HIGHWAY MAINTENANCE FUND\" AND THE REMAINING 40% OF THE BALANCE OF THE PROCEEDS OF THE COLLECTED DELIVERY FEES INTO THE \"2022 Capacity Project Fund\"; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2715",
+  "title": "Pharmaceuticals; authorize the Division of Medicaid to establish a wholesale prescription drug importation program.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2715"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wiggins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wiggins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2715IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2715IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2715IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Wiggins.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2715.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI WHOLESALE PRESCRIPTION DRUG IMPORTATION PROGRAM; TO PROVIDE THAT THE DIVISION OF MEDICAID SHALL ESTABLISH THE PROGRAM TO PROVIDE PRESCRIPTION DRUGS AVAILABLE OUTSIDE OF THE UNITED STATES TO CONSUMERS IN THE STATE AT A LOWER COST; TO REQUIRE THE DIVISION TO CONTRACT WITH ONE OR MORE PRESCRIPTION DRUG WHOLESALERS AND CANADIAN SUPPLIERS TO IMPORT PRESCRIPTION DRUGS; TO REQUIRE THE DIVISION TO DEVELOP A REGISTRATION PROCESS FOR HEALTH BENEFIT PLANS; TO REQUIRE PROVIDERS AND PHARMACIES TO OBTAIN AND DISPENSE SUCH DRUGS; TO REQUIRE THE DIVISION TO COMPLY WITH CERTAIN FEDERAL LAWS REGULATING SUCH PROGRAMS; TO PROVIDE THAT A PRESCRIPTION DRUG MAY BE IMPORTED INTO THE STATE ONLY IF THE DRUG MEETS F.D.A. STANDARDS AND DOES NOT VIOLATE FEDERAL PATENT LAWS, AMONG OTHER REQUIREMENTS; TO REQUIRE THE DIVISION TO MONITOR ANY POTENTIAL ANTICOMPETITIVE ACTIVITIES AFFECTED BY THE PROGRAM; TO AUTHORIZE THE DIVISION TO IMPOSE A FEE ON EACH PRESCRIPTION DRUG SOLD UNDER THE PROGRAM; TO REQUIRE THE DIRECTOR OF THE DIVISION TO DEVELOP AUDITING PROCEDURES; TO REQUIRE THE DIVISION TO SUBMIT A REPORT ON THE PROGRAM TO THE LEGISLATURE AND GOVERNOR EACH YEAR; TO CREATE NEW SECTION 73-21-158, MISSISSIPPI CODE OF 1972, TO REQUIRE EACH DRUG MANUFACTURER TO SUBMIT A QUARTERLY REPORT TO THE COMMISSIONER OF THE DEPARTMENT OF INSURANCE WITH THE CURRENT WHOLESALE ACQUISITION COST INFORMATION FOR THE PRESCRIPTION DRUGS SOLD IN THE STATE BY THAT MANUFACTURER; TO SET CERTAIN OTHER REPORTING REQUIREMENTS, INCLUDING THE NAME OF THE DRUG AND AGGREGATE REBATE AMOUNTS; TO REQUIRE PHARMACY BENEFIT MANAGERS PROVIDING SERVICES FOR A HEALTH CARE PLAN AND EACH HEALTH INSURER TO SUBMIT CERTAIN REPORTS TO THE COMMISSIONER; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

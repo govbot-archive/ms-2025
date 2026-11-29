@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB487",
+  "title": "Concealed firearm; clarify prohibition for those declared mentally incompetent by courts.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Constitution",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb487"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B;Constitution",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Denton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Denton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0400-0499/HB0487IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0487IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0487IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Denton.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0487.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROVIDE THAT IF A COURT ADJUDICATES A PERSON AS MENTALLY INCOMPETENT OR ORDERS THAT A PERSON BE COMMITTED TO A HOSPITAL, MENTAL HEALTH TREATMENT FACILITY OR OTHER INSTITUTION QUALIFIED TO PROVIDE CARE AND TREATMENT FOR PERSONS WITH MENTAL ILLNESS, THEN THE CLERK OF THE COURT SHALL NOTIFY THE DEPARTMENT OF PUBLIC SAFETY OF SUCH ORDER; TO PROVIDE THAT IF A PERSON VOLUNTARILY COMMITS HIMSELF OR HERSELF TO SUCH A HOSPITAL, FACILITY OR INSTITUTION, THEN THE HOSPITAL, FACILITY OR INSTITUTION SHALL NOTIFY THE DEPARTMENT OF PUBLIC SAFETY; TO PROVIDE THAT THE DEPARTMENT MAY USE THE INFORMATION CONTAINED IN THE NOTIFICATION SOLELY FOR PURPOSES ASSOCIATED WITH ISSUING, DENYING, SUSPENDING OR REVOKING SUCH PERSON'S LICENSE, OR APPLICATION FOR A LICENSE TO CARRY A STUN GUN, CONCEALED PISTOL OR CONCEALED REVOLVER; TO PROVIDE THAT RECORDS ASSOCIATED WITH THIS INFORMATION ARE NOT PUBLIC; TO AMEND SECTION 45-9-101, MISSISSIPPI CODE OF 1972, TO REQUIRE THAT THE DEPARTMENT MAINTAIN AN AUTOMATED LISTING OF PERSONS WHO ARE THE SUBJECT OF SUCH NOTIFICATIONS AND REVIEW THE LISTING AS NECESSARY; TO BRING FORWARD SECTION 97-37-7, MISSISSIPPI CODE OF 1972, FOR PURPOSES OF AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

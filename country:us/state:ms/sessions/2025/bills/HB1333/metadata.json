@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1333",
+  "title": "Department of Information Technology Services; require all state agencies to use for computer equipment and services.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1333"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Zuber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Zuber\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1333IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1333IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1333IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Zuber.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1333.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 25-53-1, MISSISSIPPI CODE OF 1972, TO REQUIRE ALL STATE AGENCIES TO UTILIZE THE MISSISSIPPI DEPARTMENT OF INFORMATION TECHNOLOGY SERVICES FOR COMPUTER EQUIPMENT AND SERVICES, INCLUDING INFORMATION STORAGE AND RETRIEVAL; TO AMEND SECTION 25-53-3, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT THE DEFINITION OF THE TERM \"AGENCY\" INCLUDES ALL STATE AGENCIES, INCLUDING INSTITUTIONS OF HIGHER LEARNING; TO AMEND SECTION 25-53-5, MISSISSIPPI CODE OF 1972, TO DELETE EXEMPTIONS FOR CERTAIN STATE AGENCIES AND INSTITUTIONS FROM THE DEPARTMENT'S REQUIREMENTS RELATING TO COMPUTER EQUIPMENT AND SERVICES; TO AMEND SECTIONS 25-53-21, 25-53-25 AND 25-53-29, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS; TO BRING FORWARD SECTION 25-53-201, MISSISSIPPI CODE OF 1972, WHICH ESTABLISHES THE ENTERPRISE SECURITY PROGRAM TO PROVIDE COORDINATION OF CYBERSECURITY EFFORTS ACROSS STATE AGENCIES, FOR PURPOSES OF POSSIBLE AMENDMENT; TO AMEND SECTION 45-27-7, MISSISSIPPI CODE OF 1972, TO REQUIRE THE MISSISSIPPI JUSTICE INFORMATION CENTER TO ACQUIRE COMPUTER EQUIPMENT AND SERVICES THROUGH THE DEPARTMENT OF INFORMATION TECHNOLOGY SERVICES; TO AMEND SECTION 45-9-181, MISSISSIPPI CODE OF 1972, TO DELETE THE AUTHORITY OF THE OFFICE OF HOMELAND SECURITY, DEPARTMENT OF PUBLIC SAFETY, TO CONTRACT WITH A THIRD-PARTY VENDOR FOR COMPUTER EQUIPMENT AND SERVICES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

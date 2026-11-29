@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB923",
+  "title": "Alcoholic beverages; revise certain provisions relating to sales to persons under the age of 21.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb923"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Steverson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Steverson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0923IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0923IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0923IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Steverson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0923.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 67-1-81, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT, IN ADDITION TO OTHER PENALTIES AUTHORIZED AGAINST A PERMITTEE UNDER THE LOCAL OPTION ALCOHOLIC BEVERAGE CONTROL LAW FOR THE UNLAWFUL SALE, FURNISHING, GIVING OR CAUSING TO BE SOLD OF ALCOHOLIC BEVERAGES TO PERSONS UNDER THE AGE OF 21, THE COMMISSIONER OF REVENUE MAY REQUIRE, AFTER A THIRD OR SUBSEQUENT OFFENSE, THAT THE PERMITTEE HAVE AND USE AN INDEPENDENT, THIRD-PARTY AGE-VERIFICATION APP ON THE LICENSED PREMISES FOR THE PURPOSE OF DETERMINING WHETHER A PERSON TO WHOM ALCOHOLIC BEVERAGES ARE SOLD, FURNISHED, GIVEN OR CAUSED TO BE SOLD IS 21 YEARS OF AGE OR OLDER; TO AUTHORIZE THE COMMISSIONER TO PROMULGATE RULES AND REGULATIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1523",
+  "title": "School district administrative consolidation; require for public school districts in Copiah County.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1523"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1523IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1523IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1523IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Roberson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1523.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CODIFY SECTION 37\u00967\u0096104.10, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT IN THE COPIAH COUNTY AND HAZLEHURST CITY SCHOOL DISTRICTS THERE SHALL BE AN ADMINISTRATIVE CONSOLIDATION INTO ONE SCHOOL DISTRICT TO BE DESIGNATED AS THE COPIAH COUNTY CONSOLIDATED SCHOOL DISTRICT EFFECTIVE JULY 1, 2027; TO PROVIDE FOR THE COMPOSITION AND SELECTION OF THE BOARD OF TRUSTEES OF THE NEW COPIAH COUNTY CONSOLIDATED SCHOOL DISTRICT; TO DIRECT THE STATE BOARD OF EDUCATION TO ADMINISTRATIVELY CONSOLIDATE ANY SCHOOL DISTRICT WHICH DOES NOT VOLUNTARILY FOLLOW THE CONSOLIDATION ORDER; TO ABOLISH THE FORMER SCHOOL DISTRICTS FOLLOWING THE ADMINISTRATIVE CONSOLIDATION AND PROVIDE FOR THE TRANSFER OF SCHOOL DISTRICT ASSETS AND LIABILITIES; TO PROVIDE FOR EXECUTION OF TEACHER AND SCHOOL DISTRICT EMPLOYEE CONTRACTS AND THE PREPARATION OF A SCHOOL DISTRICT BUDGET IN THE NEW SCHOOL DISTRICT; TO DIRECT THE STATE BOARD OF EDUCATION TO PROMULGATE REGULATIONS TO IMPLEMENT SUCH ADMINISTRATIVE CONSOLIDATION; TO AMEND SECTIONS 37-7-103 AND 37-5-7, MISSISSIPPI CODE OF 1972, IN CONFORMITY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

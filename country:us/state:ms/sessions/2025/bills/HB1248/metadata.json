@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1248",
+  "title": "Court interpreters; revise regulations for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1248"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Yates",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Yates\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1248IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1248IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1248IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Yates.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1248.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 9-21-71, MISSISSIPPI CODE OF 1972, TO AUTHORIZE AN ORAL INTERVIEW FOR REGISTERED INTERPRETERS; TO AMEND SECTION 9-21-73, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE AOC TO ESTABLISH A LANGUAGE ACCESS PROGRAM; TO AMEND SECTION 9-21-77, MISSISSIPPI CODE OF 1972, TO REVISE THE INTERPRETERS OATH; TO AMEND SECTIONS 9-21-79, 9-21-80 AND 9-21-81, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTION; TO CREATE NEW SECTION 9-21-82, MISSISSIPPI CODE OF 1972, TO REQUIRE EACH COURT TO DEVELOP AND SUBMIT AN ANNUAL REPORT TO AOC WITH CERTAIN INFORMATION RELATED TO ACCESS TO LIMITED ENGLISH PROFICIENT INDIVIDUALS; TO AMEND SECTION 99-17-7, MISSISSIPPI CODE OF 1972, TO CLARIFY; TO BRING FORWARD SECTION 9-21-75, MISSISSIPPI CODE OF 1972, WHICH PROVIDES THE AUTHORITY TO HIRE INTERPRETERS OR ALLOW VOLUNTEER INTERPRETERS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

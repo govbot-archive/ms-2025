@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1375",
+  "title": "Campaign finance law; revise.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Apportionment and Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1375"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections;Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Zuber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Zuber\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1375IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1375IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1375IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Zuber.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1375.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REVISE THE CAMPAIGN FINANCE LAWS; TO AMEND SECTION 23-15-805, MISSISSIPPI CODE OF 1972, TO REQUIRE THE SECRETARY OF STATE TO MAINTAIN A CENTRAL SITE ON THE INTERNET TO MAKE ACCESSIBLE AND SEARCHABLE TO THE PUBLIC ALL PUBLIC AVAILABLE ELECTION-RELATED REPORTS AND INFORMATION; TO PROVIDE THAT, BEGINNING ON JANUARY 1, 2027, ALL CAMPAIGN FINANCE REPORTS SHALL BE FILED ON THE SECRETARY OF STATE'S ONLINE FILING SYSTEM; TO AMEND SECTION 23-15-815, MISSISSIPPI CODE OF 1972, TO REVISE THE POWERS AND DUTIES OF THE SECRETARY OF STATE REGARDING CAMPAIGN FINANCE REPORTS; TO REQUIRE THE SECRETARY OF STATE TO PREPARE CERTAIN FORMS AND A CAMPAIGN FINANCE MANUAL; TO PROVIDE HOW LONG CAMPAIGN FINANCE REPORTS SHALL BE MADE AVAILABLE; TO REQUIRE THE SECRETARY OF STATE TO INSPECT CERTAIN REPORTS AND STATEMENTS OF ORGANIZATION; TO REQUIRE THE SECRETARY OF STATE TO CREATE RULES ON A WRITTEN COMPLAINT AND RESPONSE PROCESS; TO AUTHORIZE THE SECRETARY OF STATE TO CONFIDENTIALLY MAKE INVESTIGATIONS INTO STATEMENTS AND REPORTS THAT ARE FILED; TO PROVIDE THE SAME AUTHORITY TO THE ETHICS COMMISSION FOR REPORTS AND STATEMENTS FILED BY THE SECRETARY OF STATE OR ANY PERSON RUNNING FOR THAT OFFICE; TO AMEND SECTION 23-15-819, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT IT SHALL BE UNLAWFUL FOR A FOREIGN NATIONAL, DIRECTLY OR THROUGH ANY OTHER PERSON, TO MAKE ANY CONTRIBUTION OR ANY EXPENDITURE OF MONEY OR OTHER THING OF VALUE, OR TO PROMISE EXPRESSLY OR IMPLIEDLY TO MAKE ANY SUCH CONTRIBUTION OR EXPENDITURE, IN CONNECTION WITH AN ELECTION FOR ANY CONSTITUTIONAL AMENDMENT, LOCAL BALLOT MEASURE, BALLOT REFERENDUM, OR OTHER SIMILAR MEASURES; TO PROVIDE CERTAIN PENALTIES FOR KNOWINGLY VIOLATING THIS SECTION; TO BRING FORWARD SECTIONS 23-15-801, 23-15-803, 23-15-807, 23-15-809, 23-15-811, 23-15-813, 23-15-817 AND 23-15-821, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

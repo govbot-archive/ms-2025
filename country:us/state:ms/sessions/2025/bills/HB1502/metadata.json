@@ -1,0 +1,432 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1502",
+  "title": "MS Hemp Cultivation Act; revise provisions of and legalize manufacture and sale of hemp beverages.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce",
+    "Finance",
+    "Public Health and Welfare",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1502"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce;Ways and Means",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDPAA: BC To WM",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDPAA: WM To BC",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Public Health and Welfare;Finance",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDPAA: PH To FI",
+      "date": "2025-02-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-02-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Reconsidered",
+      "date": "2025-03-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Returned For Concurrence",
+      "date": "2025-03-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Decline to Concur/Invite Conf",
+      "date": "2025-03-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Conferees Named Yancey,Calvert,Lamar",
+      "date": "2025-03-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Conferees Named Bryan,Blackwell,Johnson",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Conference Report Filed",
+      "date": "2025-03-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Conference Report Filed",
+      "date": "2025-03-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Conference Report Adopted",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered (Yancey, Calvert)",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Failed",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Tabled",
+      "date": "2025-04-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died On Calendar",
+      "date": "2025-04-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Yancey",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Yancey\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1502PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1502PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1502IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1502IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/HB1502_H_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/HB1502_H_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB1502_S_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB1502_S_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Amendment No 2 to Committee Amendment No 1 (Adopted) ({Vote})",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB1502_S_Amend_02_to_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB1502_S_Amend_02_to_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1502PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Yancey.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1502.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 69-25-201, MISSISSIPPI CODE OF 1972, TO RENAME THE \"MISSISSIPPI HEMP CULTIVATION ACT\" AS THE \"MISSISSIPPI HEMP ACT\", AND TO EXPAND ITS PURPOSE TO REGULATING THE MANUFACTURE, PRODUCTION, DISTRIBUTION AND SALE OF CONSUMABLE HEMP PRODUCTS OTHER THAN BEVERAGES; TO AMEND SECTION 69-25-203, MISSISSIPPI CODE OF 1972, TO DEFINE CERTAIN TERMS; TO AMEND SECTION 69-25-207, MISSISSIPPI CODE OF 1972, TO TRANSFER THE ADMINISTRATION OF THE MISSISSIPPI HEMP ACT FROM THE COMMISSIONER AND DEPARTMENT OF AGRICULTURE AND COMMERCE TO THE STATE HEALTH OFFICER AND THE STATE DEPARTMENT OF HEALTH; TO AMEND SECTION 69-25-213, MISSISSIPPI CODE OF 1972, TO REDUCE, FROM A CONCENTRATION OF MORE THAN 0.5% TO A CONCENTRATION OF MORE THAN 0.3%, THE THRESHOLD FOR VIOLATIONS OF PRODUCING CANNABIS SATIVA L. WITH A CERTAIN DELTA-9-TETRAHYDROCANNABINOL CONCENTRATION ON A DRY WEIGHT BASIS; TO AMEND SECTION 69-25-217, MISSISSIPPI CODE OF 1972, TO PROHIBIT THE SALE, OR MANUFACTURE OR PRODUCTION FOR SALE, IN MISSISSIPPI OR TO MISSISSIPPI CONSUMERS, OF PRODUCTS DERIVED FROM ANY CANNABIS PLANT, EXCEPT AS AUTHORIZED UNDER THE MISSISSIPPI HEMP ACT, THE LIGHT ALCOHOLIC BEVERAGE STATUTES, OR THE MISSISSIPPI MEDICAL CANNABIS ACT; TO PROHIBIT THE MANUFACTURE, PRODUCTION OR SALE OF ANY HEMP PRODUCT CONTAINING AN ARTIFICIALLY DERIVED CANNABINOID; TO PROHIBIT THE SALE OF ANY CONSUMABLE HEMP PRODUCT TO ANY PERSON UNDER THE AGE OF 21 YEARS; TO CREATE NEW CODE SECTIONS TO PROVIDE THAT THE STATE DEPARTMENT OF HEALTH SHALL BE RESPONSIBLE FOR LICENSING RETAILERS, WHOLESALERS, MANUFACTURERS AND PROCESSORS OF CONSUMABLE HEMP PRODUCTS; TO SET THE ANNUAL LICENSE FEES TO BE COLLECTED BY THE DEPARTMENT AND TO DIRECT THAT SUCH FEES BE DEPOSITED INTO THE STATE GENERAL FUND; TO REQUIRE THAT LABELS FOR HEMP PRODUCTS BE APPROVED BY THE DEPARTMENT; TO REQUIRE THAT A FINALIZED SAMPLE OF FINISHED HEMP PRODUCTS HAVE A CERTIFICATE OF ANALYSIS; TO REQUIRE ALL PRODUCTS CONTAINING CANNABIDIOL (CBD) TO BE TESTED IN A FACILITY WITH A UNITED STATES DRUG ENFORCEMENT ADMINISTRATION (DEA) CERTIFICATION; TO PROVIDE CERTAIN REQUIREMENTS FOR CONSUMABLE FOOD MANUFACTURING DISTRIBUTORS; TO REQUIRE A LICENSED ENTITY TO PROVIDE A QUARTERLY REPORT TO THE DEPARTMENT; TO REQUIRE THE DEPARTMENT TO IMPLEMENT AN ELECTRONIC REPORTING SYSTEM; TO PROVIDE THAT ANY CONSUMABLE FOOD MANUFACTURING DISTRIBUTOR OR CONSUMABLE HEMP MANUFACTURER, PROCESSOR, WHOLESALER OR RETAILER THAT FAILS TO TIMELY REPORT HEMP PRODUCTS PURCHASED OR SOLD IN MISSISSIPPI, OR THAT PURCHASES OR SELLS ANY UNLAWFUL HEMP PRODUCT, SHALL BE SUBJECT TO A FINE AS PRESCRIBED BY THE DEPARTMENT, AND TO DIRECT THAT SUCH FINES BE DEPOSITED INTO THE STATE GENERAL FUND; TO IMPOSE A 3% EXCISE TAX ON CONSUMABLE HEMP PRODUCTS AND TO DIRECT THAT PROCEEDS OF SUCH TAX BE DEPOSITED INTO THE STATE GENERAL FUND; TO AMEND SECTIONS 69-25-211, 69-25-215, 69-25-219, 69-25-221 AND 69-25-223, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING PROVISIONS; TO AMEND SECTION 41-137-45, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT IT IS UNLAWFUL FOR ANY PERSON OR ENTITY TO SELL OR TRANSFER PRODUCTS DERIVED FROM ANY CANNABIS PLANT TO INDIVIDUALS IN THE STATE OF MISSISSIPPI, WITH CERTAIN EXCEPTIONS; TO PROVIDE PENALTIES FOR A PERSON OR BUSINESS ENTITY THAT UNLAWFULLY SELLS CANNABIS-DERIVED PRODUCTS; TO CREATE NEW CODE SECTIONS TO REQUIRE EVERY MANUFACTURER OF A CONSUMABLE HEMP PRODUCT THAT IS SOLD FOR RETAIL SALE IN MISSISSIPPI TO EXECUTE AND DELIVER TO THE DEPARTMENT OF REVENUE A CERTIFICATION FORM THAT SEPARATELY LISTS EACH BRAND NAME, CATEGORY, PRODUCT NAME AND FLAVOR FOR EACH CONSUMABLE HEMP PRODUCT THAT IS SOLD IN MISSISSIPPI; TO DIRECT THE DEPARTMENT OF REVENUE TO MAINTAIN AND MAKE PUBLICLY AVAILABLE ON ITS OFFICIAL WEBSITE A DIRECTORY THAT LISTS ALL CONSUMABLE HEMP PRODUCT MANUFACTURERS, BRAND NAMES, CATEGORIES, PRODUCT NAMES AND FLAVORS FOR WHICH CERTIFICATION FORMS HAVE BEEN SUBMITTED AND APPROVED BY THE DEPARTMENT OF REVENUE, AND TO UPDATE THE DIRECTORY AT LEAST MONTHLY TO ENSURE ACCURACY; TO PROVIDE THAT CONSUMABLE HEMP PRODUCTS NOT LISTED IN THE DIRECTORY AND INTENDED FOR RETAIL SALE IN MISSISSIPPI SHALL BE SUBJECT TO SEIZURE, FORFEITURE AND DESTRUCTION, AND MAY NOT BE PURCHASED OR SOLD FOR RETAIL SALE IN MISSISSIPPI; TO PROVIDE A PENALTY FOR THE RETAIL SALE OF CONSUMABLE HEMP PRODUCTS NOT INCLUDED IN THE DIRECTORY AND TO DIRECT THAT SUCH PENALTIES BE DEPOSITED INTO THE STATE GENERAL FUND; TO REQUIRE THAT CONSUMABLE HEMP PRODUCTS MAY NOT BE SOLD OR OFFERED FOR SALE UNLESS CERTAIN CLEARLY VISIBLE NOTICE IS POSTED AT THE LOCATION WHERE THE CONSUMABLE HEMP PRODUCT IS AVAILABLE FOR PURCHASE; TO PROVIDE FINES FOR SELLING OR OFFERING TO SELL CONSUMABLE HEMP PRODUCTS WITHOUT SUCH NOTICE AND TO DIRECT THAT SUCH FINES SHALL BE DEPOSITED INTO THE STATE GENERAL FUND; TO AMEND SECTIONS 67-3-1, 67-3-3, 67-3-5, 67-3-7, 67-3-9, 67-3-13, 67-3-15, 67-3-17, 67-3-19, 67-3-22, 67-3-25, 67-3-27, 67-3-28, 67-3-29, 67-3-41, 67-3-45, 67-3-46, 67-3-48, 67-3-48.1, 67-3-49, 67-3-51, 67-3-52, 67-3-53, 67-3-54, 67-3-55, 67-3-57, 67-3-59, 67-3-61, 67-3-63, 67-3-65, 67-3-67, 67-3-69, 67-3-70, 67-3-73, 67-3-74, 67-1-5, 67-1-18, 67-1-51, 67-1-51.1, 67-1-72, 67-7-3, 67-7-5, 67-7-7, 67-7-9, 67-7-11, 67-9-1, 27-65-241, 27-71-301, 27-71-303, 27-71-307, 27-71-311, 27-71-315, 27-71-317, 27-71-325, 27-71-327, 27-71-333, 27-71-335, 27-71-345, 27-71-349, 27-71-509, 45-9-101 AND 97-5-49, MISSISSIPPI CODE OF 1972, TO LEGALIZE THE MANUFACTURE AND SALE OF HEMP BEVERAGES, TO BE REGULATED IN THE SAME MANNER AS BEER, LIGHT WINE AND LIGHT SPIRIT PRODUCTS, COLLECTIVELY TO BE REFERRED TO AS \"LIGHT INTOXICATING BEVERAGES\"; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2445",
+  "title": "\"Strengthening Troop Retention for Our National Guard (STRONG) Act\"; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance",
+    "Veterans and Military Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2445"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Veterans and Military Affairs;Finance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDP: VM To FI",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tate",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tate\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2445IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2445IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2445IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Tate.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2445.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO BE KNOWN AS THE \"STRENGTHENING TROOP RETENTION FOR OUR NATIONAL GUARD (STRONG) ACT\"; TO AMEND SECTION 27-7-15, MISSISSIPPI CODE OF 1972, RELATING TO INCOME TAX EXEMPTIONS, TO INCREASE THE INCOME TAX EXEMPTION FOR NATIONAL GUARD AND RESERVE FORCES MEMBERS; TO AMEND SECTION 27-19-51, MISSISSIPPI CODE OF 1972, RELATING TO MOTOR VEHICLE REGISTRATION AND LICENSE FEES, TO PROVIDE A CREDIT FOR MOTOR VEHICLE LICENSE TAG FEES FOR MISSISSIPPI NATIONAL GUARD SERVICEMEMBERS; TO CREATE A PROGRAM WITHIN THE MISSISSIPPI MILITARY DEPARTMENT TO PROVIDE A REIMBURSEMENT FOR SERVICE MEMBERS OF THE MISSISSIPPI NATIONAL GUARD FOR THE COST OF TRICARE RESERVE SELECT FOR THE PURPOSE OF INCREASING MEDICAL READINESS AND IMPACTING RECRUITING AND RETENTION WITHIN THE NATIONAL GUARD; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

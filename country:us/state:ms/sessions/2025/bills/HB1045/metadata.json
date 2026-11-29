@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1045",
+  "title": "Public defenders; authorize new assistants and provide for office space and expenses for those in Hinds County.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1045"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs;Appropriations A",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDP: SA To AP",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Foster",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Foster\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1000-1099/HB1045IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1045IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1045IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Foster.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1045.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 25-32-4, MISSISSIPPI CODE OF 1972, TO INCREASE THE AUTHORIZED NUMBER OF FULL-TIME ASSISTANT PUBLIC DEFENDERS WHO WILL PERFORM DUTIES IN THE SEVENTH CIRCUIT COURT DISTRICT AND THE CAPITOL COMPLEX IMPROVEMENT DISTRICT (CCID) INFERIOR COURT; TO PROVIDE THAT THOSE FULL-TIME ASSISTANT PUBLIC DEFENDERS SHALL BE PROVIDED WITH OFFICE SPACE, EQUIPMENT AND SUPPLIES, TWO INVESTIGATORS, TWO LEGAL SECRETARIES, AND ALL REASONABLE EXPENSES OF OPERATING THE OFFICE, AT LEAST EQUAL TO OR MORE THAN THE DISTRICT ATTORNEY OF THE SEVENTH CIRCUIT COURT DISTRICT, SUBJECT TO AVAILABLE FUNDS SPECIFICALLY APPROPRIATED BY THE LEGISLATURE; TO BRING FORWARD SECTIONS 25-32-3, 25-32-5 AND 25-32-7, MISSISSIPPI CODE OF 1972, WHICH RELATE TO APPOINTMENT OF PUBLIC DEFENDERS AND ASSISTANT PUBLIC DEFENDERS, COMPENSATION FOR PUBLIC DEFENDERS, AND OFFICE SPACE AND EXPENSES FOR PUBLIC DEFENDERS, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

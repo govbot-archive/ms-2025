@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB592",
+  "title": "No Patient Left Alone Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb592"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Creekmore IV",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Felsher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Felsher\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0592IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0592IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0592IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Felsher.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0592.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO BE KNOWN AS THE \"NO PATIENT LEFT ALONE ACT;\" TO PROVIDE THAT THIS ACT APPLIES TO LICENSED HOSPITALS, NURSING FACILITIES, INTERMEDIATE CARE FACILITIES FOR THE INTELLECTUALLY DISABLED, PERSONAL CARE HOMES, ASSISTED LIVING FACILITIES AND HOSPICE FACILITIES; TO REQUIRE EACH PROVIDER TO ESTABLISH VISITATION POLICIES AND PROCEDURES AND SPECIFY THE MINIMUM TOPICS THAT SUCH POLICIES AND PROCEDURES MUST INCLUDE; TO PROVIDE THAT SAFETY-RELATED POLICIES AND PROCEDURES MAY NOT BE MORE STRINGENT THAN THOSE ESTABLISHED FOR THE PROVIDER'S STAFF AND MAY NOT REQUIRE VISITORS TO SUBMIT PROOF OF ANY VACCINATION OR IMMUNIZATION; TO PROVIDE THAT THE POLICIES AND PROCEDURES MUST ALLOW CONSENSUAL PHYSICAL CONTACT BETWEEN A RESIDENT, CLIENT, OR PATIENT AND THE VISITOR; TO PROVIDE THAT AN ADULT RESIDENT, CLIENT, OR PATIENT MAY DESIGNATE A VISITOR(S) WHO IS A FAMILY MEMBER, FRIEND, GUARDIAN, OR OTHER INDIVIDUAL AS AN ESSENTIAL CAREGIVER(S); TO PROVIDE THAT THE PROVIDER MUST ALLOW IN-PERSON VISITATION BY THE ESSENTIAL CAREGIVER(S) FOR AT LEAST TWO HOURS DAILY IN ADDITION TO ANY OTHER VISITATION AUTHORIZED BY THE PROVIDER; TO SPECIFY THE CIRCUMSTANCES IN WHICH THE VISITATION POLICIES AND PROCEDURES MUST ALLOW IN-PERSON VISITATION; TO AUTHORIZE PROVIDERS TO SUSPEND IN-PERSON VISITATION BY A SPECIFIC VISITOR IF THE VISITOR VIOLATES THE PROVIDER'S POLICIES AND PROCEDURES; TO REQUIRE THE PROVIDERS TO PROVIDE THEIR VISITATION POLICIES AND PROCEDURES TO THE STATE DEPARTMENT OF HEALTH WHEN APPLYING FOR INITIAL LICENSURE, LICENSURE RENEWAL, OR CHANGE OF OWNERSHIP; TO REQUIRE PROVIDERS TO MAKE THE VISITATION POLICIES AND PROCEDURES AVAILABLE TO THE DEPARTMENT FOR REVIEW AT ANY TIME, UPON REQUEST; TO REQUIRE THE DEPARTMENT TO DEDICATE A STAND-ALONE PAGE ON ITS WEBSITE TO EXPLAIN THE VISITATION REQUIREMENTS OF THIS ACT AND PROVIDE A LINK TO THE DEPARTMENT'S WEBPAGE TO REPORT COMPLAINTS; TO PROVIDE THAT THE RIGHTS SPECIFIED IN THIS ACT MAY NOT BE TERMINATED, SUSPENDED, OR WAIVED BY THE HOSPITAL, THE STATE DEPARTMENT OF HEALTH, OR ANY GOVERNMENTAL ENTITY, NOTWITHSTANDING DECLARATIONS OF EMERGENCY DECLARED BY THE GOVERNOR; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

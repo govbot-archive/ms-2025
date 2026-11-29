@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB908",
+  "title": "Occupational Licensing Review Commission; revise membership and authority of members of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb908"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Accountability, Efficiency, Transparency",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Shanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Shanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0908IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0908IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0908IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Shanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0908.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 73-47-9, MISSISSIPPI CODE OF 1972, TO REVISE THE MEMBERSHIP OF THE OCCUPATIONAL LICENSING REVIEW COMMISSION TO REMOVE THE ATTORNEY GENERAL AND ADD THE LIEUTENANT GOVERNOR, COMMISSIONER OF INSURANCE AND STATE TREASURER; TO PROVIDE THAT A MAJORITY VOTE OF THE COMMISSION, AND NOT JUST THE CHAIR, MAY CALL A MEETING; TO PROVIDE THAT AT THE REQUEST OF A MEMBER OF THE COMMISSION, AND NOT JUST THE CHAIR, ANY DEPARTMENT, DIVISION, BOARD, BUREAU, COMMISSION OR AGENCY OF THE STATE SHALL PROVIDE ASSISTANCE AND DATA AS WILL ENABLE THE COMMISSION TO CARRY OUT ITS DUTIES; TO PROVIDE THAT ALL PROPOSED SUBMISSIONS TO THE COMMISSION SHALL BE ACTED ON BY THE COMMISSION WITHIN 150 CALENDAR DAYS OF SUBMISSION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

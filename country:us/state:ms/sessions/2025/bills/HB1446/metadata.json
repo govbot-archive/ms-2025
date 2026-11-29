@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1446",
+  "title": "Public purchasing; require competitive bidding for web-based application for MYCIDS.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1446"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hood",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hood\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1446IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1446IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1446IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hood.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1446.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROHIBIT ANY COURT OR COUNTY BOARD OF SUPERVISORS FROM ENTERING INTO ANY MULTIYEAR CONTRACT OR SERVICE AGREEMENT FOR THE PURCHASE OF ANY WEB-BASED APPLICATION TO BE UTILIZED WITH THE MISSISSIPPI YOUTH COURT INFORMATION DELIVERY SYSTEM (MYCIDS) WITHOUT COMPLETING A COMPETITIVE BIDDING PROCESS FOR THOSE SERVICES; TO AMEND SECTION 31-7-13, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTION; TO MAKE TECHNICAL REVISIONS TO THE COURT INTERPRETERS PROGRAM ADMINISTERED BY THE ADMINISTRATIVE OFFICE OF COURTS; TO AMEND SECTION 9-21-71, MISSISSIPPI CODE OF 1972, TO REVISE CERTAIN DEFINITIONS; TO AMEND SECTION 9-21-73, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT THE COURT INTERPRETER PROGRAM IS TO PROVIDE LANGUAGE ACCESS IN ALL MISSISSIPPI COURTS; TO AMEND SECTION 9-21-77, MISSISSIPPI CODE OF 1972, TO REVISE THE INTERPRETER'S OATH; TO AMEND SECTION 9-21-79, MISSISSIPPI CODE OF 1972, TO REVISE PROVISIONS RELATING TO THE DETERMINATION OF WHETHER A COURT INTERPRETER IS NEEDED AND TO AUTHORIZE A LIMITED ENGLISH PROFICIENT INDIVIDUAL TO WAIVE THE SERVICES OF AN INTERPRETER; TO AMEND SECTION 9-21-80, MISSISSIPPI CODE OF 1972, TO DECLARE THAT ALL COURT INTERPRETERS ARE SUBJECT TO THE ETHICAL REQUIREMENTS OF THE MISSISSIPPI COURT INTERPRETER CREDENTIALING PROGRAM REGARDLESS OF WHETHER OR NOT THEY ARE LISTED ON THE ROSTER OF CREDENTIALED INTERPRETERS MAINTAINED BY THE ADMINISTRATIVE OFFICE OF COURTS; TO AMEND SECTION 9-21-81, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE EXPENSES OF AN INTERPRETER TO BE PAID WITH ANY FUNDS AVAILABLE FOR SUCH PURPOSE FOR ANY LIMITED ENGLISH PROFICIENT PARTY, WITNESS OR PARTICIPANT; TO CREATE NEW SECTION 9-21-82, MISSISSIPPI CODE OF 1972, TO REQUIRE EACH COURT TO SUBMIT AN ANNUAL REPORT CONTAINING SPECIFIED INFORMATION TO THE ADMINISTRATIVE OFFICE OF COURTS; TO AMEND SECTION 99-17-7, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE EXPENSES OF AN INTERPRETER IN A CRIMINAL PROCEEDING TO BE PAID WITH ANY FUNDS AVAILABLE FOR SUCH PURPOSE FOR ANY LIMITED ENGLISH PROFICIENT PARTY, WITNESS OR PARTICIPANT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

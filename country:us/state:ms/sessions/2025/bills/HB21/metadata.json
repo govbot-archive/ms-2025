@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB21",
+  "title": "Public purchasing laws; amend to revise the lowest and best bid decision procedure.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb21"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Zuber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Zuber\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0001-0099/HB0021IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0021IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0021IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Zuber.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0021.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 31-7-1, MISSISSIPPI CODE OF 1972, TO REVISE THE PUBLIC PURCHASING LAW TO DEFINE \"LOWEST AND BEST\"; TO AMEND SECTION 31-7-13, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT LIFE CYCLE COSTING, TOTAL COST BIDS, WARRANTIES, GUARANTEED BUY BACK PROVISIONS AND OTHER RELEVANT PROVISIONS SHALL BE INCLUDED IN THE BEST BID CALCULATION; TO BRING FORWARD SECTIONS 7-7-209, 19-13-113, 19-15-3, 19-15-5, 25-4-105, 25-15-11, 25-53-5, 25-53-123, 25-53-191, 27-104-7, 31-5-39, 31-8-11, 37-7-301, 37-39-17, 37-41-101, 37-101-43, 37-145-29, 45-3-33, 45-3-35, 47-5-105, 47-5-1005, 51-13-113, 57-1-64.2, 59-5-37, 59-17-31, 63-11-47, 65-7-95, 65-33-11, 69-2-30, 77-3-16 AND 93-9-21, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

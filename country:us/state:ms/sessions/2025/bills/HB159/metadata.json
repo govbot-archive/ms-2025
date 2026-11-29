@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB159",
+  "title": "Public Safety for Public Property Act; create to regulate camping.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb159"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Newman",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Newman\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0159IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0159IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0159IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Newman.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0159.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"PUBLIC SAFETY FOR PUBLIC PROPERTY ACT\"; TO PROHIBIT CAMPING ON CERTAIN PUBLIC PROPERTY; TO PROVIDE DEFINITIONS FOR THIS ACT; TO PROHIBIT A PERSON FROM SLEEPING ON PUBLIC SIDEWALKS, STREETS, OR ALLEYWAYS AT ANY TIME AS A MATTER OF INDIVIDUAL AND PUBLIC SAFETY; TO PROHIBIT A PERSON FROM SLEEPING IN ANY PEDESTRIAN OR VEHICULAR ENTRANCE TO PUBLIC OR PRIVATE PROPERTY ABUTTING A PUBLIC SIDEWALK; TO AUTHORIZE THE REMOVAL AND DISPOSAL OF ITEMS IN AN UNSANITARY CONDITION; TO PROVIDE THAT NO PERSON MAY OCCUPY A CAMPSITE INCONSISTENT WITH THE REGULATIONS OF THIS ACT UNLESS SPECIFICALLY AUTHORIZED BY THE APPLICABLE GOVERNING AUTHORITY ON WHICH THE CAMPSITE IS LOCATED; TO PROVIDE PENALTIES FOR VIOLATIONS OF THIS ACT; TO AUTHORIZE THE COURT TO MITIGATE PENALTIES FOR VIOLATIONS OF THIS ACT; TO BRING FORWARD SECTIONS 97-17-85 AND 97-17-93, MISSISSIPPI CODE OF 1972, WHICH PROVIDE FOR THE CRIME OF TRESPASS UPON THE ENCLOSED LAND OF ANOTHER, FOR PURPOSES OF AMENDMENT; TO AMEND SECTION 97-35-25, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTIONS; TO BRING FORWARD SECTION 97-35-23, MISSISSIPPI CODE OF 1972, WHICH PROHIBITS OBSTRUCTION OF PUBLIC STREETS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

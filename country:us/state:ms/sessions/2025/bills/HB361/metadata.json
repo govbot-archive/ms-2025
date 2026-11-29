@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB361",
+  "title": "Mississippi Smoke-Free Air Act of 2025; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb361"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0361IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0361IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0361IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Clark.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0361.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI SMOKE-FREE AIR ACT OF 2025; TO EXPRESS CERTAIN LEGISLATIVE FINDINGS REGARDING THE EFFECTS OF SECONDHAND SMOKE AND OTHER RISKS OF SMOKING; TO DEFINE CERTAIN TERMS; TO PROHIBIT SMOKING IN ENCLOSED PUBLIC PLACES AND PLACES OF EMPLOYMENT, IN PRIVATE CLUBS, IN ENCLOSED RESIDENTIAL FACILITIES AND IN CERTAIN OUTDOOR PUBLIC PLACES AND PLACES OF EMPLOYMENT; TO AUTHORIZE PERSONS TO VOLUNTARILY DESIGNATE AREAS WITHIN THEIR CONTROL AS SMOKE-FREE PLACES; TO PRESCRIBE THE MINIMUM REQUIREMENTS FOR PERSONS IN CONTROL OF AREAS TO BE IN COMPLIANCE WITH THIS ACT; TO REQUIRE PERSONS IN CONTROL OF AREAS TO POST \"NO SMOKING\" SIGNS AT ALL ENTRANCES TO AREAS WHERE SMOKING IS PROHIBITED; TO AUTHORIZE THE STATE BOARD OF HEALTH TO ADOPT RULES AND REGULATIONS TO IMPLEMENT THIS ACT; TO PROVIDE FOR ENFORCEMENT OF THIS ACT; TO AUTHORIZE CERTAIN OFFICIALS AND OTHER PERSONS TO APPLY FOR INJUNCTIVE RELIEF IN COURT TO ENFORCE THE ACT; TO PROVIDE PENALTIES FOR VIOLATIONS; TO ALLOW POLITICAL SUBDIVISIONS TO ADOPT LOCAL ORDINANCES RELATING TO SMOKING THAT ARE MORE RESTRICTIVE THAN THIS ACT; TO DIRECT THE STATE DEPARTMENT OF HEALTH TO ENGAGE IN A CONTINUING PROGRAM TO EXPLAIN AND CLARIFY THE PURPOSES AND REQUIREMENTS OF THIS ACT TO CITIZENS AFFECTED BY IT, AND TO GUIDE OWNERS, OPERATORS AND MANAGERS IN THEIR COMPLIANCE WITH IT; TO REPEAL SECTIONS 29-5-160 THROUGH 29-5-163, MISSISSIPPI CODE OF 1972, WHICH ARE THE MISSISSIPPI CLEAN INDOOR AIR ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

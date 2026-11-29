@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB975",
+  "title": "\"Mississippi Comprehensive Anti-Bullying and Cyberbullying Act of 2025\"; enact to implement phased-in anti-bullying programs and intervention strategies.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb975"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fondren",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fondren\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Felsher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Felsher\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0975IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0975IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0975IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Fondren.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Felsher.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0975.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH \"MISSISSIPPI COMPREHENSIVE ANTI-BULLYING AND CYBERBULLYING ACT OF 2025\", WHICH SHALL SERVE AS PHASED-IN PILOT PROGRAM IN MISSISSIPPI PUBLIC SCHOOLS; TO PROVIDE THAT THE PROGRAM'S PURPOSE IS DESIGNED TO PROVIDE SUPPORT AND INTERVENTION FOR BOTH VICTIMS AND PERPETRATORS OF BULLYING AND CYBERBULLYING; TO CREATE A SUSTAINABLE MODEL FOR REDUCING BULLYING INCIDENTS AND FOSTERING A CULTURE OF EMPATHY AND RESPECT IN SCHOOL; TO DEFINE TERMINOLOGY; TO REQUIRE STATE DEPARTMENT OF EDUCATION TO DEVELOP AND OVERSEE THE PHASED-IN IMPLEMENTATION OF THE COMPREHENSIVE ANTI-BULLYING PILOT PROGRAM; TO REQUIRE EACH SCHOOL DISTRICT TO DESIGNATE AN ANTI-BULLYING COORDINATOR TO MONITOR PROGRAM IMPLEMENTATION AND REPORT OUTCOMES TO THE DEPARTMENT; TO REQUIRE THE DEPARTMENT TO SELECT INITIAL SCHOOLS SELECTED TO PARTICIPATE IN THE PILOT PROGRAM BASED ON SCHOOLS HAVING THE HIGHEST INCIDENCES OF BULLYING, UNLAWFUL ACTIVITY AND STUDENTS CHARGED WITH CRIMES AS SUCH DATA IS REQUIRED TO BE REPORTED TO THE DEPARTMENT BY EACH SCHOOL DISTRICT; TO BRING FORWARD SECTIONS 37-11-67 AND 37-11-69, MISSISSIPPI CODE OF 1972, WHICH ARE PROVISIONS ADDRESSING BULLYING OR HARASSING BEHAVIOR IN SCHOOLS, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

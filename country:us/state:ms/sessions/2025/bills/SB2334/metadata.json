@@ -1,0 +1,237 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2334",
+  "title": "Camping, soliciting contributions, loitering; prohibit certain instances of and authorize removal of encampments.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A",
+    "Judiciary, Division B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2334"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division B",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Tabled",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-02-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fillingane",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fillingane\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2300-2399/SB2334PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2334PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2300-2399/SB2334IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2334IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2300-2399/SB2334CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2334CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 1 (Cmte Sub) (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/SB2334_S_(Cmte_Sub)_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/SB2334_S_(Cmte_Sub)_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2334PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Fillingane.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2334.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROHIBIT A PERSON FROM CAMPING UPON ANY STREET, SIDEWALK, PUBLIC RIGHT-OF-WAY, ANY OTHER PUBLIC PROPERTY OR WITHIN 1,000 FEET OF A DEFINED CRITICAL INFRASTRUCTURE AREA THAT IS NOT DESIGNATED FOR THE PURPOSE OF CAMPING; TO PROVIDE THAT A VIOLATION OF THIS PROHIBITION SHALL BE CHARGED AS A MISDEMEANOR; TO REQUIRE NOTICE AT LEAST 48 HOURS BEFORE COMMENCEMENT OF ANY ENFORCEMENT ACTION; TO PROVIDE THAT VIOLATION OF THIS PROHIBITION IS A PUBLIC NUISANCE THAT CAN BE ABATED AND PREVENTED; TO AUTHORIZE THE REMOVAL OF ENCAMPMENTS ON PRIVATE PROPERTY IN A HUMANE MANNER AFTER AT LEAST 48 HOURS BEFORE THE RENEWAL NOTICE; TO PROHIBIT SOLICITING FOR A CONTRIBUTION OR DONATION WITHOUT A PERMIT FROM THE LOCAL GOVERNING AUTHORITY; TO CREATE THE CRIME OF AGGRESSIVE PANHANDLING WHERE A PERSON SOLICITS A DONATION OF MONEY OR GOODS IN CERTAIN CIRCUMSTANCES; TO CREATE THE CRIME OF LOITERING WHERE A PERSON LINGERS, REMAINS, OR PROWLS IN CERTAIN PLACES; TO ENUMERATE CERTAIN CIRCUMSTANCES THAT MAY BE CONSIDERED TO DETERMINE IF THAT PERSON IS LOITERING; TO REQUIRE A LAW ENFORCEMENT OFFICER TO AFFORD THE ACTOR AN OPPORTUNITY TO DISPEL ANY ALARM THAT WOULD OTHERWISE BE WARRANTED BY REQUESTING THE ACTOR TO IDENTIFY HIMSELF OR HERSELF AND EXPLAIN HIS OR HER PRESENCE AND CONDUCT; TO PROVIDE CERTAIN DEFENSES TO PROSECUTION; TO PROVIDE CRIMINAL PENALTIES FOR THE CRIME OF LOITERING; TO PROVIDE CRIMINAL PENALTIES FOR THE CRIME OF AGGRESSIVE PANHANDLING; TO PROVIDE THAT CONVICTIONS UNDER THIS ACT SHALL NOT APPEAR ON A PERSON'S PUBLIC RECORD; TO PROVIDE THAT ANY PERSON ARRESTED UNDER THIS ACT AND TRANSPORTED TO A COUNTY OR MUNICIPAL JAIL WHO APPEARS TO BE IN NEED OF MENTAL HEALTH AND/OR SUBSTANCE ABUSE ISSUES SHALL BE EVALUATED FOR THE NEED FOR SUCH SERVICES; TO PROVIDE THAT IF THE EVALUATION REVEALS THAT THE PERSON IS IN NEED OF SUCH SERVICES, THE PERSON SHALL BE PROVIDED SUCH SERVICES BY AN APPROPRIATE ENTITY, AUTHORITY, COMMISSION OR AGENCY; TO AMEND SECTIONS 21-19-11 AND 19-5-105, MISSISSIPPI CODE OF 1972, TO INCLUDE THE REMOVAL OF ENCAMPMENTS ON PRIVATE PROPERTY WITHIN THE PROVISIONS OF LAW AUTHORIZING A MUNICIPALITY OR COUNTY TO CLEAN PRIVATE PROPERTY; TO PROVIDE THAT THE COST OF REMOVING SUCH ENCAMPMENTS ON PRIVATE PROPERTY SHALL BE A LIEN ON THE PRIVATE PROPERTY; TO INCREASE CERTAIN PENALTIES; TO PROVIDE THAT THE PROVISIONS OF THIS ACT ARE SEVERABLE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

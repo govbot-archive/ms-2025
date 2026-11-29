@@ -1,0 +1,134 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB574",
+  "title": "Community schools; authorize implementation under the administration of a district of innovation and to establish a grant fund.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb574"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Appropriations A",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: ED To AP",
+      "date": "2025-01-22T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Porter",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Porter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nelson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nelson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McCarty",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McCarty\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0574IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0574IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0574IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Porter.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Nelson.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McCarty.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0574.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE MISSISSIPPI COMMUNITY SCHOOLS GRANT PROGRAM FOR THE PURPOSE OF ALLOWING SCHOOLS OR SCHOOL DISTRICTS ESTABLISHED AS A DISTRICT OF INNOVATION TO CREATE COMMUNITY SCHOOLS; TO PROVIDE THAT THE STATE DEPARTMENT OF EDUCATION SHALL ADMINISTER THE PROGRAM; TO PROVIDE THAT THE FUNDS SHALL BE DISTRIBUTED TO EACH DISTRICT OF INNOVATION APPROVED BY THE STATE BOARD OF EDUCATION; TO PROVIDE CERTAIN DISTRIBUTION FORMULAS FOR ALLOCATING THE FUNDS APPROPRIATED FOR THE GRANT PROGRAM; TO AMEND SECTIONS 37-179-1 AND 37-179-3, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE STATE BOARD OF EDUCATION TO APPROVE THE CREATION OF DISTRICTS OF INNOVATION; TO DEFINE CERTAIN TERMS RELATED TO \"DISTRICTS OF INNOVATION\"; TO LIMIT THE INITIAL APPROVAL AND SUBSEQUENT RENEWALS OF DISTRICTS OF INNOVATION TO FIVE-YEAR PERIODS; TO DIRECT THE BOARD TO PROMULGATE ADMINISTRATIVE RULES AND REGULATIONS TO PRESCRIBE THE CONDITIONS AND PROCEDURES TO BE USED BY LOCAL SCHOOL BOARDS TO BE APPROVED AS A DISTRICT OF INNOVATION; TO SPECIFY THE CRITERIA TO BE ADDRESSED BY THE ADMINISTRATIVE REGULATIONS; TO PRESCRIBE THE REQUIREMENTS FOR A DISTRICT TO BE A DISTRICT OF INNOVATION APPLICANT; TO PRESCRIBE THE STATUTORY REQUIREMENTS WITH WHICH SCHOOLS OF INNOVATION WITHIN DISTRICTS OF INNOVATION MUST COMPLY; TO IDENTIFY AREAS IN WHICH DISTRICTS OF INNOVATION MAY REQUEST APPROVAL OF PRACTICES THAT ARE DIFFERENT THAN CURRENT STATUTORY REQUIREMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

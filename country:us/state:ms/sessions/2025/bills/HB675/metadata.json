@@ -1,0 +1,222 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB675",
+  "title": "Genetic counselors; provide for licensure and regulation of by State Board of Health.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb675"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered (Creekmore IV, Felsher)",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Reconsidered",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Creekmore IV",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0600-0699/HB0675PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0675PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0600-0699/HB0675IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0675IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/HB0675_H_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/HB0675_H_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0675PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0675.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO BE KNOWN AS THE MISSISSIPPI GENETIC COUNSELOR PRACTICE ACT; TO PROVIDE FOR THE LICENSURE AND REGULATION OF GENETIC COUNSELORS BY THE STATE BOARD OF HEALTH; TO DEFINE CERTAIN TERMS AND DEFINE THE SCOPE OF PRACTICE OF GENETIC COUNSELING; TO PROVIDE THAT FROM AND AFTER JANUARY 1, 2025, A LICENSE ISSUED UNDER THIS ACT IS REQUIRED TO ENGAGE IN THE PRACTICE OF GENETIC COUNSELING; TO PROHIBIT PERSONS FROM HOLDING THEMSELVES OUT AS GENETIC COUNSELORS UNLESS THEY ARE LICENSED IN ACCORDANCE WITH THIS ACT; TO PRESCRIBE THE MINIMUM QUALIFICATIONS FOR GENETIC COUNSELING LICENSURE; TO PROVIDE FOR RECIPROCAL LICENSURE FOR PERSONS WHO ARE LICENSED OR REGISTERED AS A GENETIC COUNSELOR UNDER THE LAWS OF ANOTHER STATE; TO AUTHORIZE THE BOARD TO GRANT PROVISIONAL GENETIC COUNSELOR LICENSES FOR PERSONS WHO HAVE BEEN GRANTED ACTIVE CANDIDATE STATUS; TO PRESCRIBE CONTINUING EDUCATION REQUIREMENTS FOR LICENSEES; TO PROVIDE EXEMPTIONS FROM LICENSURE FOR CERTAIN PERSONS; TO CREATE THE MISSISSIPPI COUNCIL OF ADVISORS IN GENETIC COUNSELING TO ADVISE THE BOARD AND DEPARTMENT ON MATTERS RELATING TO THE ADMINISTRATION AND INTERPRETATION OF THE PROVISIONS OF THIS ACT; TO PRESCRIBE THE POWERS AND DUTIES OF THE BOARD IN ADMINISTERING THE PROVISIONS OF THIS ACT; TO AUTHORIZE THE BOARD TO DENY, SUSPEND OR REVOKE LICENSES FOR CERTAIN CONDUCT; TO AUTHORIZE THE BOARD TO RECEIVE AND PROCESS COMPLAINTS AND INVESTIGATE ALLEGATIONS OR PRACTICES VIOLATING THE PROVISIONS OF THIS ACT; TO AUTHORIZE THE BOARD TO SEEK INJUNCTIVE RELIEF TO PROHIBIT PERSONS FROM PROVIDING SERVICES AS A GENETIC COUNSELOR WITHOUT BEING LICENSED UNDER THIS ACT; TO PROVIDE CRIMINAL PENALTIES FOR VIOLATIONS OF THIS ACT; TO CREATE A TASK FORCE TO STUDY ALTERNATIVE FUNDING PROGRAMS AND THEIR EFFECT ON PATIENT ACCESS TO AFFORDABLE PRESCRIPTION DRUGS IN MISSISSIPPI; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

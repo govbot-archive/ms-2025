@@ -1,0 +1,228 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2075",
+  "title": "Board of Medical Licensure; revise licensure status, definitions, procedure, fines and temporary practice authority.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Public Health and Human Services",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2075"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Public Health and Human Services;Accountability, Efficiency, Transparency",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPAA: PH To AC",
+      "date": "2025-02-25T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bryan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bryan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2001-2099/SB2075PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2075PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2001-2099/SB2075IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2075IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2001-2099/SB2075CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2075CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 1 (Cmte Sub) (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/SB2075_S_(Cmte_Sub)_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/SB2075_S_(Cmte_Sub)_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2075PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Bryan.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2075.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 73-25-1, 73-25-3, 73-25-5, 73-25-14, 73-25-17, 73-25-18, 73-25-21, 73-25-23, 73-25-27, 73-25-28, 73-25-29, 73-25-30, 73-25-31, 73-25-32, 73-25-33, 73-25-34, 73-25-53, 73-25-55, 73-25-57, 73-25-59, 73-25-61, 73-25-63, 73-25-65, 73-25-83, 73-25-87 AND 73-25-89, MISSISSIPPI CODE OF 1972, TO REVISE CERTAIN DEFINITIONS UNDER THE MEDICAL PRACTICE ACT AND TO IDENTIFY INDIVIDUALS FOR WHOM THE MEDICAL PRACTICE ACT DOES NOT APPLY; TO CLARIFY CERTAIN PROCEDURES TO OBTAIN A LICENSE TO PRACTICE MEDICINE; TO PROVIDE FOR ELECTRONIC NOTICE OF LICENSE RENEWAL; TO PROVIDE PROCEDURES FOR PHYSICIANS TO REQUEST RETIRED STATUS; TO CLARIFY PROCEDURES FOR THE ISSUANCE OF A TEMPORARY LICENSE TO PRACTICE MEDICINE; TO CLARIFY PROCEDURES FOR ISSUANCE OF A LICENSE BY RECIPROCITY; TO REVISE CERTAIN PROCEDURES FOR DISCIPLINARY ACTION AGAINST LICENSEES, THE EVIDENTIARY STANDARD TO BE APPLIED BY THE BOARD OF MEDICAL LICENSURE IN A DETERMINATION REGARDING DISCIPLINARY ACTION, THE ISSUANCE OF SUBPOENAS BY THE BOARD, THE GROUNDS FOR DISCIPLINARY ACTION, THE OPTIONS AVAILABLE TO THE BOARD FOLLOWING DISCIPLINARY HEARINGS AGAINST LICENSEES, AND PETITIONS FOR REINSTATEMENT OF LICENSES; TO CLARIFY THE ACTION OF THE UNLAWFUL PRACTICE OF MEDICINE AND THE AUTHORITY OF THE BOARD TO SEEK INJUNCTIVE RELIEF; TO DELETE A CERTAIN EXCEPTION TO LICENSURE; TO INCLUDE BEHAVIORAL CONDUCT THAT COULD BE ADDRESSED BY TREATMENT TO THE LIST OF REASONS A LICENSEE SHALL BE SUBJECT TO RESTRICTION OF THEIR LICENSE; TO CLARIFY CERTAIN PROCEDURES UNDER THE DISABLED PHYSICIAN LAW; TO CONFORM TO THE PROVISIONS OF THE ACT; TO REVISE DISCIPLINARY ACTION THAT THE BOARD IS AUTHORIZED TO TAKE, INCLUDING PLACING A LICENSEE ON PROBATION OR IMPOSING A PUNITIVE FINE; TO PROVIDE THAT A HEARING MUST BE HELD WITHIN 30 DAYS IF THE BOARD DETERMINES THAT A PHYSICIAN'S CONTINUATION OF PRACTICE IS AN IMMEDIATE DANGER; TO EXCLUDE INDIVIDUALS ENGAGED SOLELY IN THE PRACTICE OF MIDWIFERY FROM THE CHAPTER; TO CONFORM TO THE PROVISIONS OF THE ACT; TO CREATE NEW SECTION 73-43-19, MISSISSIPPI CODE OF 1972, TO REQUIRE THE MISSISSIPPI PHYSICIAN HEALTH PROGRAM TO PROVIDE PERFORMANCE STATISTICS TO THE STATE BOARD OF MEDICAL LICENSURE; TO AMEND SECTION 73-43-3, MISSISSIPPI CODE OF 1972, TO PROVIDE FOR ADDITIONAL MEMBERS OF THE BOARD WHO SHALL BE MEMBERS OF THE PUBLIC NOT RELATED TO THE HEALTHCARE INDUSTRY; TO REPEAL SECTIONS 73-25-7, 73-25-9, 73-25-15, 73-25-19, 73-25-25, 73-25-39 AND 73-25-81, MISSISSIPPI CODE OF 1972, WHICH REQUIRE THE STATE BOARD OF MEDICAL LICENSURE TO MEET AT THE CAPITOL AT LEAST ONCE EACH YEAR FOR THE PURPOSE OF EXAMINING APPLICANTS; WHICH PROVIDES FOR THE FEE CHARGED BY THE STATE BOARD OF MEDICAL LICENSURE TO APPLY FOR A LICENSE TO PRACTICE; WHICH PROVIDES FOR THE PROCEDURES FOR LOST MEDICAL LICENSES; WHICH PROVIDES FOR CERTAIN PROVISIONS RELATED TO NONRESIDENT PHYSICIANS; WHICH PROVIDES FOR CERTAIN PROCEDURES FOR THOSE DESIRING TO PRACTICE OSTEOPATHIC MEDICINE IN THE STATE; WHICH ALLOWS THE STATE BOARD OF MEDICAL LICENSURE TO CONTRACT FOR THE ACQUISITION OF BOOKS AND OTHER RECORDS; WHICH PROVIDES A TECHNICAL REFERENCE TO THE MISSISSIPPI STATE BOARD OF MEDICAL LICENSURE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

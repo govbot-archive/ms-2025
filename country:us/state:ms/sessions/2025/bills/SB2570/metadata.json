@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2570",
+  "title": "Groceries; exempt from state sales tax, and authorize municipalities to levy sales tax at lower rate.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2570"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Finance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "DeBar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeBar\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2570IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2570IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2570IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/DeBar.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2570.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-65-111, MISSISSIPPI CODE OF 1972, TO EXEMPT FROM THE STATE SALES TAX RETAIL SALES OF FOOD OR DRINK FOR HUMAN CONSUMPTION ELIGIBLE FOR PURCHASE WITH FOOD STAMPS ISSUED BY THE UNITED STATES DEPARTMENT OF AGRICULTURE OR OTHER FEDERAL AGENCY; TO CLARIFY THAT THIS EXEMPTION FROM THE STATE SALES TAX SHALL NOT AFFECT A SALES TAX LEVIED BY A MUNICIPALITY UNDER THIS ACT; TO AUTHORIZE ANY MUNICIPALITY TO LEVY A TAX OF NO MORE THAN 1% ON RETAIL SALES OF FOOD OR DRINK FOR HUMAN CONSUMPTION ELIGIBLE FOR PURCHASE WITH FOOD STAMPS ISSUED BY THE UNITED STATES DEPARTMENT OF AGRICULTURE OR OTHER FEDERAL AGENCY, BUT ONLY WHEN SUCH FOOD OR DRINK IS PURCHASED WITHOUT THE USE OF FOOD STAMPS ISSUED BY THE UNITED STATES DEPARTMENT OF AGRICULTURE OR OTHER FEDERAL AGENCY; TO GRANT THE MUNICIPALITY THE DISCRETION TO LEVY THE TAX EITHER BY THE AUTHORITY OF ITS RESOLUTION OR BY CALLING AN ELECTION ON THE QUESTION; TO GRANT THE MUNICIPALITY THE SAME DISCRETION IN ADJUSTING THE RATE OF THE TAX AND IN REPEALING THE TAX, REGARDLESS OF WHICH METHOD IT USED FOR THE INITIAL LEVY; TO AMEND SECTION 27-65-241, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE ABOVE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

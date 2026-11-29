@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB381",
+  "title": "The Crown Act; create to include property sales.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce",
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb381"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A;Business and Commerce",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0381IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0381IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0381IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scott.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0381.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"CREATE A RESPECTFUL AND OPEN WORKPLACE FOR NATURAL (CROWN) HAIR ACT\"; TO PROHIBIT CREATION OF WORKPLACE AND SCHOOL POLICIES THAT DISCRIMINATE ON THE BASIS OF NATURAL HAIRSTYLES; TO PROHIBIT DISCRIMINATION BY AN EMPLOYER, SCHOOL, SCHOOL DISTRICT OR ADMINISTRATOR ENGAGED IN COMMERCE ON THE BASIS OF HAIR TEXTURE; TO PROHIBIT TERMINATION, REDUCTION OF WORK HOURS, OR PAYING A REDUCED SALARY OR WAGE OR EXPULSION OR DISMISSAL BASED ON HAIR TEXTURE; TO PROVIDE THE REMEDIES FOR ANY PERSON WHO IS AGGRIEVED BY VIOLATION OF THIS ACT; TO AMEND SECTION 25-9-149, MISSISSIPPI CODE OF 1972, TO CONFORM THE STATE DISCRIMINATION POLICY TO THE PROVISIONS OF THIS ACT; TO AMEND SECTION 89-9-19, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT CONDOMINIUM RESTRICTIONS SHALL NOT INCLUDE DISCRIMINATORY PROVISIONS IN CONFORMITY WITH THIS ACT; TO AMEND SECTION 73-35-21, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT DISCRIMINATORY PRACTICES ARE GROUNDS FOR REVOCATION OF REAL ESTATE SALES AND BROKER LICENSES; TO AUTHORIZE COUNTIES AND MUNICIPALITIES TO CREATE POLICIES THAT PROHIBIT DISCRIMINATORY PRACTICES IN CONFORMITY WITH THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

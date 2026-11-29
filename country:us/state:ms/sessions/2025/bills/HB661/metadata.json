@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB661",
+  "title": "Department of Marine Resources; revise administrative hearing procedure for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Marine Resources"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb661"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Marine Resources",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died On Calendar",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Anderson (122nd)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anderson (122nd)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0600-0699/HB0661IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0661IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0661IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Anderson_(122nd).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0661.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REVISE THE ADMINISTRATIVE HEARING PROCEDURE FOR THE MISSISSIPPI DEPARTMENT OF MARINE RESOURCES; TO AMEND SECTION 49-15-401, MISSISSIPPI CODE OF 1972, TO DESIGNATE AN INTAKE EMPLOYEE WITHIN THE DEPARTMENT OF MARINE RESOURCES; TO AMEND SECTION 49-15-403, MISSISSIPPI CODE OF 1972, TO PROVIDE THE POWERS AND DUTIES OF THE DESIGNATED INTAKE EMPLOYEE; TO AMEND SECTION 49-15-411, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT NO RELIEF SHALL BE GRANTED BASED UPON THE COURT'S FINDING OF HARMLESS ERROR BY THE DEPARTMENT IN COMPLYING WITH CERTAIN PROCEDURAL REQUIREMENTS; TO AMEND SECTION 49-15-417, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT PERSONS COME BEFORE THE DEPARTMENT, NOT COMMISSION; TO AMEND SECTIONS 49-27-33 AND 49-27-35, MISSISSIPPI CODE OF 1972, TO CLARIFY THE AUTHORITY OF THE COMMISSION TO MAKE RECOMMENDATIONS; TO AMEND SECTION 49-27-37, MISSISSIPPI CODE OF 1972, TO REQUIRE WRITTEN RECOMMENDATIONS OF THE COMMISSION INCORPORATING ITS FINDINGS AND REASONS; TO CLARIFY THE EXECUTIVE DIRECTOR OF THE DEPARTMENT OF MARINE RESOURCES' FINAL DECISION MAKING AUTHORITY; TO AMEND SECTION 49-27-51, MISSISSIPPI CODE OF 1972, TO CLARIFY THE EXECUTIVE DIRECTOR OF THE DEPARTMENT OF MARINE RESOURCES' FINAL DECISION MAKING AUTHORITY; TO AMEND SECTION 49-15-67, MISSISSIPPI CODE OF 1972, TO CONFORM; TO BRING FORWARD SECTIONS 49-15-405 AND 49-27-41, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

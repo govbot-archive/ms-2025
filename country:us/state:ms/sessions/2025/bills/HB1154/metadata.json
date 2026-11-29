@@ -1,0 +1,234 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1154",
+  "title": "Mississippi Law on Notarial Acts; revise to allow notaries to perform remote online notarization.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce",
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1154"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered (Owen, Yancey, Calvert)",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Reconsidered",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-02-18T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Yancey",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Yancey\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hulum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hulum\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1154PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1154PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1154IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1154IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/HB1154_H_Amend_01.htm",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/HB1154_H_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1154PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Yancey.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hulum.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1154.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 25-34-3, MISSISSIPPI CODE OF 1972, TO DEFINE ADDITIONAL TERMS UNDER THE REVISED MISSISSIPPI LAW ON NOTARIAL ACTS RELATING TO REMOTE ONLINE NOTARIZATION (RON); TO AMEND SECTION 25-34-5, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE LAW, AS REVISED BY THIS ACT, APPLIES TO NOTARIAL ACTS PERFORMED AFTER JULY 1, 2025; TO AMEND SECTION 25-34-7, MISSISSIPPI CODE OF 1972, TO AUTHORIZE NOTARIAL OFFICERS TO CERTIFY A TANGIBLE COPY OF AN ELECTRONIC RECORD AS A TRUE AND CORRECT COPY; TO AMEND SECTION 25-34-9, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE SECRETARY OF STATE TO ESTABLISH THE MAXIMUM FEES THAT MAY BE CHARGED BY NOTARIES AND TO CLARIFY THAT A NOTARY IS NOT REQUIRED TO CHARGE A FEE; TO AMEND SECTION 25-34-11, MISSISSIPPI CODE OF 1972, TO PRESCRIBE REQUIREMENTS FOR PERFORMING REMOTE NOTARIZATIONS; TO AMEND SECTION 25-34-15, MISSISSIPPI CODE OF 1972, TO PRESCRIBE THE REQUIREMENTS FOR IDENTIFYING A PERSON  APPEARING BEFORE A NOTARY REMOTELY; TO AMEND SECTION 25-34-17, MISSISSIPPI CODE OF 1972, TO PROHIBIT A NOTARY FROM PERFORMING A REMOTE NOTARIZATION WHEN THE NOTARY DOES NOT KNOW HOW TO OPERATE THE REQUIRED TECHNOLOGY OR IF THE TECHNOLOGY DOES NOT MEET CERTAIN REQUIREMENTS; TO AMEND SECTION 25-34-31, MISSISSIPPI CODE OF 1972, TO REQUIRE A NOTARY'S CERTIFICATE TO INDICATE WHEN A NOTARIZATION HAS BEEN PERFORMED REMOTELY; TO AMEND SECTION 25-34-37, MISSISSIPPI CODE OF 1972, TO REQUIRE REMOTE NOTARIZATIONS TO BE AUDIO VISUALLY RECORDED; TO AMEND SECTION 25-34-51, MISSISSIPPI CODE OF 1972, TO PRESCRIBE CERTAIN MATTERS THAT MUST BE INCLUDED IN RULES AND REGULATIONS ADOPTED BY THE SECRETARY OF STATE WHICH RELATE TO THE IMPLEMENTATION OF THE LAW ON NOTARIAL ACTS; TO AMEND SECTION 25-34-53, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT A NOTARY'S COMMISSION EXISTING ON THE EFFECTIVE DATE OF THIS ACT IS NOT AFFECTED UNTIL IT EXPIRES; TO AMEND SECTION 25-34-55, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT NOTARIAL ACTS PERFORMED BEFORE THE EFFECTIVE DATE OF THIS ACT ARE NOT AFFECTED OR INVALIDATED BY THIS ACT'S PASSAGE; TO AMEND SECTION 89-3-7, MISSISSIPPI CODE OF 1972, TO REVISE THE VARIOUS FORMS OF NOTARIAL ACKNOWLEDGEMENTS IN CONFORMITY TO THE PROVISIONS OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2364",
+  "title": "Safety and privacy in correctional facility rooms; provide certain standards.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Corrections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2364"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Corrections",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "England",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"England\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2300-2399/SB2364IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2364IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2364IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/England.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2364.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO DEFINE CERTAIN TERMS RELATING TO THE SAFETY AND PRIVACY OF FEMALES IN CORRECTIONAL FACILITIES; TO PROVIDE THAT EVERY RESTROOM AND CHANGING ROOM WITHIN A CORRECTIONAL FACILITY THAT IS FOR USE BY INCARCERATED INDIVIDUALS SHALL BE DESIGNATED FOR USE BY MEMBERS OF ONE SEX; TO PROHIBIT ANY INCARCERATED INDIVIDUAL FROM ENTERING A RESTROOM OR CHANGING ROOM THAT IS DESIGNATED FOR ONE SEX UNLESS HE OR SHE IS A MEMBER OF THAT SEX; TO PROVIDE THAT EVERY RESTROOM, CHANGING ROOM AND SLEEPING QUARTER WITHIN A CORRECTIONAL FACILITY THAT IS DESIGNATED FOR THE USE OF INCARCERATED ADULTS THAT IS ACCESSIBLE BY MULTIPLE INDIVIDUALS AT THE SAME TIME SHALL BE DESIGNATED FOR USE ONLY BY MEMBERS OF ONE SEX; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

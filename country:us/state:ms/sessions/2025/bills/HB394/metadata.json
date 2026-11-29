@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB394",
+  "title": "Gold and Silver; authorize as legal tender.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Banking and Financial Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb394"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Banking and Financial Services",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ladner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ladner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0394IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0394IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0394IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ladner.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0394.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO DEFINE THE TERMS LEGAL TENDER AND SPECIE; TO AUTHORIZE GOLD AND SILVER COIN AS LEGAL TENDER; TO PROHIBIT SPECIE OR LEGAL TENDER FROM BEING CHARACTERIZED AS PERSONAL PROPERTY FOR TAXATION OR REGULATORY PURPOSES; TO PROVIDE THAT THE EXCHANGE OF ONE TYPE OR FORM OF LEGAL TENDER FOR ANOTHER TYPE OR FORM OF LEGAL TENDER SHALL NOT GIVE RISE TO ANY TAX LIABILITY; TO PROVIDE THAT THE PURCHASE, SALE, OR EXCHANGE OF ANY TYPE OR FORM OF SPECIE SHALL NOT GIVE RISE TO ANY TAX LIABILITY; TO PROHIBIT A PERSON FROM COMPELLING ANOTHER PERSON TO TENDER SPECIE OR TO ACCEPT SPECIE AS LEGAL TENDER; TO REQUIRE THE ATTORNEY GENERAL'S OFFICE TO ENFORCE THIS ACT WITHOUT PREJUDICE TO A PRIVATE RIGHT OF ACTION; TO PROVIDE THAT SPECIE MAY BE RECOGNIZED TO PAY DEBTS; TO BRING FORWARD SECTION 75-1-201, MISSISSIPPI CODE OF 1972, WHICH RELATES TO GENERAL DEFINITIONS OF THE UNIFORM COMMERCIAL CODE, FOR PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 75-15-3, MISSISSIPPI CODE OF 1972, WHICH RELATES TO THE MISSISSIPPI MONEY TRANSMITTERS ACT, FOR PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 89-12-3, MISSISSIPPI CODE OF 1972, WHICH RELATES TO THE UNIFORM DISPOSITION OF UNCLAIMED PROPERTY ACT, FOR PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

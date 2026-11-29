@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB491",
+  "title": "Sales tax liability; revise method of collecting from public officers or employees.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb491"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Denton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Denton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0400-0499/HB0491IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0491IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0491IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Denton.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0491.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-65-40, MISSISSIPPI CODE OF 1972, TO REMOVE PROVISIONS THAT PROVIDE THAT IF ANY OFFICER OR EMPLOYEE OF THE STATE OF MISSISSIPPI, OR ANY POLITICAL SUBDIVISION THEREOF, DOES NOT PAY THE STATE SALES TAX FOR WHICH HE IS RESPONSIBLE TO PAY WITHIN TWO MONTHS AFTER SUCH SALES TAX BECOMES DUE AND PAYABLE, HE IS NOT ELIGIBLE TO RECEIVE ANY SALARY OR OTHER EMOLUMENTS OF OFFICE FROM THE STATE, OR FROM ANY POLITICAL SUBDIVISION THEREOF, UNTIL THE SALES TAX, INTEREST AND PENALTY, IF ANY, IS PAID IN FULL; TO PROVIDE THAT THE DEPARTMENT OF REVENUE MAY PURSUE ALL REMEDIES AGAINST A PUBLIC EMPLOYEE OR OFFICER AS ARE AVAILABLE AGAINST OTHER PERSONS WHO FAIL TO PAY TAXES LEVIED UNDER THE SALES TAX LAW; TO PROVIDE THAT ANY GARNISHMENT TAKEN AGAINST SUCH PUBLIC EMPLOYEE OR OFFICER SHALL BE FOR AN AMOUNT OF 25% OF THE EMPLOYEE'S OR OFFICER'S SALARY OR THE AMOUNT OF THE OUTSTANDING TAX LIABILITY, WHICHEVER IS LESS; TO AMEND SECTION 7-7-43, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; TO BRING FORWARD SECTION 85-3-4, MISSISSIPPI CODE OF 1972, WHICH RELATES TO THE ATTACHMENT OR GARNISHMENT OF WAGES, SALARIES OR OTHER COMPENSATION, FOR THE PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

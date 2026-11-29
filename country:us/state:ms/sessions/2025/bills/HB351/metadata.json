@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB351",
+  "title": "Municipal election commissioners; revise appointments of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections",
+    "Municipalities"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb351"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections;Municipalities",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0351IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0351IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0351IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scott.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0351.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-221, MISSISSIPPI CODE OF 1972, TO REVISE THE PROCESS FOR MAKING APPOINTMENTS TO MUNICIPAL ELECTION COMMISSIONS; TO PROVIDE A TIMELINE OF WHEN EACH GOVERNING AUTHORITY MUST MAKE APPOINTMENTS TO THE MUNICIPAL ELECTION COMMISSION; TO PROVIDE THAT EACH MUNICIPAL ELECTION COMMISSIONER MUST ACCEPT HIS OR HER APPOINTMENT BY SUBMITTING A LETTER TO THE SECRETARY OF STATE; TO PROVIDE THAT MUNICIPAL ELECTION COMMISSIONERS SHALL BE REQUIRED TO COMPLETE A TRAINING SEMINAR AND A SKILLS ASSESSMENT; TO AMEND SECTION 23-15-211, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PROCEEDING SECTION; TO BRING FORWARD SECTIONS 23-15-611, 23-15-361 AND 21-9-19, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1521",
+  "title": "\"Alyssa's Law\"; enact to authorize the implementation and installation of silent panic alarm systems in public and charter schools.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1521"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: ED To AP",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Owen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Owen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1521IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1521IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1521IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Owen.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1521.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE \"ALYSSA'S LAW,\" TO REQUIRE SCHOOL DISTRICTS TO IMPLEMENT SILENT PANIC ALARM SYSTEMS FOR THE PURPOSE OF ENSURING THE SAFETY OF STUDENTS AND STATE IN PUBLIC SCHOOLS AND CHARTER SCHOOLS; TO DEFINE TERMINOLOGY; TO REQUIRE EACH LOCAL SCHOOL DISTRICT AND CHARTER SCHOOL TO IMPLEMENT AND INSTALL A SILENT PANIC ALARM SYSTEM IN ALL ELIGIBLE SCHOOLS UNDER THEIR RESPECTIVE JURISDICTION BEGINNING WITH THE 2025-2026 SCHOOL YEAR; TO SPECIFY THE MINIMUM CAPABILITY AND FUNCTIONALITY REQUIREMENTS OF THE SILENT PANIC ALARM SYSTEMS; TO REQUIRE PUBLIC SCHOOLS AND CHARTER SCHOOLS TO PROVIDE EACH MEMBER OF ITS PERSONNEL WITH A WEARABLE PANIC ALERT DEVICE THROUGHOUT EACH SCHOOL FACILITY, WHICH ALLOWS FOR IMMEDIATE CONTACT WITH LOCAL LAW ENFORCEMENT AND EMERGENCY RESPONSE AGENCIES; TO PROVIDE GUIDELINES FOR COORDINATION BETWEEN SCHOOL DISTRICTS AND LOCAL LAW ENFORCEMENT AGENCIES; TO PROVIDE REGULAR TRAINING TO SCHOOL PERSONNEL AND LAW ENFORCEMENT ON THE PROTOCOL AND APPROPRIATE USE OF THE PANIC ALARM SYSTEM BEFORE THE START OF EACH SCHOOL YEAR; TO ENSURE ACCESS TO SECURITY DATA TO LOCAL LAW ENFORCEMENT AND EMERGENCY RESPONSE AGENCIES; TO PROVIDE FOR THE PROTECTION OF SUCH DATA AND EXEMPT THE DISCLOSURE THEREOF FROM THE PUBLIC RECORDS ACT, EXCEPT IN CERTAIN INSTANCES; TO REQUIRE EACH SCHOOL DISTRICT AND CHARTER SCHOOL TO SUBMIT AN ANNUAL REPORT TO THE STATE DEPARTMENT OF EDUCATION DETAILING COMPLIANCE WITH THIS ACT AND ANY INCIDENTS REQUIRING THE USE OF THE PANIC ALARM SYSTEM; TO REQUIRE THE STATE BOARD OF EDUCATION TO ADOPT RULES AND REGULATIONS FOR THE IMPLEMENTATION OF THIS ACT TO ESTABLISH A GRANT PROGRAM ADMINISTERED BY THE STATE DEPARTMENT OF EDUCATION TO ASSIST SCHOOL DISTRICTS IN COMPLIANCE; TO PRESCRIBE CRITERIA FOR ELIGIBILITY OF RECEIPT OF GRANT FUNDS AND THE PURPOSES FOR WHICH SUCH FUNDS MAY BE USED; TO REQUIRE THE LEGISLATURE TO ANNUALLY APPROPRIATE FUNDS FOR THE ADMINISTRATION OF THIS GRANT PROGRAM BY THE DEPARTMENT, WHICH SHALL ALLOCATE FUNDS TO SCHOOL DISTRICTS; TO PROVIDE FOR THE SEVERABILITY OF THE PROVISION OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

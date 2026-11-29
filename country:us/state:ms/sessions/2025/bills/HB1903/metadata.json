@@ -1,0 +1,190 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1903",
+  "title": "Taxation; revise various tax credits and exemptions.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1903"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-28T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Finance",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lamar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lamar\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1900-1999/HB1903PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1900-1999/HB1903PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1900-1999/HB1903IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1900-1999/HB1903IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/HB1903_H_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/HB1903_H_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1900-1999/HB1903PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Lamar.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1903.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-7-22.41, MISSISSIPPI CODE OF 1972, WHICH PROVIDES AN INCOME TAX CREDIT, INSURANCE PREMIUM TAX CREDIT AND AD VALOREM TAX CREDIT FOR CONTRIBUTIONS MADE BY CERTAIN TAXPAYERS TO CERTAIN ELIGIBLE CHARITABLE ORGANIZATIONS, TO INCREASE THE MAXIMUM AGGREGATE AMOUNT OF TAX CREDITS THAT MAY BE ALLOCATED BY THE DEPARTMENT OF REVENUE UNDER THIS SECTION DURING A CALENDAR YEAR; TO REVISE CERTAIN PROVISIONS RELATING TO THE AD VALOREM TAX CREDIT FOR CONTRIBUTIONS MADE TO SUCH ORGANIZATIONS; TO AMEND SECTION 57-105-1, MISSISSIPPI CODE OF 1972, TO EXTEND UNTIL JULY 1, 2029, THE DATE AFTER WHICH THE MISSISSIPPI DEVELOPMENT AUTHORITY SHALL NOT ALLOCATE INCOME TAX AND INSURANCE PREMIUM TAX CREDITS FOR TAXPAYERS HOLDING CERTAIN QUALIFIED INVESTMENTS; TO AMEND SECTION 57-87-5, MISSISSIPPI CODE OF 1972, TO AMEND THE DEFINITION OF \"EQUIPMENT USED IN THE DEPLOYMENT OF BROADBAND TECHNOLOGIES\" FOR PURPOSES OF THE CREDIT AGAINST INCOME TAX AND CORPORATION FRANCHISE TAX LIABILITY OF TELECOMMUNICATIONS ENTERPRISES FOR CERTAIN INVESTMENTS MADE IN SUCH EQUIPMENT, AND FOR PURPOSES OF THE AD VALOREM TAX EXEMPTION FOR SUCH EQUIPMENT PLACED IN SERVICE IN A CERTAIN TIME PERIOD; TO LIMIT THE AGGREGATE AMOUNT OF INCOME TAX AND CORPORATION FRANCHISE TAX CREDITS THAT MAY BE CLAIMED DURING A CALENDAR YEAR; TO AMEND SECTION 57-87-7, MISSISSIPPI CODE OF 1972, TO SPECIFY THE EQUIPMENT PLACED IN SERVICE AFTER JUNE 30, 2025, AND BEFORE JULY 1, 2030, THAT IS ELIGIBLE FOR THE AD VALOREM TAX EXEMPTION; TO REQUIRE A TAXPAYER TO SUBMIT A CERTIFIED, SWORN DESCRIPTION OF THE EQUIPMENT TO THE TAX ASSESSOR OF THE COUNTY IN WHICH SUCH EQUIPMENT IS LOCATED, ON OR BEFORE APRIL 1 OF THE FIRST ASSESSMENT YEAR IN WHICH THE EXEMPTION IS BEING CLAIMED; TO AMEND SECTION 27-65-101, MISSISSIPPI CODE OF 1972, TO REVISE THE DEFINITION OF \"EQUIPMENT USED IN THE DEPLOYMENT OF BROADBAND TECHNOLOGIES\" FOR PURPOSES OF THE INDUSTRIAL SALES TAX EXEMPTION FOR SALES OF SUCH EQUIPMENT; TO AUTHORIZE A CREDIT AGAINST INCOME AND INSURANCE PREMIUM TAXES FOR VOLUNTARY CASH CONTRIBUTIONS BY CERTAIN BUSINESS ENTERPRISES TO CERTAIN TAX-EXEMPT ORGANIZATIONS OPERATING AS MEMBERS OF A STATEWIDE ALLIANCE, OFFERING PROGRAMS TO ADVANCE MISSISSIPPI YOUTH IN EDUCATION ACHIEVEMENT, PHYSICAL DEVELOPMENT AND SOCIAL/EMOTIONAL DEVELOPMENT WHILE ALSO SUPPORTING WORKFORCE DEVELOPMENT; TO AUTHORIZE A CREDIT AGAINST AD VALOREM TAXES ON REAL PROPERTY FOR SUCH CONTRIBUTIONS BY CERTAIN BUSINESS ORGANIZATIONS NOT OPERATING AS CORPORATIONS; TO LIMIT THE AMOUNT OF THE CREDITS; TO ALLOW EXCESS AMOUNTS OF THE CREDIT TO BE CARRIED FORWARD FOR FIVE CONSECUTIVE YEARS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

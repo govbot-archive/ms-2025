@@ -1,0 +1,410 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2677",
+  "title": "Pharmacy Benefit Prompt Pay Act; define requirements for pharmacy benefit managers and pharmacy services administrative organizations.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Public Health and Welfare",
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2677"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amendment Failed",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-18T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To State Affairs;Accountability, Efficiency, Transparency",
+      "date": "2025-02-18T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Parks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Parks\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Whaley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Whaley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hill",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hill\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Younger",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Younger\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Parker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Parker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Williams\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Berry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Berry\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chassaniol",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chassaniol\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McCaughn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McCaughn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hopson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hopson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blackwell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Blackwell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McLendon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McLendon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rhodes",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rhodes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Barrett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Barrett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Boyd",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Butler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Butler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seymour",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seymour\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2677PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2677PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2677IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2677IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2677CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2677CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 2 (Cmte Sub) (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/SB2677_S_(Cmte_Sub)_Amend_02.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/SB2677_S_(Cmte_Sub)_Amend_02.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2677PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Parks.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Whaley.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hill.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Younger.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Parker.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Williams.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Berry.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Chassaniol.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McCaughn.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hopson.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Blackwell.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McLendon.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Rhodes.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Barrett.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Butler.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Seymour.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2677.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 73-21-151, MISSISSIPPI CODE OF 1972, TO REFERENCE NEW SECTIONS IN THE PHARMACY BENEFIT PROMPT PAY ACT; TO AMEND SECTION 73-21-153, MISSISSIPPI CODE OF 1972, TO DEFINE NEW TERMS AND REVISE THE DEFINITIONS OF EXISTING TERMS UNDER THE PHARMACY BENEFIT PROMPT PAY ACT; TO AMEND SECTION 73-21-155, MISSISSIPPI CODE OF 1972, TO REQUIRE A PHARMACY BENEFIT MANAGER TO MAKE PROMPT PAYMENT TO A PHARMACY; TO AMEND SECTION 73-21-156, MISSISSIPPI CODE OF 1972, TO REQUIRE PHARMACY BENEFIT MANAGERS TO PROVIDE A REASONABLE ADMINISTRATIVE APPEAL PROCEDURE TO ALLOW PHARMACIES TO CHALLENGE A REIMBURSEMENT FOR A SPECIFIC DRUG OR DRUGS AS BEING BELOW THE REIMBURSEMENT RATE REQUIRED BY THE PRECEDING PROVISION; TO PROVIDE THAT IF THE APPEAL IS UPHELD, THE PHARMACY BENEFIT MANAGER SHALL MAKE THE CHANGE IN THE PAYMENT TO THE REQUIRED REIMBURSEMENT RATE; TO AMEND SECTION 73-21-157, MISSISSIPPI CODE OF 1972, TO REQUIRE A PHARMACY SERVICES ADMINISTRATIVE ORGANIZATION (PSAO) TO BE LICENSED WITH THE MISSISSIPPI BOARD OF PHARMACY; TO REQUIRE A PSAO TO PROVIDE TO A PHARMACY OR PHARMACIST A COPY OF ANY CONTRACT ENTERED INTO ON BEHALF OF THE PHARMACY OR PHARMACIST BY THE PSAO; TO CREATE NEW SECTION 73-21-158, MISSISSIPPI CODE OF 1972, TO PROHIBIT A PHARMACY BENEFIT MANAGER, PSAO, CARRIER OR HEALTH PLAN FROM SPREAD PRICING; TO AMEND SECTION 73-21-161, MISSISSIPPI CODE OF 1972, TO PROHIBIT A PHARMACY BENEFIT MANAGER OR PHARMACY BENEFIT MANAGER AFFILIATES FROM ORDERING A PATIENT TO USE A SPECIFIC PHARMACY OR PHARMACIES, INCLUDING AN AFFILIATE PHARMACY; OFFERING OR IMPLEMENTING PLAN DESIGNS THAT PENALIZE A PATIENT WHEN A PATIENT CHOOSES NOT TO USE A PARTICULAR PHARMACY, INCLUDING AN AFFILIATE PHARMACY; ADVERTISING OR PROMOTING A PHARMACY, INCLUDING AN AFFILIATE PHARMACY, OVER ANOTHER IN-NETWORK PHARMACY; CREATING NETWORK OR ENGAGING IN PRACTICES THAT EXCLUDE AN IN-NETWORK PHARMACY; ENGAGING IN A PRACTICE THAT ATTEMPTS TO LIMIT THE DISTRIBUTION OF A PRESCRIPTION DRUG TO CERTAIN PHARMACIES; INTERFERING WITH THE PATIENT'S RIGHT TO CHOOSE THE PATIENT'S PHARMACY OR PROVIDER OF CHOICE; TO PROVIDE THAT THIS SECTION DOES NOT APPLY TO FACILITIES LICENSED TO FILL PRESCRIPTIONS SOLELY FOR EMPLOYEES OF A PLAN SPONSOR OR EMPLOYER; TO CREATE NEW SECTION 73-21-162, MISSISSIPPI CODE OF 1972, TO PROHIBIT PHARMACY BENEFIT MANAGERS, PHARMACY BENEFIT MANAGER AFFILIATES AND PHARMACY SERVICES ADMINISTRATIVE ORGANIZATIONS (PSAOS) FROM PENALIZING OR RETALIATING AGAINST A PHARMACIST, PHARMACY OR PHARMACY EMPLOYEE FOR EXERCISING ANY RIGHTS UNDER THIS ACT, INITIATING ANY JUDICIAL OR REGULATORY ACTIONS, OR APPEARING BEFORE ANY GOVERNMENTAL AGENCY, LEGISLATIVE MEMBER OR BODY OR ANY JUDICIAL AUTHORITY; TO AMEND SECTION 73-21-163, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE BOARD OF PHARMACY, FOR THE PURPOSES OF CONDUCTING INVESTIGATIONS, TO CONDUCT EXAMINATIONS OF A PHARMACY BENEFIT MANAGER OR PSAO AND TO ISSUE SUBPOENAS TO OBTAIN DOCUMENTS OR RECORDS THAT IT DEEMS RELEVANT TO THE INVESTIGATION; TO CREATE NEW SECTION 73-21-165, MISSISSIPPI CODE OF 1972, TO REQUIRE EACH DRUG MANUFACTURER TO SUBMIT A REPORT TO THE BOARD OF PHARMACY THAT INCLUDES THE CURRENT WHOLESALE ACQUISITION COST; TO REQUIRE SUCH ENTITIES TO PROVIDE THE BOARD OF PHARMACY WITH VARIOUS DRUG PRICING INFORMATION WITHIN A CERTAIN TIME; TO REQUIRE PHARMACY BENEFIT MANAGERS AND PSAOS TO FILE A REPORT WITH THE BOARD OF PHARMACY; TO REQUIRE EACH HEALTH INSURER TO SUBMIT A REPORT TO THE BOARD OF PHARMACY THAT INCLUDES CERTAIN DRUG PRESCRIPTION INFORMATION; TO CREATE NEW SECTION 73-21-167, MISSISSIPPI CODE OF 1972, TO REQUIRE THE BOARD OF PHARMACY TO DEVELOP A WEBSITE TO PUBLISH INFORMATION RELATED TO THE ACT; TO CREATE NEW SECTION 73-21-169, MISSISSIPPI CODE OF 1972, TO REQUIRE PHARMACY BENEFIT MANAGERS AND PSAOS TO IDENTIFY OWNERSHIP AFFILIATION OF ANY KIND TO THE BOARD OF PHARMACY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

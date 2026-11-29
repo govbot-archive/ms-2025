@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB759",
+  "title": "Casino winnings; provide procedures for intercept of child support arrearages.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb759"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd (19th)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd (19th)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0759IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0759IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0759IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Boyd_(19th).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0759.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 75-76-3, MISSISSIPPI CODE OF 1972, TO DECLARE AS PUBLIC POLICY THAT CHILDREN ARE ADVERSELY AFFECTED WHEN A PARENT WHO HAS AN OUTSTANDING CHILD SUPPORT ARREARAGE DIVERTS CHILD SUPPORT TO GAMING; TO CODIFY SECTION 75-76-58, MISSISSIPPI CODE OF 1972, TO PROVIDE PROCEDURES FOR THE MISSISSIPPI GAMING COMMISSION, THE DEPARTMENT OF HUMAN SERVICES AND LICENSEES UNDER CHAPTER 76 OF TITLE 75, MISSISSIPPI CODE OF 1972, TO CARRY OUT THE INTERCEPTION AND SEIZURE OF GAME WINNINGS OF PARENTS WITH A CHILD SUPPORT ARREARAGE; TO AMEND SECTION 75-76-33, MISSISSIPPI CODE OF 1972, TO REQUIRE THE MISSISSIPPI GAMING COMMISSION TO PRESCRIBE THE MANNER AND PROCEDURE IN WHICH CHILD SUPPORT ARREARAGES MAY BE COLLECTED FROM GAMING WINNINGS AND SLOT MACHINE ANNUITIES; TO AMEND SECTION 93-11-71, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT CHILD SUPPORT MAY BE COLLECTED FROM ALL GAMING WINNINGS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

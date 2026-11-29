@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2502",
+  "title": "Administrative forfeiture; reenact section repealed on July 1, 2018, amend notice and contest procedures.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2502"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sparks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sparks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2502IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2502IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2502IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Sparks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2502.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REENACT SECTION 41-29-176, MISSISSIPPI CODE OF 1972, WHICH WAS REPEALED BY OPERATION OF LAW ON JULY 1, 2018; TO PROVIDE ADMINISTRATIVE FORFEITURE PROCEDURES FOR CERTAIN SEIZED PROPERTY UNDER THE UNIFORM CONTROLLED SUBSTANCES LAW THAT HAS A VALUE OF LESS THAN TWENTY THOUSAND DOLLARS; TO PROVIDE THAT IF THE VALUE OF FORFEITED PROPERTY DOES NOT EXCEED TEN THOUSAND DOLLARS, SUBSTITUTE NOTICE OF INTENTION TO ADMINISTRATIVELY FORFEIT THE PROPERTY MAY BE MADE BY POSTING A NOTICE ON AN OFFICIAL STATE GOVERNMENT FORFEITURE SITE FOR AT LEAST THIRTY CONSECUTIVE DAYS; TO PROVIDE THAT SUCH SITE SHALL BE CREATED AND MAINTAINED BY THE MISSISSIPPI BUREAU OF NARCOTICS; TO AUTHORIZE THE BUREAU TO CHARGE A REASONABLE FEE IF OTHER SEIZING LAW ENFORCEMENT AGENCIES CHOOSE TO UTILIZE SUCH SITE FOR INTERNET PUBLICATION; TO PROVIDE CERTAIN REQUIREMENTS FOR SUCH NOTICE OF PUBLICATION; TO AUTHORIZE ANY PERSON CLAIMING AN INTEREST IN PROPERTY WHICH IS THE SUBJECT OF A NOTICE TO SEND A WRITTEN NOTICE OF CONTEST TO THE SEIZING LAW ENFORCEMENT AGENCY; TO AUTHORIZE THE SEIZING LAW ENFORCEMENT AGENCY TO FILE A PETITION WITHIN THIRTY DAYS AFTER RECEIPT OF SUCH NOTICE; TO REQUIRE THE DISTRICT ATTORNEY OR HIS OR HER DESIGNEE TO PREPARE A WRITTEN DECLARATION OF FORFEITURE OF THE SUBJECT PROPERTY IF NO WRITTEN NOTICE OF CONTEST IS TIMELY SENT TO THE SEIZING LAW ENFORCEMENT AGENCY AND A SEIZURE WARRANT WAS PROPERLY OBTAINED; TO PROVIDE A PROCEDURE FOR USE, DISTRIBUTION OR DISPOSAL OF FORFEITED PROPERTY WHERE A SEIZURE WARRANT WAS PROPERLY OBTAINED AND NO WRITTEN NOTICE OF CONTEST WAS TIMELY SENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

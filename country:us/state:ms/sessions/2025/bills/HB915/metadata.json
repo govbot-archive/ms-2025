@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB915",
+  "title": "Mississippi Work and Save Program; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb915"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs;Appropriations A",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: SA To AP",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Steverson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Steverson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0915IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0915IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0915IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Steverson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0915.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI WORK AND SAVE PROGRAM, WHICH IS A RETIREMENT SAVINGS PROGRAM SPONSORED BY THE STATE FOR CERTAIN EMPLOYERS WHO DO NOT ALREADY OFFER A RETIREMENT PLAN THAT WILL ALLOW THOSE EMPLOYERS TO OFFER ELIGIBLE EMPLOYEES THE VOLUNTARY CHOICE TO CONTRIBUTE TO AN INDIVIDUAL RETIREMENT ACCOUNT (IRA) THROUGH A PAYROLL DEDUCTION; TO ESTABLISH THE MISSISSIPPI WORK AND SAVE BOARD IN THE OFFICE OF THE STATE TREASURER TO ADMINISTER THE PROGRAM; TO PROVIDE FOR THE APPOINTMENT OF THE MEMBERS OF THE BOARD; TO PROVIDE THE POWERS, AUTHORITY AND DUTIES OF THE BOARD; TO PRESCRIBE THE REQUIREMENTS FOR THE PROGRAM; TO PROVIDE THAT THE IRA TO WHICH CONTRIBUTIONS ARE MADE WILL BE A ROTH IRA AND THE STANDARD PACKAGE WILL BE A ROTH IRA WITH A TARGET DATE FUND INVESTMENT AND A SPECIFIED CONTRIBUTION PERCENTAGE; TO PROVIDE CERTAIN PROTECTION FROM LIABILITY FOR EMPLOYERS IN THE PROGRAM AND FOR THE STATE; TO PROVIDE FOR THE CONFIDENTIALITY OF PARTICIPANT AND ACCOUNT INFORMATION; TO CREATE THE MISSISSIPPI WORK AND SAVE ADMINISTRATIVE FUND AS A SPECIAL FUND IN THE STATE TREASURY; TO PROVIDE THAT MONIES IN THE FUND SHALL BE EXPENDED BY THE BOARD, UPON APPROPRIATION OF THE LEGISLATURE, FOR THE PURPOSES AUTHORIZED IN THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1513",
+  "title": "Board of Trustees of the MS Adoption Licensure Authority; authorize and regulate adoption procedures.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations",
+    "Judiciary, Division A",
+    "Youth and Family Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1513"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Youth and Family Affairs",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-01-28T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Judiciary, Division A;Appropriations",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Anthony",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anthony\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1513PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1513PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1513IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1513IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1513CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1513CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1513PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Anthony.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1513.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"BOARD OF TRUSTEES OF THE MISSISSIPPI ADOPTION LICENSURE AUTHORITY\"; TO CREATE \"THE MISSISSIPPI ADOPTION RELIEF FUND\"; TO AMEND SECTION 43-15-103, MISSISSIPPI CODE OF 1972, TO REVISE THE DEFINITIONS OF THE ADOPTION AGENCY REGULATIONS; TO AMEND SECTION 43-15-105, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE BOARD OF TRUSTEES OF THE ADOPTION LICENSURE AUTHORITY SHALL BE THE LICENSING AGENCY FOR ADOPTIONS; TO AMEND SECTIONS 43-15-107, 43-15-109 AND 43-15-111, MISSISSIPPI CODE OF 1972, TO REVISE THE APPLICATION PROCESS FOR ADOPTION LICENSES; TO AMEND SECTION 43-15-113, MISSISSIPPI CODE OF 1972, TO ADD CONDITIONS FOR GRANTING NEW LICENSES AFTER REVOCATION OF LICENSES; TO AMEND SECTION 43-15-117, MISSISSIPPI CODE OF 1972, TO PROHIBIT AN ATTORNEY FROM SHARING ANY FEES PROVIDED FOR ADOPTION SERVICES; TO AMEND SECTION 43-15-115, MISSISSIPPI CODE OF 1972, TO REGULATE DISBURSEMENT OF MONIES BETWEEN ADOPTION AGENCIES AND ATTORNEYS; TO AMEND SECTION 43-15-119, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE DIVISION TO ENLIST THE BOARD UNDER CERTAIN CIRCUMSTANCES; TO AMEND SECTIONS 43-15-123 AND 43-15-125, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING AMENDMENT; TO AMEND SECTION 49-7-27, MISSISSIPPI CODE OF 1972, TO REQUIRE THE COMMISSION ON WILDLIFE, FISHERIES AND PARKS TO SUSPEND THE LICENSE OF ANY PERSON WHO HAS NOT PAID CHILD SUPPORT; TO AMEND SECTION 93-11-155, MISSISSIPPI CODE OF 1972, TO ALLOW ANY PARTY TO SUBMIT PROOF OF ARREARAGE FOR CHILD SUPPORT; TO BRING FORWARD SECTIONS 93-11-157 AND 93-11-163, MISSISSIPPI CODE OF 1972, WHICH PROVIDE THE PROCEDURE FOR NOTIFICATION OF LICENSEES WHO HAVE NOT PAID CHILD SUPPORT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

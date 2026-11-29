@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB712",
+  "title": "Motor vehicle license tag; authorize dealers to issue temporary tags to purchasers.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb712"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce;Ways and Means",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Summers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Summers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0712IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0712IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0712IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Summers.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0712.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-19-40, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE ISSUANCE OF TEMPORARY MOTOR VEHICLE LICENSE TAGS OR PLATES TO PERSONS WHO PURCHASE MOTOR VEHICLES FROM DEALERS; TO PROVIDE THE TIME FOR WHICH THE TEMPORARY TAGS OR PLATES WILL BE VALID; TO AUTHORIZE A MOTOR VEHICLE DEALER TO CHARGE A FEE FOR THE ISSUANCE OF SUCH TAGS OR PLATES; TO BRING FORWARD SECTIONS 27-19-59, 27-19-61 AND 27-19-63, MISSISSIPPI CODE OF 1972, WHICH ARE SECTIONS OF THE MOTOR VEHICLE PRIVILEGE TAX LAWS, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 63-21-69, MISSISSIPPI CODE OF 1972, WHICH IS A SECTION OF THE MISSISSIPPI MOTOR VEHICLE AND MANUFACTURED HOUSING TITLE LAW, FOR THE PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

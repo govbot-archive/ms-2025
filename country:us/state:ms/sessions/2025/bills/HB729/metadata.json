@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB729",
+  "title": "Homeschool students; authorize to participate in public school extracurricular activities.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb729"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lancaster",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lancaster\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Burch",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Burch\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0729IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0729IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0729IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Lancaster.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Burch.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0729.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE STUDENTS ENROLLED IN A HOMESCHOOL TO PARTICIPATE IN PUBLIC SCHOOL INTERSCHOLASTIC EXTRACURRICULAR ACTIVITIES; TO PRESCRIBE THE REQUIREMENTS FOR A STUDENT ENROLLED IN A HOMESCHOOL TO PARTICIPATE IN INTERSCHOLASTIC EXTRACURRICULAR ACTIVITIES; TO PROHIBIT DISCRIMINATION AGAINST HOMESCHOOL STUDENT SELECTION OR PARTICIPATION IN SUCH ACTIVITIES; TO PROVIDE THAT PARTICIPATION IN AN EXTRACURRICULAR ACTIVITY IS A PRIVILEGE AND NOT A RIGHT; TO AUTHORIZE SCHOOL DISTRICTS TO APPLY TO THE STATE DEPARTMENT OF EDUCATION FOR ADDITIONAL FUNDING TO COVER THE COST OF HOMESCHOOL STUDENTS PARTICIPATING IN EXTRACURRICULAR ACTIVITIES; TO REQUIRE HOMESCHOOL STUDENTS TO PAY THE SAME PARTICIPATION OR ACTIVITY FEES AS PUBLIC SCHOOL STUDENTS; TO CREATE THE HOMESCHOOL EXTRACURRICULAR ACTIVITY FUND WITHIN THE STATE DEPARTMENT OF EDUCATION FOR THE PURPOSE OF PROVIDING FUNDS TO SCHOOL DISTRICTS FOR HOMESCHOOL STUDENTS PARTICIPATING IN EXTRACURRICULAR ACTIVITIES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

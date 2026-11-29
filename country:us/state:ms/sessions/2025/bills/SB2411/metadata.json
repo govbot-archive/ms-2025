@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2411",
+  "title": "Car repair and insurance; require insurer to pay prevailing market amount, require OEM parts and other provisions.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2411"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Robinson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Robinson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2411IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2411IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2411IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Robinson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2411.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 83-11-501, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE MOST AN INSURER SHALL BE REQUIRED TO PAY FOR THE REPAIR OF A VEHICLE OR REPAIR OR REPLACEMENT OF GLASS IS THE PREVAILING MARKET AMOUNT FOR WHICH SUCH VEHICLE OR GLASS COULD BE PROPERLY, FULLY AND FAIRLY REPAIRED OR REPLACED BY A CONTRACTOR OR REPAIR SHOP WITHIN A REASONABLE GEOGRAPHICAL OR TRADE AREA OF THE INSURED; TO REQUIRE THAT REPAIRS BE PERFORMED PURSUANT TO THE ORIGINAL EQUIPMENT MANUFACTURER'S (\"OEM\") REPAIR PROCEDURES WITH OEM PARTS; TO PROHIBIT INSURERS FROM SOLICITING A REFERRAL FEE IN EXCHANGE FOR REFERRING AN INSURED TO A REPAIR FACILITY; TO PROHIBIT AN INSURER FROM SUGGESTING TO AN INSURED THAT THE INSURED MUST USE A SPECIFIC REPAIR FACILITY; TO SET CERTAIN OTHER REQUIREMENTS; TO PROVIDE THAT, IN THE CASE OF A VIOLATION OF THIS ACT, AN INSURER MAY BE PENALIZED; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

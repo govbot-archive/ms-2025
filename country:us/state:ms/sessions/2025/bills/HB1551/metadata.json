@@ -1,0 +1,235 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1551",
+  "title": "Domestic Violence Fatality Review Board; create within Department of Health.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1551"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nelson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nelson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gibbs (72nd)",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gibbs (72nd)\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James-Jones",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James-Jones\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Anthony",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anthony\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Butler-Washington",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Butler-Washington\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McLean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McLean\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blackmon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Blackmon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1551PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1551PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1551IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1551IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1551PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Nelson.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Gibbs_(72nd).xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/James-Jones.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Anthony.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Butler-Washington.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McLean.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Blackmon.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1551.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE DOMESTIC VIOLENCE FATALITY REVIEW BOARD WITHIN THE STATE DEPARTMENT OF HEALTH TO REVIEW THE DEATHS RESULTING FROM DOMESTIC VIOLENCE INCIDENTS AND ESTABLISH STRATEGIES TO PREVENT DOMESTIC VIOLENCE FATALITIES; TO PROVIDE FOR THE MEMBERS OF THE BOARD TO BE APPOINTED BY THE STATE OFFICER; TO PROVIDE THAT THE DEPARTMENT SHALL BE RESPONSIBLE FOR THE GENERAL ADMINISTRATION OF THE ACTIVITIES OF THE BOARD AND SHALL EMPLOY OR CONTRACT WITH A COORDINATOR AND DESIGNATE OTHER STAFF AS NECESSARY TO PROVIDE ADMINISTRATIVE SUPPORT FOR THE BOARD; TO PRESCRIBE THE DUTIES OF THE COORDINATOR; TO AUTHORIZE THE BOARD TO INVITE OTHER INDIVIDUALS TO PARTICIPATE WITH THE BOARD ON AN AD HOC BASIS FOR A PARTICULAR INVESTIGATION; TO PROVIDE WHAT THE REVIEW OF A DOMESTIC VIOLENCE FATALITY\u00a0BY THE BOARD WILL INVOLVE, INCLUDING THE TYPES OF RECORDS THAT ARE TO BE REVIEWED; TO DIRECT THE BOARD TO SUBMIT A REPORT EVERY TWO YEARS TO THE HOUSE AND SENATE PUBLIC HEALTH COMMITTEES CONCERNING ITS ACTIVITIES AND THE INCIDENTS OF DOMESTIC VIOLENCE FATALITIES WITHIN THE STATE, WHICH SHALL INCLUDE THE NUMBER, CAUSES AND RELEVANT DEMOGRAPHIC INFORMATION ON DOMESTIC VIOLENCE FATALITIES IN MISSISSIPPI, IDENTIFIABLE TRENDS IN DOMESTIC VIOLENCE FATALITIES IN THE STATE, AND APPROPRIATE POLICY AND SYSTEMS RECOMMENDATIONS TO THE LEGISLATURE ON HOW TO MOST EFFECTIVELY DIRECT STATE RESOURCES TO REDUCE THE NUMBER OF PREVENTABLE DOMESTIC VIOLENCE FATALITIES IN THE STATE; TO PROVIDE THAT DATA FOR THE BOARD'S REVIEW AND REPORTING SHALL BE PROVIDED TO THE BOARD BY AGENCIES, OFFICIALS AND HEALTH CARE PROVIDERS HAVING INFORMATION NECESSARY FOR THE BOARD TO CARRY OUT ITS DUTIES; TO REQUIRE PHYSICIANS, HOSPITALS AND PHARMACIES TO PROVIDE REASONABLE ACCESS TO THE BOARD TO ALL RELEVANT MEDICAL RECORDS ASSOCIATED WITH A CASE UNDER REVIEW BY THE BOARD; TO PROVIDE IMMUNITY TO PHYSICIANS, HOSPITALS AND PHARMACIES PROVIDING ACCESS TO THOSE RECORDS IN GOOD FAITH; TO REQUIRE ANY PERSON HAVING RECORDS OR OTHER INFORMATION RELEVANT TO THE BOARD'S REVIEW OF A DOMESTIC VIOLENCE FATALITY TO PROVIDE THOSE RECORDS OR INFORMATION WHEN REQUESTED BY THE BOARD; TO PROVIDE FOR CONFIDENTIALITY AND PROHIBITIONS ON DISCLOSURE OR ADMISSIBILITY AS EVIDENCE IN ANY PROCEEDING OF ALL INFORMATION, RECORDS AND OTHER DATA COLLECTED BY THE BOARD; TO PROVIDE THAT ALL PROCEEDINGS AND ACTIVITIES OF THE BOARD, OPINIONS OF MEMBERS OF THE BOARD FORMED AS A RESULT OF THOSE PROCEEDINGS AND ACTIVITIES, AND RECORDS OBTAINED, CREATED OR MAINTAINED BY THE BOARD ARE CONFIDENTIAL AND ARE NOT SUBJECT TO THE MISSISSIPPI PUBLIC RECORDS ACT; TO AUTHORIZE THE BOARD TO COMPILE REPORTS OF AGGREGATED, NONINDIVIDUALLY IDENTIFIABLE DATA ON A ROUTINE BASIS FOR DISTRIBUTION IN AN EFFORT TO FURTHER STUDY THE CAUSES AND PROBLEMS ASSOCIATED WITH DOMESTIC VIOLENCE FATALITIES; TO AMEND SECTION 25-41-3, MISSISSIPPI CODE OF 1972, TO EXEMPT THE BOARD FROM THE OPEN MEETINGS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

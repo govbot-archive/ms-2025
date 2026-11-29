@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1418",
+  "title": "The Right to Contraception Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1418"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services;Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Summers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Summers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1418IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1418IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1418IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Summers.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1418.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE RIGHT TO CONTRACEPTION ACT; TO PROVIDE THAT THE RIGHT TO CONTRACEPTION IS A FUNDAMENTAL RIGHT, CENTRAL TO A PERSON'S PRIVACY, HEALTH, WELL-BEING, DIGNITY, LIBERTY, EQUALITY, AND ABILITY TO PARTICIPATE IN THE SOCIAL AND ECONOMIC LIFE OF THE STATE; TO PROVIDE DEFINITIONS FOR THIS ACT; TO PROVIDE A STATUTORY RIGHT UNDER THIS ACT TO OBTAIN CONTRACEPTIVES AND TO ENGAGE IN CONTRACEPTION; TO PROVIDE THAT A HEALTH CARE PROVIDER HAS A CORRESPONDING RIGHT TO PROVIDE CONTRACEPTIVES, CONTRACEPTION, AND CONTRACEPTION-RELATED INFORMATION; TO AUTHORIZE A PERSON TO COMMENCE A CIVIL ACTION IF THEY ARE ADVERSELY AFFECTED BY A VIOLATION OF THIS ACT; TO AUTHORIZE ANY INDIVIDUAL OR ENTITY, INCLUDING ANY HEALTH CARE PROVIDER OR PATIENT, ADVERSELY AFFECTED BY AN ALLEGED VIOLATION OF THIS SECTION, MAY COMMENCE A CIVIL ACTION AGAINST ANY PERSON THAT VIOLATES OR IMPLEMENTS OR ENFORCES A LIMITATION OR REQUIREMENT THAT VIOLATES THIS SECTION; TO BRING FORWARD SECTIONS 41-42-5 AND 41-42-7, MISSISSIPPI CODE OF 1972, WHICH AUTHORIZE PHYSICIANS TO PROVIDE CONTRACEPTIVES, FOR PURPOSES OF AMENDMENT; TO CREATE NEW SECTION 73-21-131, MISSISSIPPI CODE OF 1972, TO AUTHORIZE PHARMACISTS TO PROVIDE HORMONAL CONTRACEPTIVES ACCORDING TO A VALID COLLABORATIVE PHARMACY PRACTICE AGREEMENT CONTAINING A NONPATIENT-SPECIFIC PRESCRIPTIVE ORDER AND STANDARDIZED PROCEDURES DEVELOPED AND EXECUTED BY AN AUTHORIZED PRESCRIBER; TO AMEND SECTION 73-21-73, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING PROVISION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

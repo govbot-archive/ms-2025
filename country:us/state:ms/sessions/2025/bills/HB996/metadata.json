@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB996",
+  "title": "Tobacco tax; tax vapor products and use revenue for certain mental health purposes.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb996"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services;Ways and Means",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Creekmore IV",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0996IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0996IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0996IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0996.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-69-3, MISSISSIPPI CODE OF 1972, TO REVISE THE DEFINITION OF THE TERM \"TOBACCO\" UNDER THE TOBACCO TAX LAW; TO DEFINE THE TERM \"VAPOR PRODUCT\" UNDER THE TOBACCO TAX LAW; TO AMEND SECTION 27-69-13, MISSISSIPPI CODE OF 1972, TO LEVY AN EXCISE TAX ON VAPOR PRODUCTS; TO AMEND SECTIONS 27-69-15, 27-69-27, 27-69-33 AND 27-69-35, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; TO AMEND SECTION 27-69-75, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE REVENUE DERIVED FROM THE EXCISE TAX ON VAPOR PRODUCTS SHALL BE DEPOSITED INTO THE \"MISSISSIPPI COMMUNITY MENTAL HEALTH CENTERS PATIENT HOUSING FUND\" AND THE \"DEPARTMENT OF MENTAL HEALTH 9-8-8 CRISIS RESPONSE SYSTEM FUND\" CREATED IN THIS ACT; TO BRING FORWARD SECTION 27-69-69, MISSISSIPPI CODE OF 1972, WHICH IS A SECTION OF THE TOBACCO TAX LAW, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO CREATE THE \"MISSISSIPPI COMMUNITY MENTAL HEALTH CENTERS PATIENT HOUSING FUND\" AS A SPECIAL FUND IN THE STATE TREASURY; TO PROVIDE THAT MONIES IN THE FUND SHALL BE USED BY THE DEPARTMENT OF MENTAL HEALTH, UPON APPROPRIATION BY THE LEGISLATURE, FOR THE PURPOSE OF PROVIDING GRANTS TO COMMUNITY MENTAL HEALTH CENTERS FOR THE PURPOSE OF INCREASING HOUSING FOR PATIENTS; TO PROVIDE THAT THE DEPARTMENT OF MENTAL HEALTH SHALL ESTABLISH A PROGRAM FOR PROVIDING SUCH GRANTS TO COMMUNITY MENTAL HEALTH CENTERS; TO CREATE THE \"DEPARTMENT OF MENTAL HEALTH 9-8-8 CRISIS RESPONSE SYSTEM FUND\" AS A SPECIAL FUND IN THE STATE TREASURY; TO PROVIDE THAT MONIES IN THE FUND SHALL BE EXPENDED BY THE DEPARTMENT OF MENTAL HEALTH, UPON APPROPRIATION BY THE LEGISLATURE, FOR THE PURPOSE OF OPERATING THE DEPARTMENT'S 9-8-8 CRISIS RESPONSE SYSTEM; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

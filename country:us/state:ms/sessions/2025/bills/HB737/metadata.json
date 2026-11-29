@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB737",
+  "title": "Bonds; authorize issuance to assist Town of Plantersville with certain projects.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb737"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Thompson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thompson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0737IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0737IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0737IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Thompson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0737.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS TO PROVIDE FUNDS TO ASSIST THE TOWN OF PLANTERSVILLE, MISSISSIPPI, IN PAYING COSTS ASSOCIATED WITH EXTENDING THE WALKING TRACK AT GRANT-WUICHET PARK, ENLARGING THE CONCESSION STAND BY CONSTRUCTING, EQUIPPING AND FURNISHING ADDITIONAL RESTROOMS AND UPDATING BASEBALL FIELDS, LIGHTING, BLEACHERS AND DUGOUTS AT THE PARK AND REPAIRS, RESURFACING, UPGRADES AND IMPROVEMENTS TO ROADS AND STREETS IN THE TOWN; TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS TO PROVIDE FUNDS TO ASSIST THE TOWN OF PLANTERSVILLE, MISSISSIPPI, IN PAYING COSTS ASSOCIATED WITH PAVING THE PARKING AREA FOR THE PLANTERSVILLE COMMUNITY CENTER AND MAKING UPGRADES AND IMPROVEMENTS TO THE PLAYGROUND AREA AND PLAYGROUND EQUIPMENT AT THE CENTER AND PURCHASING AND INSTALLING ABOVE GROUND COMMERCIAL STORM SHELTERS AT THE PLANTERSVILLE COMMUNITY CENTER AND AT GRANT-WUICHET PARK; TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS TO PROVIDE FUNDS TO ASSIST THE TOWN OF PLANTERSVILLE, MISSISSIPPI, IN PAYING COSTS ASSOCIATED WITH PURCHASING A NEW FIRE TRUCK FOR THE TOWN'S FIRE DEPARTMENT, REPAIR AND RENOVATION OF AND UPGRADES AND IMPROVEMENTS TO THE TOWN FIRE DEPARTMENT BUILDING AND PURCHASING 911 RADIOS AND TURNOUT GEAR AND CLOTHING FOR FIREMEN; TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS TO PROVIDE FUNDS TO ASSIST THE TOWN OF PLANTERSVILLE, MISSISSIPPI, IN PAYING COSTS ASSOCIATED WITH PURCHASING A NEW BUILDING FOR THE TOWN'S POLICE DEPARTMENT, PURCHASING AND EQUIPPING THREE MOTOR VEHICLES FOR THE TOWN'S POLICE DEPARTMENT AND PURCHASING RADIOS, COMPUTERS AND OTHER EQUIPMENT AND ACCESSORIES, LIGHTS, OFFICE FURNITURE, HAND GUNS, RIFLES AND A GUN SAFE FOR THE TOWN'S POLICE DEPARTMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

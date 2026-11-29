@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1624",
+  "title": "Comprehensive Career and Technical Education Reform Act; revise certain portions of regarding industry certifications and grants.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education",
+    "Workforce Development"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1624"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Workforce Development",
+      "date": "2025-01-22T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1624IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1624IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1624IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Roberson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1624.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 37-73-7, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE SINGLE LIST OF NATIONALLY RECOGNIZED INDUSTRY CERTIFICATIONS SHALL ONLY BE USED FOR REIMBURSEMENT UNDER SECTION 37-153-15 AND NOT IN THE MISSISSIPPI STATEWIDE ACCOUNTABILITY SYSTEM OR IN DIPLOMA ENDORSEMENT REQUIREMENTS; TO PROVIDE THAT THE STATE WORKFORCE INVESTMENT BOARD SHALL CREATE A SEPARATE LIST OF NATIONALLY RECOGNIZED HIGH VALUE INDUSTRY CERTIFICATIONS FOR PARTICIPANTS ENROLLED IN COMMUNITY AND JUNIOR COLLEGES; TO REQUIRE, SUBJECT TO AVAILABLE FUNDING, THE MISSISSIPPI COMMUNITY COLLEGE BOARD TO PAY A CAREER AND TECHNICAL EDUCATION INCENTIVE GRANT TO CERTAIN COMMUNITY COLLEGES; TO AMEND SECTION 37-153-15, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE CAREER AND TECHNICAL EDUCATION GRANTS MAY BE USED TO PURCHASE NEEDED EQUIPMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

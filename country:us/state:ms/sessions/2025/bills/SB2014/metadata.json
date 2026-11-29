@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2014",
+  "title": "Mississippi Seafood Marketing Law of 2025; enact to require certain consumer notice and country of origin labeling.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division B",
+    "Ports and Marine Resources"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2014"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ports and Marine Resources;Judiciary, Division B",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Younger",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Younger\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2001-2099/SB2014IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2014IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2014IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Younger.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2014.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"MISSISSIPPI SEAFOOD MARKETING LAW OF 2025\"; TO PROVIDE FOR GENERAL NOTIFICATION REQUIREMENTS FOR COUNTRY OF ORIGIN BY RETAILERS OFFERING FOR SALE AND SUPPLIERS PROVIDING SEAFOOD AND SEAFOOD PRODUCTS TO RETAILERS; TO PROVIDE FOR THE DESIGNATION OF COUNTRY OF ORIGIN FOR SEAFOOD AND SEAFOOD PRODUCTS; TO PROVIDE THE METHOD OF NOTIFICATION TO BE EMPLOYED BY RETAILERS AND SUPPLIERS OF SEAFOOD AND SEAFOOD PRODUCTS; TO REQUIRE RETAIL AND FOOD SERVICE ESTABLISHMENTS TO POST SIGNAGE IN A VISIBLY PROMINENT LOCATION DISCLOSING THAT SEAFOOD OFFERED FOR SALE THEREIN MAY BE IMPORTED; TO PROVIDE THAT PUBLICATION OF NOTICE MAY BE ON WINDOWS, PLACARDS OR MENUS; TO AUTHORIZE THE COMMISSIONER OF AGRICULTURE AND THE EXECUTIVE DIRECTOR OF THE MISSISSIPPI DEPARTMENT OF MARINE RESOURCES TO PROMULGATE RULES AND REGULATIONS FOR THE ENFORCEMENT OF THIS ACT; TO AUTHORIZE THE COMMISSIONER AND THE EXECUTIVE DIRECTOR TO ENTER INTO COOPERATIVE AGREEMENTS WITH STATE AGENCIES, THE FEDERAL GOVERNMENT AND PRIVATE ASSOCIATIONS TO CARRY OUT THE PURPOSE AND PROVISIONS OF THIS ACT; TO AUTHORIZE THE COMMISSIONER AND THE EXECUTIVE DIRECTOR TO ENTER THE PREMISES OF A RETAILER TO CONDUCT A LABEL REVIEW TO DETERMINE COMPLIANCE WITH THIS ACT; TO AUTHORIZE THE COMMISSIONER OR EXECUTIVE DIRECTOR TO REQUIRE A VERIFIABLE AUDIT OF A RETAILER OF ANY SEAFOOD OR SEAFOOD PRODUCT; TO REQUIRE THAT A PERSON OR BUSINESS PROVIDE INFORMATION TO THE COMMISSIONER OR EXECUTIVE DIRECTOR VERIFYING THE SEAFOOD OR SEAFOOD PRODUCT'S COUNTRY OF ORIGIN; TO REQUIRE THE COMMISSIONER OR THE EXECUTIVE DIRECTOR TO PROVIDE WRITTEN NOTICE TO ANY RETAILER OR SUPPLIER IN VIOLATION OF THIS ACT AND PROVIDE THE TIME IN WHICH THE VIOLATOR SHALL HAVE TO CORRECT THE VIOLATION OR BE SUBJECT TO PENALTIES; TO PROVIDE FOR ADMINISTRATIVE HEARINGS, PROCEDURES, THE LEVELING OF SANCTION AND AN APPEALS PROCESS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

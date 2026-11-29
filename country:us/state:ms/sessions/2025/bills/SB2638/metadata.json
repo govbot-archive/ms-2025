@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2638",
+  "title": "Elections; clarify procedural qualifications for candidates.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2638"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Elections",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tate",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tate\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2638IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2638IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2638IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Tate.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2638.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-299, MISSISSIPPI CODE OF 1972, TO REQUIRE THAT THE SECRETARY OF STATE PROVIDE FORMS FOR CANDIDATES TO CERTIFY A WRITTEN STATEMENT THAT THEIR IDENTIFYING INFORMATION IS CORRECT AND THAT THEY MEET ALL THE QUALIFICATIONS FOR THE OFFICE FOR WHICH THEY ARE CANDIDATES; TO PROVIDE THAT A CANDIDATE SHALL BE DISQUALIFIED IF IT IS DETERMINED THAT HE OR SHE HAS VOTED OUTSIDE OF THE BOUNDARIES OF THE DISTRICT HE OR SHE IS SEEKING A NOMINATION TO REPRESENT DURING THE TIME THE CANDIDATE IS REQUIRED TO RESIDE WITHIN SAID BOUNDARIES; TO PROVIDE THE ONLY PROCEDURE IN WHICH A CANDIDATE MAY APPEAL AN ELECTION COMMISSION'S DECISION TO NOT PLACE THE CANDIDATES NAME ON THE BALLOT; TO AMEND SECTION 23-15-359, MISSISSIPPI CODE OF 1972, TO CONFORM THE PROVISIONS OF SPECIAL ELECTIONS THERETO; TO AMEND SECTION 23-15-317, MISSISSIPPI CODE OF 1972, TO PROHIBIT VACANCIES CAUSED BY AN INDIVIDUAL WHO HAS BEEN REMOVED FROM OFFICE DUE TO NOT MEETING THE QUALIFICATIONS TO HOLD SAID OFFICE, FROM HAVING THE AUTHORITY TO NOMINATE AN QUALIFIED NOMINEE AS A CANDIDATE FOR SUCH OFFICE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

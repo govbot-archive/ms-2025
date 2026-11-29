@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1220",
+  "title": "Mississippi Hemoglobin A1c Screening Coverage Act; create and require health insurance coverage for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1220"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance;Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bell (65th)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bell (65th)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1220IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1220IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1220IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Bell_(65th).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1220.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI HEMOGLOBIN A1C SCREENING COVERAGE ACT; TO PROVIDE DEFINITIONS; TO PROVIDE THAT ALL HEALTH INSURANCE POLICIES AND HEALTH PLANS ISSUED, RENEWED, AMENDED OR CONTINUED ON OR AFTER JULY 1, 2025, THAT PROVIDE COVERAGE FOR PREVENTIVE HEALTH SERVICES SHALL INCLUDE ONE HUNDRED PERCENT COVERAGE FOR HEMOGLOBIN A1C SCREENINGS AS PART OF THE INSURED INDIVIDUAL'S ANNUAL WELLNESS EXAM; TO PROHIBIT COST SHARING REQUIREMENTS; TO AUTHORIZE THE DEPARTMENT OF INSURANCE TO ENFORCE COMPLIANCE; TO PROVIDE THAT SELF-FUNDED PLANS GOVERNED BY ERISA SHALL BE EXEMPT; TO AMEND SECTION 25-15-9, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE STATE EMPLOYEES LIFE AND HEALTH INSURANCE PLAN SHALL PROVIDE COVERAGE FOR HEMOGLOBIN A1C SCREENINGS AS PART OF THE INSURED INDIVIDUAL'S ANNUAL WELLNESS EXAM; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

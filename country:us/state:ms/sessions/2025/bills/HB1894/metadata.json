@@ -1,0 +1,269 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1894",
+  "title": "Bonds; authorize issuance for various purposes.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1894"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-02-25T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-02-25T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Finance",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-03-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Returned For Concurrence",
+      "date": "2025-03-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Decline to Concur/Invite Conf",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conferees Named Lamar,Steverson,Barnett",
+      "date": "2025-03-25T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conferees Named Harkins,Johnson,Sparks",
+      "date": "2025-03-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Conference",
+      "date": "2025-03-29T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lamar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lamar\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1800-1899/HB1894PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1800-1899/HB1894PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1800-1899/HB1894IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1800-1899/HB1894IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment Report for House Bill No. 1894",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/Amendment_Report_for_HB1894.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/Amendment_Report_for_HB1894.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB1894_S_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB1894_S_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1800-1899/HB1894PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Lamar.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1894.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS FOR THE PURPOSE OF MAKING CAPITAL IMPROVEMENTS FOR STATE INSTITUTIONS OF HIGHER LEARNING, COMMUNITY AND JUNIOR COLLEGES AND STATE AGENCIES; TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS IN THE AMOUNT OF $20,000,000.00 TO PROVIDE FUNDS FOR THE MISSISSIPPI SITE DEVELOPMENT GRANT FUND; TO AMEND SECTION 57-1-701, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS IN THE AMOUNT OF $10,000,000.00 FOR THE ACE FUND; TO AMEND SECTION 57-61-25, MISSISSIPPI CODE OF 1972, TO INCREASE BY $25,000,000.00 THE AMOUNT OF GENERAL OBLIGATION BONDS THAT MAY BE ISSUED UNDER THE MISSISSIPPI BUSINESS INVESTMENT ACT; TO AMEND SECTION 57-61-36, MISSISSIPPI CODE OF 1972, TO INCREASE BY $5,000,000.00 THE AMOUNT OF BOND PROCEEDS THAT THE MISSISSIPPI DEVELOPMENT AUTHORITY MAY UTILIZE UNDER THE MISSISSIPPI BUSINESS INVESTMENT ACT TO MAKE GRANTS OR LOANS TO MUNICIPALITIES THROUGH AN EQUIPMENT AND PUBLIC FACILITIES GRANT AND LOAN FUND TO AID IN INFRASTRUCTURE-RELATED IMPROVEMENTS, THE PURCHASE OF EQUIPMENT AND IN THE PURCHASE, CONSTRUCTION OR REPAIR AND RENOVATION OF PUBLIC FACILITIES; TO AMEND SECTION 57-61-41, MISSISSIPPI CODE OF 1972, TO INCREASE BY $20,000,000.00 THE AMOUNT OF BOND PROCEEDS THAT THE MISSISSIPPI DEVELOPMENT AUTHORITY MAY UTILIZE UNDER THE MISSISSIPPI BUSINESS INVESTMENT ACT TO MAKE LOANS TO COUNTIES, MUNICIPALITIES, OR STATE, COUNTY OR MUNICIPAL PORT AND AIRPORT AUTHORITIES THROUGH A PORT, AIRPORT AND RAIL REVITALIZATION REVOLVING LOAN FUND FOR THE IMPROVEMENT OF PORT AND AIRPORT FACILITIES, OR FOR PUBLICLY OWNED FREIGHT RAIL SERVICE PROJECTS, TO PROMOTE COMMERCE AND ECONOMIC GROWTH; TO AMEND SECTION 57-75-15, MISSISSIPPI CODE OF 1972, TO INCREASE BY $5,000,000.00 THE AMOUNT OF GENERAL OBLIGATION BONDS THAT MAY BE ISSUED UNDER THE MISSISSIPPI MAJOR ECONOMIC IMPACT ACT FOR PROJECTS DESIGNED TO ENHANCE FACILITIES THAT ARE AT RISK FOR CLOSURE PURSUANT TO THE DEFENSE BASE CLOSURE AND REALIGNMENT ACT OF 1990 OR OTHER APPLICABLE FEDERAL LAW; TO EXTEND THE REVERTER ON THE PROVISIONS THAT AUTHORIZE THE STATE BOARD COMMISSION TO NEGOTIATE THE SALE OF BONDS UNDER THE MISSISSIPPI MAJOR ECONOMIC IMPACT ACT; TO AMEND SECTION 25, CHAPTER 533, LAWS OF 2010, AS LAST AMENDED BY SECTION 7, CHAPTER 507, LAWS OF 2024, TO INCREASE BY $20,000,000.00 THE AMOUNT OF GENERAL OBLIGATION BONDS THAT MAY BE ISSUED FOR THE MISSISSIPPI INDUSTRY INCENTIVE FINANCING REVOLVING FUND; TO EXTEND UNTIL JULY 1, 2029, THE PERIOD OF TIME DURING WHICH BONDS MAY BE ISSUED FOR THE MISSISSIPPI INDUSTRY INCENTIVE FINANCING REVOLVING FUND; TO BRING FORWARD SECTION 27-7-22.41, MISSISSIPPI CODE OF 1972, WHICH PROVIDES AN INCOME TAX CREDIT, INSURANCE PREMIUM TAX CREDIT AND AD VALOREM TAX CREDIT FOR CONTRIBUTIONS MADE BY CERTAIN TAXPAYERS TO CERTAIN ELIGIBLE CHARITABLE ORGANIZATIONS, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 57-105-1, MISSISSIPPI CODE OF 1972, WHICH AUTHORIZES INCOME TAX AND INSURANCE PREMIUM TAX CREDITS FOR TAXPAYERS HOLDING CERTAIN QUALIFIED INVESTMENTS, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO AMEND SECTION 27-7-22.29, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT NO INCOME TAX CREDITS FOR JOB CREATION BY CERTAIN ALTERNATIVE ENERGY PROJECTS SHALL BE AWARDED UNDER THE SECTION FOR ANY TAX YEAR AFTER 2025; TO AMEND SECTION 27-65-101, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT CERTAIN SALES AND USE TAX EXEMPTIONS FOR CONSTRUCTION, EXPANSION AND HEADQUARTERS RELOCATION SHALL NOT APPLY TO ANY SALES MADE ON OR AFTER JULY 1, 2025; TO AMEND SECTIONS 57-62-7 AND 57-62-9, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE MISSISSIPPI DEVELOPMENT AUTHORITY SHALL NOT ACCEPT APPLICATIONS OR MAKE ELIGIBILITY DETERMINATIONS FOR INCENTIVE PAYMENTS UNDER THE MISSISSIPPI ADVANTAGE JOBS ACT AFTER DECEMBER 31, 2025; TO DELETE OBSOLETE TIERS PERTAINING TO EXPIRED INCENTIVES; TO AMEND SECTION 57-73-21, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT CERTAIN INCOME TAX CREDITS FOR JOBS UNDER THE ECONOMIC DEVELOPMENT REFORM ACT SHALL NOT BE AWARDED FOR ANY TAX YEAR AFTER 2025; TO DELETE AN OBSOLETE TIER PERTAINING TO EXPIRED CREDITS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

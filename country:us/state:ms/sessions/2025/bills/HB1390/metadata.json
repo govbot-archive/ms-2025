@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1390",
+  "title": "Affordable prescription drugs; create task force to study impact of alternative funding programs on patient access to.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1390"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cockerham",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cockerham\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1390IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1390IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1390IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Cockerham.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1390.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE A TASK FORCE TO CONDUCT A STUDY OF THE IMPACT OF ALTERNATIVE FUNDING PROGRAMS ON PATIENT ACCESS TO AFFORDABLE PRESCRIPTION DRUGS; TO PROVIDE THAT THE MEMBERS OF THE TASK FORCE SHALL BE COMPRISED OF THE MEMBERS OF THE MISSISSIPPI RARE DISEASE ADVISORY COUNCIL OR THEIR DESIGNEES; TO PROVIDE THAT THE FIRST MEETING OF THE TASK FORCE SHALL BE HELD BY MAY 15, 2025; TO SPECIFY THE SUBJECTS AND ISSUES THAT THE STUDY SHALL CONSIDER; TO PROVIDE THAT THE TASK FORCE SHALL COMPLETE THE STUDY NOT LATER THAN DECEMBER 1, 2025, AND TRANSMIT COPIES OF THE STUDY TO CERTAIN PERSONS, AND PROVIDE A WRITTEN REPORT OF ITS FINDINGS FROM THE STUDY, TOGETHER WITH ANY RECOMMENDATIONS FOR LEGISLATION, TO CERTAIN OFFICIALS AND LEGISLATIVE COMMITTEES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

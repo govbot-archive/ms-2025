@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2500",
+  "title": "Mississippi Consumer Data Protection Act; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2500"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Williams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2500IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2500IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2500IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Williams.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2500.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE MISSISSIPPI CONSUMER DATA PROTECTION ACT; TO DEFINE TERMS; TO PROVIDE THE SCOPE OF PROTECTION AND EXEMPTIONS OF THIS ACT; TO PROVIDE THAT THIS ACT APPLIES TO CERTAIN PERSONS CONDUCTING BUSINESS WITHIN THE STATE; TO EXEMPT CERTAIN DATA FROM THIS ACT; TO PROVIDE THAT A CONSUMER MAY INVOKE THE CONSUMER RIGHTS AUTHORIZED PURSUANT TO THIS ACT AT ANY TIME BY SUBMITTING A REQUEST TO A DATA CONTROLLER THROUGH A SPECIFIED PROCEDURE; TO REQUIRE A DATA CONTROLLER TO RESPOND TO A CONSUMER WITHOUT UNDUE DELAY; TO REQUIRE A DATA CONTROLLER TO ESTABLISH AN APPEAL PROCESS FOR A CONSUMER TO APPEAL THE DATA CONTROLLER'S REFUSAL TO TAKE ACTION ON A REQUEST WITHIN A REASONABLE PERIOD OF TIME AFTER THE CONSUMER'S RECEIPT OF THE DECISION; TO REQUIRE A DATA CONTROLLER TO ADOPT AND IMPLEMENT REASONABLE ADMINISTRATIVE, TECHNICAL, AND PHYSICAL DATA SECURITY PRACTICES TO PROTECT THE CONFIDENTIALITY, INTEGRITY, AND ACCESSIBILITY OF PERSONAL DATA; TO REQUIRE THE DATA CONTROLLER TO PROVIDE CONSUMERS WITH A REASONABLY ACCESSIBLE, CLEAR, AND MEANINGFUL PRIVACY NOTICE; TO PROVIDE THAT IF A CONTROLLER SELLS A CONSUMER'S PERSONAL DATA TO THIRD PARTIES OR ENGAGES IN TARGETED ADVERTISING, THE DATA CONTROLLER MUST PROVIDE CLEAR AND CONSPICUOUS NOTICE TO A CONSUMER; TO REQUIRE DATA PROCESSORS TO ASSIST DATA CONTROLLERS IN DUTIES REQUIRED BY THIS ACT; TO PROVIDE THAT THE OBLIGATIONS IMPOSED ON A DATA CONTROLLER OR DATA PROCESSOR UNDER THIS ACT SHALL NOT RESTRICT A CONTROLLER'S OR PROCESSOR'S ABILITY TO COLLECT, USE, OR RETAIN CERTAIN DATA; TO PROVIDE THAT THE OBLIGATIONS IMPOSED ON A DATA CONTROLLER OR DATA PROCESSOR UNDER THIS ACT SHALL NOT APPLY WHERE COMPLIANCE BY THE DATA CONTROLLER OR DATA PROCESSOR WOULD VIOLATE AN EVIDENTIARY PRIVILEGE UNDER THE LAWS OF THE STATE; TO PROVIDE THAT THIS ACT SHALL NOT REQUIRE A DATA CONTROLLER, DATA PROCESSOR, THIRD PARTY, OR CONSUMER TO DISCLOSE TRADE SECRETS; TO PROVIDE THAT THE ATTORNEY GENERAL SHALL HAVE EXCLUSIVE AUTHORITY TO ENFORCE THIS ACT; TO PROVIDE CIVIL PENALTIES FOR VIOLATION OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

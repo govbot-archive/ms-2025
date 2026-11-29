@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1120",
+  "title": "Screening and approval program for retail sale of products containing certain substances; establish.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Drug Policy",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1120"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Drug Policy;Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "DR - TSDP: DP To PH",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hobgood-Wilkes",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hobgood-Wilkes\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1120IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1120IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1120IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hobgood-Wilkes.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1120.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH A SCREENING AND APPROVAL PROGRAM FOR THE OVER-THE-COUNTER AVAILABILITY AND RETAIL SALE OF PRODUCTS THAT CONTAIN ANY SUBSTANCE WITH THE POTENTIAL TO BE RECREATIONALLY USED OR ABUSED; TO DEFINE CERTAIN TERMS; TO REQUIRE THE STATE DEPARTMENT OF HEALTH TO ADMINISTER THE PROGRAM; TO REQUIRE THE STATE HEALTH OFFICER TO APPROVE OR DENY THE OVER-THE-COUNTER AVAILABILITY AND RETAIL SALE OF PRODUCTS THAT CONTAIN ANY SUBSTANCE WITH THE POTENTIAL TO BE RECREATIONALLY USED OR ABUSED; TO ESTABLISH AN APPEALS PROCESS AVAILABLE TO THE MANUFACTURER OR DISTRIBUTOR OF A PRODUCT THAT WAS DENIED BY THE STATE HEALTH OFFICER; TO REQUIRE  THE DEPARTMENT TO ESTABLISH RULES AND REGULATIONS NECESSARY TO IMPLEMENT AND ADMINISTER THE PROGRAM; TO PROVIDE AN EXCEPTION FOR ORDINANCES AND REGULATIONS OF MUNICIPALITIES AND COUNTIES ENACTED BEFORE JULY 1, 2025, WHICH LIMIT OR PROHIBIT SUCH PRODUCTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

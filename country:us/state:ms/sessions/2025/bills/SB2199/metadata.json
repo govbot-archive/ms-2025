@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2199",
+  "title": "Domestic violence; amend certain provisions related to.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2199"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division B",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2100-2199/SB2199IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2100-2199/SB2199IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2100-2199/SB2199IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2199.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 99-5-37, MISSISSIPPI CODE OF 1972, TO REQUIRE A JUDGE SETTING BAIL FOR CERTAIN DOMESTIC VIOLENCE OFFENSES TO REQUIRE A HOLDING PERIOD FROM THE TIME OF THE INITIAL APPEARANCE OR SETTING OF BAIL; TO AMEND SECTION 99-5-38, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A COURT SHALL REQUIRE AS A CONDITION OF RELEASE ON BOND THAT A DEFENDANT CHARGED WITH AN OFFENSE INVOLVING DOMESTIC VIOLENCE REFRAIN FROM GOING TO OR NEAR CERTAIN LOCATIONS AND WEAR A GLOBAL POSITIONING MONITORING SYSTEM DEVICE; TO REQUIRE THE ENTITY THAT OPERATES THE GLOBAL POSITIONING MONITORING SYSTEM TO ENSURE THAT THE DEVICE CANNOT BE REMOVED BY THE DEFENDANT WITHOUT COURT APPROVAL; TO REQUIRE THE ENTITY THAT OPERATES THE GLOBAL POSITIONING MONITORING SYSTEM TO ENSURE INSTALLATION OF THE DEVICE BEFORE THE DEFENDANT IS RELEASED FROM INCARCERATION ON BOND; TO BRING FORWARD SECTION 97-3-7, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR THE OFFENSE OF SIMPLE AND AGGRAVATED DOMESTIC VIOLENCE, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

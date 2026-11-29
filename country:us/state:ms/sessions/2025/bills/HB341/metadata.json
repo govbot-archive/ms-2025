@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB341",
+  "title": "\"Mississippi Promise Scholarship Act of 2025\"; establish to provide tuition assistance for community college attendance.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Universities and Colleges"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb341"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Universities and Colleges;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Paden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Paden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0341IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0341IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0341IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Paden.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0341.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE \"MISSISSIPPI PROMISE SCHOLARSHIP ACT OF 2025,\" FOR THE PURPOSE OF CREATING A SCHOLARSHIP AND MENTORING PROGRAM FOCUSED ON INCREASING THE NUMBER OF STUDENTS THAT ATTEND COLLEGE IN THE STATE OF MISSISSIPPI; TO PROVIDE STUDENTS WITH A LAST-DOLLAR SCHOLARSHIP TO COVER THE COST OF TUITION AND MANDATORY FEES NOT COVERED BY PELL GRANT OR ANY OTHER STATE SCHOLARSHIP OR STATE STUDENT ASSISTANCE FUNDS; TO PROVIDE FOR THE USE OF A MISSISSIPPI PROMISE SCHOLARSHIP AT ANY PUBLIC OR PRIVATE POSTSECONDARY INSTITUTION IN THE STATE OR OTHER ELIGIBLE INSTITUTION OFFERING AN ASSOCIATE'S DEGREE PROGRAM; TO PROVIDE THAT THE MISSISSIPPI PROMISE SCHOLARSHIP SHALL BE ADMINISTERED BY  THE MISSISSIPPI COMMUNITY COLLEGE BOARD; TO PROVIDE FOR THE FUNDING AND CREATION OF THE MISSISSIPPI PROMISE SCHOLARSHIP; TO PRESCRIBE THE CRITERIA TO BE USED IN DETERMINING THE AMOUNT OF ASSISTANCE ELIGIBLE STUDENTS MAY RECEIVE UNDER THE MISSISSIPPI PROMISE SCHOLARSHIP IN ANY GIVEN ACADEMIC YEAR; TO PROVIDE FOR THE SEVERABILITY OF CONFLICTING PROVISIONS OF THIS ACT WHICH SHALL NOT RENDER THE ENTIRE ACT NULL AND VOID; TO AMEND SECTION 27-115-85, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

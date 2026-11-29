@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2082",
+  "title": "Mississippi Bullion Depository; establish in State Treasury.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Financial Institutions",
+    "Government Structure"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2082"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Financial Institutions;Government Structure",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Chism",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Chism\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2001-2099/SB2082IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2082IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2082IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Chism.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2082.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE MISSISSIPPI BULLION DEPOSITORY IN THE OFFICE OF THE STATE TREASURER; TO PROVIDE FOR THE APPOINTMENT AND DUTIES OF THE ADMINISTRATOR AND DEPUTY ADMINISTRATOR; TO PROVIDE THAT DEPOSITS MAY NOT BE CONSIDERED PART OF THE STATE GENERAL FUND OR CERTIFIED AS AVAILABLE FOR APPROPRIATION; TO PROVIDE FOR THE DEPOSIT OF CERTAIN MONIES TO THE STATE GENERAL FUND; TO PROVIDE FOR THE RECEIPT OF DEPOSITS; TO SPECIFY PROCEDURES; TO SPECIFY CERTAIN DUTIES OF THE STATE TREASURER; TO REQUIRE THE PROMULGATION OF RULES; TO ESTABLISH STANDARDS FOR TESTING AND AUTHENTICITY; TO PROVIDE FOR THE DELIVERY AND SHIPPING OF DEPOSITS HELD BY OR ON BEHALF OF THE DEPOSITORY; TO PROVIDE FOR THE ISSUANCE OF A DEBIT CARD TO THE DEPOSITORY ACCOUNT HOLDER; TO PROVIDE PROCEDURES FOR THE TRANSFER OF ACCOUNTS; TO PROVIDE FOR ACCOUNTING OF DEPOSITORY ACCOUNT BALANCES; TO SPECIFY PROCEDURES FOR THE ESTABLISHMENT OF DEPOSITORY ACCOUNTS; TO REQUIRE CONTRACTS AND SPECIFY TERMS; TO PROVIDE FOR CONTRACT AMENDMENTS; TO SPECIFY WHEN A CAUSE OF ACTION FOR DENIAL OF DEPOSIT LIABILITY MAY ACCRUE; TO AUTHORIZE THE STATE TREASURER TO ESTABLISH FEES AND PENALTIES; TO PROVIDE FOR PLEDGES AND TRANSFERS OF DEPOSITORY ACCOUNTS; TO PROHIBIT CERTAIN PAYMENTS; TO PROVIDE FOR LIENS ON DEPOSITORY ACCOUNTS AND PAYMENTS OF CERTAIN OBLIGATIONS; TO PROVIDE FOR INVESTMENTS BY CERTAIN PERSONS AND ENTITIES; TO PROVIDE FOR CREDIT AGAINST CERTAIN TAX; TO PROVIDE FOR GOVERNANCE OF CERTAIN LAWS; TO ALLOW THE PLEDGE OR TRANSFER OF JOINTLY HELD ACCOUNTS; TO PROVIDE THAT OWNERSHIP NOT BE SEVERED THEREBY; TO ALLOW THE DEPOSITORY OR DEPOSITORY AGENT TO ACCEPT ACCOUNTS IN THE NAME OF A FIDUCIARY; TO PROVIDE PROCEDURES IN CASES OF PERSONS CLAIMING TO BE TRUSTEES; TO PROVIDE THAT THE DEPOSITORY NOT HAVE FURTHER LIABILITY; TO REQUIRE THE DEPOSITORY TO RECOGNIZE CERTAIN AUTHORITY UPON NOTICE; TO REQUIRE THE DEPOSITORY TO ENTER INTO CERTAIN TRANSACTIONS AND RELATIONSHIPS; TO PROHIBIT CERTAIN ACTS; TO VOID CERTAIN ACTIONS TO CONTROL ACCOUNTS; TO PROVIDE PROCEDURES FOR THE DEPOSITORY IN SUCH INSTANCES; TO REQUIRE THE STATE TREASURER TO ESTABLISH EXCHANGE RATE REFERENCES AND ACCOUNTING AND REPORTING REQUIREMENTS; TO REQUIRE AN ANNUAL REPORT; TO PROVIDE PROCEDURES TO CONDUCT RETAIL TRANSACTIONS; TO PROVIDE FOR THE LICENSING AND APPOINTMENT OF DEPOSITORY AGENTS; TO SPECIFY REQUIREMENTS APPLICABLE TO DEPOSITORY AGENTS; TO PROVIDE FOR DEPOSITORY AGENT SERVICES; TO PROHIBIT CERTAIN ACTS BY UNLICENSED PERSONS; TO PROHIBIT LICENSURE OF CERTAIN PERSONS; TO SPECIFY THE CIRCUMSTANCES UNDER WHICH A PERSON MAY ENGAGE IN THE BUSINESS OF DEPOSITORY AGENT SERVICES; TO PROVIDE FOR APPLICATION FOR A DEPOSITORY AGENT LICENSE; TO REQUIRE CERTAIN SECURITY; TO ALLOW TEMPORARY LICENSURE; TO SPECIFY THE LIABILITY, DUTIES AND PROHIBITED ACTS OF A DEPOSITORY AGENT LICENSE HOLDER; TO PROVIDE FOR THE REVOCATION OF LICENSES; TO PROHIBIT THE CONSIDERATION OF DEPOSITS AS ASSETS IN CERTAIN PROCEEDINGS; TO REQUIRE THE FURNISHING OF CERTAIN INFORMATION IN CONNECTION WITH TRANSACTIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2436",
+  "title": "Social media; set certain requirements against content depicting tobacco or nicotine for minors.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2436"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Williams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2436IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2436IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2436IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Williams.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2436.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROHIBIT SOCIAL MEDIA PLATFORMS FROM DISPLAYING MATERIAL THAT COULD EASILY INFLUENCE MINORS TO ENGAGE IN THE HARMFUL MISUSE OF TOBACCO OR NICOTINE PRODUCTS; TO NOTE THAT THE LEGISLATURE IS OPPOSED TO SOCIAL MEDIA CONTENT DEPICTING HARMFUL MISUSE OF TOBACCO OR NICOTINE PRODUCTS; TO NOTE THAT THE STATE OF MISSISSIPPI HAS AN INTEREST IN PROTECTING MINORS FROM SUCH CONTENT; TO DEFINE TERMS; TO REQUIRE OWNERS AND OPERATORS OF SOCIAL MEDIA PLATFORMS TO ENACT POLICIES WHICH ADDRESS AND RESPOND TO RISKS OF HARM TO MINORS INVOLVING TOBACCO AND NICOTINE PRODUCTS; TO REQUIRE OWNERS AND OPERATORS OF SOCIAL MEDIA PLATFORMS TO PROVIDE A MEANS FOR USERS TO REPORT CONTENT WHICH DEPICTS THE HARMFUL MISUSE OF TOBACCO OR NICOTINE PRODUCTS; TO REQUIRE SOCIAL MEDIA PLATFORMS TO CONSIDER CERTAIN ASPECTS OF CONTENT REPORTED ACCORDING TO THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

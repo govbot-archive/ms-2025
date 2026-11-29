@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB515",
+  "title": "Voting rights; restore to people who have been released from incarceration.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Constitution",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb515"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B;Constitution",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0515IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0515IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0515IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scott.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0515.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO RESTORE THE RIGHT OF SUFFRAGE TO CERTAIN PERSONS DISQUALIFIED BY REASON OF CONVICTION OF A DISENFRANCHISING CRIME; TO PROVIDE THAT SUCH PERSONS SHALL BE ENFRANCHISED AFTER COMPLETING THE TERM OF INCARCERATION AND PAROLE OR UPON THE IMPOSITION OF A PROBATION-ONLY SENTENCE FOR SUCH CRIMES; TO AMEND SECTION 23-15-11, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AMEND SECTION 23-15-19, MISSISSIPPI CODE OF 1972, TO PROHIBIT THE REMOVAL OF A PERSON'S NAME FROM THE STATEWIDE ELECTIONS MANAGEMENT SYSTEM UNLESS THE PERSON IS SERVING A TERM OF INCARCERATION OR PAROLE FOR A DISENFRANCHISING CRIME AT THE TIME OF REMOVAL; TO PROVIDE THAT A COURT'S CERTIFICATION OF A CONVICTION FOR PURPOSES OF REMOVAL FROM THE STATEWIDE ELECTIONS MANAGEMENT SYSTEM MUST INDICATE THE TYPE OF SENTENCE IMPOSED; TO AMEND SECTION 23-15-151, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE CIRCUIT CLERK'S ENROLLMENT BOOK LISTING THE NAMES OF PERSONS CONVICTED OF DISENFRANCHISING CRIMES MUST BE UPDATED TO EXCLUDE THE NAMES OF THOSE PERSONS ENFRANCHISED UNDER THIS ACT; TO AMEND SECTIONS 23-15-125 AND 23-15-153, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE VOTER ROLL AND POLLBOOKS MUST BE UPDATED IN A MANNER CONSISTENT WITH THIS ACT; TO AMEND SECTION 23-15-47, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE SECRETARY OF STATE SHALL ADOPT VOTER REGISTRATION APPLICATIONS THAT STATE THAT A PERSON RESTORED THE RIGHT OF SUFFRAGE UNDER THIS ACT SHALL NOT BE DISQUALIFIED FROM REGISTERING TO VOTE; TO AMEND SECTION 23-15-213, 23-15-223 AND 23-15-239, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE SECRETARY OF STATE SHALL DEVELOP AND IMPLEMENT TRAINING FOR ELECTION COMMISSIONERS, REGISTRARS AND POLL MANAGERS THAT SHALL INSTRUCT THEM ON THEIR DUTIES WITH REGARD TO PERSONS RESTORED THE RIGHT OF SUFFRAGE UNDER THIS ACT; TO AMEND SECTION 23-15-165, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE SECRETARY OF STATE SHALL UPDATE THE STATEWIDE ELECTIONS MANAGEMENT SYSTEM IN A MANNER THAT SHALL ALLOW LOCAL ELECTION OFFICIALS TO VERIFY WHETHER A PERSON HAS A DISQUALIFYING CONVICTION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

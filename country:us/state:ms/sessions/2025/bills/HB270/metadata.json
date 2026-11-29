@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB270",
+  "title": "Fresh Start Act of 2019; revise to prohibit licensing authorities from requiring certain information.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb270"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce;Judiciary B",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mickens",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mickens\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0200-0299/HB0270IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0270IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0270IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Mickens.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0270.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REVISE THE FRESH START ACT OF 2019; TO AMEND SECTION 73-77-7, MISSISSIPPI CODE OF 1972, TO PROHIBIT A LICENSING AUTHORITY FROM REQUIRING AN INDIVIDUAL TO DISCLOSE AN ARREST THAT WAS NOT FOLLOWED BY A CONVICTION, A NONVIOLENT MISDEMEANOR, A CONVICTION THAT WAS SEALED, ANNULLED, DISMISSED, EXPUNGED, PARDONED, OVERTURNED OR VACATED, OR A CONVICTION THAT OCCURRED MORE THAN THREE YEARS AGO; TO AMEND SECTION 73-77-9, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT AN INDIVIDUAL MAY OFFER EVIDENCE OF REHABILITATION TO A LICENSING AUTHORITY WHEN THAT INDIVIDUAL PETITIONS THE LICENSING AUTHORITY REGARDING WHETHER HIS OR HER CRIMINAL RECORD WILL DISQUALIFY THE INDIVIDUAL FROM OBTAINING A LICENSE; TO REQUIRE THE LICENSING AUTHORITY TO MAKE THE APPLICATION FOR THE PETITION AND INFORMATION ABOUT THE PROCESS AVAILABLE ONLINE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

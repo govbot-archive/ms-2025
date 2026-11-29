@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2755",
+  "title": "\"Vaccine Discrimination and Transparency Act\"; prohibit coercion related to vaccination.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2755"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare;Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hill\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2755IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2755IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2755IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Hill.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2755.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT ENTITLED THE \"VACCINE DISCRIMINATION AND TRANSPARENCY ACT\"; TO PROHIBIT FINANCIAL INCENTIVES OR PENALTIES TO ENCOURAGE HEALTH CARE PROVIDERS TO ADMINISTER VACCINATIONS; TO PROHIBIT DISCRIMINATION AGAINST INDIVIDUALS WHO REFUSE CERTAIN MEDICAL INTERVENTIONS AND CREATING A CIVIL CAUSE OF ACTION AGAINST ENTITIES WHO DISCRIMINATE BASED UPON SUCH MEDICAL CARE REFUSAL AND REVOKING THE AUTHORITY OF THE DEPARTMENT OF HEALTH TO ORDER INDIVIDUALS TO ISOLATE OR QUARANTINE AND IMPOSE PENALTIES FOR VIOLATIONS THEREOF; TO STANDARDIZE OBTAINING A MEDICAL EXEMPTION FOR REQUIRED VACCINATIONS; TO PROHIBIT TEACHERS OR SCHOOL OFFICIALS FROM DISTINGUISHING BETWEEN STUDENTS BASED ON WHETHER A STUDENT HAS OR HAS NOT RECEIVED A VACCINATION; TO PROHIBIT THE STATE DEPARTMENT OF HEALTH FROM REQUIRING ENROLLMENT IN THE STATE'S IMMUNIZATION REGISTRY OR REQUIRING IMMUNIZATION TRACKING; TO AMEND SECTION 41-23-37 MISSISSIPPI CODE OF 1972, TO PROVIDE FOR A PERSONAL BELIEF EXEMPTION FROM VACCINATION REQUIREMENTS AND IN CONFORMITY THERETO; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

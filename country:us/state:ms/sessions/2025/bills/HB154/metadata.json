@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB154",
+  "title": "Helping Heroes Act; create to provide support to first responders and public EMS personnel diagnosed with PTSD.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb154"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ford (54th)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ford (54th)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0154IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0154IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0154IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ford_(54th).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0154.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"HELPING HEROES ACT\" TO PROVIDE SUPPORT TO ANY LAW ENFORCEMENT OFFICER, FIREFIGHTER OR PUBLIC EMS PERSONNEL WHO IS DIAGNOSED WITH PTSD BY A MENTAL HEALTH PROFESSIONAL DURING HIS OR HER NORMAL COURSE OF DUTY; TO PROVIDE DEFINITIONS; TO PROVIDE THAT AS AN ALTERNATIVE TO PURSUING WORKERS' COMPENSATION BENEFITS, UPON A DIAGNOSIS OF PTSD, A FIRST RESPONDER OR PUBLIC EMS PERSONNEL SHALL BE ENTITLED TO REIMBURSEMENT FOR PAID MENTAL HEALTH SERVICES AND UP TO THIRTY DAYS OF PAID TIME OFF; TO PROVIDE THAT THE TREATMENT AND PAID TIME OFF FOR EACH ELIGIBLE FIRST RESPONDER OR PUBLIC EMS PERSONNEL SHALL NOT EXCEED $7,500.00 PER PERSON ANNUALLY; TO PROVIDE THAT THE TREATMENT AND PAID TIME OFF SHALL BE PAID THROUGH THE INSURANCE PREMIUM TAX REVENUE COLLECTED BY THE DEPARTMENT OF REVENUE; TO CREATE A SPECIAL FUND IN THE STATE TREASURY TO BE KNOWN AS THE \"HELPING HEROES ACT FUND\"; TO PROVIDE THE REPORTING REQUIREMENTS OF THE FUND; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

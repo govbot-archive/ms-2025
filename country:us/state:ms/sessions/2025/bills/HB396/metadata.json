@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB396",
+  "title": "Property insurance; authorize appraisal panel to determine value of property and amount of loss, including issues of causation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb396"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ladner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ladner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0396IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0396IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0396IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ladner.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0396.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROVIDE THAT ANY PROPERTY INSURANCE POLICY ISSUED OR DELIVERED IN THE STATE SHALL INCLUDE AN APPRAISAL PROVISION, WHICH CAN BE INVOKED BY EITHER PARTY PROVIDED COVERAGE HAS BEEN ACKNOWLEDGED FOR ANY ASPECT OF A LOSS, OR A COVERED PERIL WAS INVOLVED IN CAUSING ANY ASPECT OF THE LOSS; TO PROVIDE THE APPRAISAL PROVISION TO BE INCLUDED; TO PROVIDE THAT THE APPRAISAL PANEL SHALL HAVE THE EXCLUSIVE AUTHORITY TO DETERMINE THE VALUE OF THE PROPERTY AND THE AMOUNT OF THE LOSS, INCLUDING ISSUES OF CAUSATION, THE COST OF REPAIR OR REPLACEMENT, THE METHOD OF REPAIR, THE SCOPE OF REPAIR, THE SCOPE OF DAMAGE AND THE REQUIREMENTS OF THE APPLICABLE BUILDING CODES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB89",
+  "title": "Secretary of State; require to provide election officials training on disenfranchising crimes.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb89"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Porter",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Porter\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0001-0099/HB0089IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0089IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0089IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Porter.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0089.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-19, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE SECRETARY OF STATE SHALL BE RESPONSIBLE FOR ENSURING THAT THE PUBLIC CAN ACCESS, THROUGH THE SECRETARY OF STATE'S WEBSITE AND THROUGH A TELEPHONE NUMBER, AN UP-TO-DATE LIST OF THOSE CRIMES, IDENTIFIED BY THE CODE SECTION NUMBER, THAT ARE DISENFRANCHISING AND THOSE THAT ARE NOT; TO REQUIRE THE SECRETARY OF STATE TO ENSURE THAT ALL OFFICIALS RESPONSIBLE FOR REGISTERING VOTERS HAVE UP-TO-DATE INTERNET BASED ELECTRONIC MEANS OF DETERMINING WHETHER A PERSON HAS BEEN CONVICTED OF A DISENFRANCHISING CRIME; TO AMEND SECTIONS 23-15-213 AND 23-15-223, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE TRAINING REQUIRED OF ELECTION COMMISSIONERS AND REGISTRARS SHALL INCLUDE ADEQUATE TRAINING, INCLUDING ON AN UP-TO-DATE DATABASE, TO ENSURE THAT PERSONS ARE NOT DENIED THE RIGHT TO REGISTER TO VOTE AND CAST A BALLOT BASED ON A CONVICTION THAT IS NOT A DISENFRANCHISING CRIME, ACCORDING TO THE CODE SECTION NUMBER; TO BRING FORWARD SECTION 23-15-165, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

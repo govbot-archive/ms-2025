@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB440",
+  "title": "Trimester School Year Pilot Program; establish.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb440"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0400-0499/HB0440IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0440IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0440IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Clark.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0440.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THE STATE BOARD OF EDUCATION TO ESTABLISH A TRIMESTER SCHOOL YEAR PILOT PROGRAM; TO REQUIRE THE BOARD TO SELECT UP TO TWELVE SCHOOL DISTRICTS FOR PARTICIPATION IN THE PROGRAM; TO REQUIRE THE BOARD TO REPORT TO THE CHAIRMEN OF THE EDUCATION COMMITTEES BEFORE JANUARY 1, 2028, ON THE RESULTS OF THE PILOT PROGRAM AND THE DESIRABILITY OF IMPLEMENTING A TRIMESTER CALENDAR IN ALL MISSISSIPPI SCHOOL DISTRICTS; TO REQUIRE THE BOARD TO ESTABLISH THE ANNUAL SCHOOL CALENDAR, WHICH MUST BE NO LESS THAN 225 DAYS, FOR SCHOOL DISTRICTS PARTICIPATING IN THE PILOT PROGRAM; TO PRESCRIBE THE CORE CURRICULUM FOR STUDENTS IN SCHOOL DISTRICTS PARTICIPATING IN THE PILOT PROGRAM; TO REQUIRE THE BOARD TO INCREASE THE ADEQUATE EDUCATION PROGRAM ALLOTMENT TO SCHOOL DISTRICTS PARTICIPATING IN THE PILOT PROGRAM; TO AMEND SECTIONS 37-9-24, 37-13-63, 37-13-67, 37-13-91 AND 37-151-211, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

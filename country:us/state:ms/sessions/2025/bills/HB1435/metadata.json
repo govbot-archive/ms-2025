@@ -1,0 +1,229 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1435",
+  "title": "Student transfers; provide greater access to open enrollment and remove requirement for home district approval of release.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1435"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Tabled",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Education",
+      "date": "2025-02-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Owen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Owen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1435PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1435PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1435IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1435IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1435CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1435CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/HB1435_H_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/HB1435_H_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Amendment No 2 to Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/HB1435_H_Amend_02_to_Amend_01.htm",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/HB1435_H_Amend_02_to_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1435PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Owen.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1435.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 37-15-31, MISSISSIPPI CODE OF 1972, TO REMOVE THE REQUIREMENT FOR THE SCHOOL BOARD OF THE SCHOOL DISTRICT OF A CHILD'S RESIDENCE CONSENT TO THE RELEASE OF THE STUDENT FOR TRANSFER TO ANOTHER SCHOOL DISTRICT; TO ONLY REQUIRE THAT THE TRANSFEREE SCHOOL BOARD APPROVE OR REFUSE THE TRANSFER OF A STUDENT UPON RECEIVING NOTICE AND OFFICIAL MEETING OF THE BOARD TO ACT ON SUCH TRANSFER; TO AUTHORIZE THE SIBLINGS OF A LAWFULLY TRANSFERRED STUDENT TO ENROLL IN THE TRANSFEREE SCHOOL DISTRICT AT THE DISCRETION OF THEIR PARENT(S) OR LEGAL GUARDIAN(S); THAT A TRANSFER STUDENT'S ATHLETIC ELIGIBILITY SHALL BE DETERMINED IN ACCORDANCE WITH RULES AND REGULATIONS PROMULGATED BY MHSAA GOVERNING STUDENT ELIGIBILITY TO PROVIDE FOR THE ALLOCATION AND DISBURSEMENT OF FUNDS TO A RECEIVING SCHOOL DISTRICT UPON THE COMPLETION AND CERTIFICATION OF A STUDENT TRANSFER REQUEST; TO STIPULATE THAT A SCHOOL OR DISTRICT MAY NOT ACCEPT OR DENY STUDENTS FOR TRANSFER BASED ON THE STUDENT'S ABILITY OR DISABILITY; TO REQUIRE SCHOOL DISTRICTS TO PUBLISH THE NUMBER OF AVAILABLE SEATS OPEN TO TRANSFERS WITHIN THE DISTRICT AND INDIVIDUALIZED BY SCHOOL FACILITY; TO REQUIRE THE DISTRICT TO PUBLISH SUCH INFORMATION AT A REASONABLE TIME BEFORE THE START OF THE SCHOOL YEAR; TO REQUIRE DISTRICTS TO ADOPT AND PUBLISH THE PROCESSES USED TO CHOOSE STUDENTS FOR TRANSFER; TO REQUIRE THE STATE DEPARTMENT TO COLLECT AND PUBLISH STUDENT TRANSFER DATA, CATEGORIZED BY ACCEPTANCE, DENIALS AND REASONS FOR DENIALS; TO PROVIDE THAT TRANSFER AUTHORITY OF A DISTRICT TO RECEIVE OR DENY THE ACCEPTANCE OF A STUDENT REQUESTING TRANSFER INTO THE DISTRICT SHALL NOT SUPERSEDE ANY PROVISION OF AN ENFORCEABLE DESEGREGATION ORDER OR A COURT-APPROVED DESEGREGATION PLAN; TO CREATE THE STUDENT PORTABILITY AND OPEN ENROLLMENT FUND AS A SPECIAL FUND IN THE STATE TREASURY; TO PROVIDE THAT MONIES IN THE FUND SHALL BE EXPENDED BY THE STATE DEPARTMENT OF EDUCATION, UPON APPROPRIATION OF THE LEGISLATURE, FOR THE PURPOSE OF PAYING THE COST OF THE STATE PORTION OF TOTAL FUNDING FORMULA BASE-STUDENT COST FOR THE TRANSFERRING STUDENT AT THE TRANSFEREE DISTRICT'S RATE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

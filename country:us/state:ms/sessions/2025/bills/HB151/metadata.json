@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB151",
+  "title": "Utility-type vehicles and side-by-sides; authorize operation of on public nonstriped and gravel roads.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Transportation"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb151"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Transportation",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Massengill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Massengill\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0151IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0151IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0151IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Massengill.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0151.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REGULATE THE OPERATION OF UTILITY-TYPE VEHICLES (UTVS) OR SIDE-BY-SIDES ON PUBLIC NONSTRIPED AND GRAVEL ROADS WITHIN THE STATE OF MISSISSIPPI; TO DEFINE TERMS USED IN THIS ACT; TO REQUIRE THE REGISTRATION OF UTVS WITH THE DEPARTMENT OF REVENUE IN THE SAME MANNER AS PASSENGER MOTOR VEHICLES; TO REQUIRE OWNERS OF UTVS AND SIDE-BY-SIDES TO OBTAIN A LICENSE PLATE AND REGISTRATION FROM THE DEPARTMENT OF REVENUE UPON PRESENTING PROOF OF OWNERSHIP AND LIABILITY INSURANCE FOR THE UTV AND PAYMENT OF AN ANNUAL FIFTY DOLLAR REGISTRATION FEE; TO REQUIRE THE DEPARTMENT OF REVENUE TO DETERMINE THE COLOR AND DESIGN OF THE LICENSE TAGS; TO EXEMPT OWNERS FROM THE PAYMENT OF AD VALOREM PROPERTY TAXES TO THE COUNTY WHERE THE VEHICLE IS REGISTERED; TO PROVIDE FOR THE DEPOSIT AND DISTRIBUTION OF THE REGISTRATION FEES BY THE DEPARTMENT OF REVENUE AND THE STATE TREASURER; TO PROVIDE THAT THE FUNDS DISTRIBUTED TO COUNTIES SHALL BE USED FOR THE MAINTENANCE OF ROADS AND BRIDGES THEREIN; TO REQUIRE OPERATORS OF UTVS AND SIDE-BY-SIDES TO BE AT LEAST SIXTEEN YEARS OLD AND POSSESS A VALID DRIVER'S LICENSE; TO REQUIRE OPERATORS OF UTVS TO HAVE THEIR DRIVER'S LICENSE AND PROOF OF FINANCIAL RESPONSIBILITY AT ALL TIMES WHILE OPERATING UTVS AND SIDE-BY-SIDES ON THE PUBLIC ROADS OF THE STATE; TO LIMIT THE OPERATION OF UTVS AND SIDE-BY-SIDES ON PUBLIC NONSTRIPED AND GRAVEL ROADS BY A SIXTEEN-YEAR-OLD WITH ONLY A CONDITIONAL DRIVER'S LICENSE TO OPERATING THE UTV DURING DAYLIGHT HOURS WHILE ACCOMPANIED WITH A LICENSED ADULT DRIVER OVER THE AGE OF EIGHTEEN; TO PRESCRIBE THE SPECIFIC SAFETY FEATURES A UTV OR SIDE-BY-SIDE MUST BE EQUIPPED WITH TO BE REGISTERED WITH THE DEPARTMENT OF REVENUE FOR PURPOSES OF OPERATING ON PUBLIC ROADS; TO AMEND SECTIONS 63-2-1, 63-3-103, 63-15-3, 63-21-5, 63-21-9, 27-19-3, 27-19-31, 27-51-5 AND 27-51-41, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS; TO BRING FORWARD SECTION 63-15-4, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

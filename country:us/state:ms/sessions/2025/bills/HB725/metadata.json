@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB725",
+  "title": "Elections; create a procedure for a candidate to challenge his or her disqualification.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb725"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sanford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sanford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0725IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0725IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0725IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Sanford.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0725.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-299, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT AN EXECUTIVE COMMITTEE MUST RENDER A DECISION ON WHETHER THE NAME OF A CANDIDATE SHALL APPEAR ON A BALLOT WITHIN A CERTAIN TIME; TO PROVIDE THAT A CANDIDATE AGGRIEVED BY THE DECISION OF AN EXECUTIVE COMMITTEE TO NOT PLACE HIS OR HER NAME ON THE BALLOT MAY FILE A PETITION FOR JUDICIAL REVIEW TO THE CIRCUIT COURT OF THE COUNTY IN WHICH THE ELECTION OFFICIALS WHOSE DECISION IS BEING REVIEWED SITS; TO PROVIDE THE PROCESS FOR THE JUDICIAL REVIEW; TO PROVIDE THAT SUCH JUDICIAL REVIEW SHALL BE SOLE AND ONLY MANNER IN WHICH A CANDIDATE MAY APPEAL THE APPROPRIATE EXECUTIVE COMMITTEE'S DECISION TO NOT PLACE THE CANDIDATE'S NAME ON THE BALLOT; TO AMEND SECTION 23-15-359, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT AN ELECTION COMMISSION MUST RENDER A DECISION ON WHETHER THE NAME OF A CANDIDATE SHALL APPEAR ON A BALLOT WITHIN A CERTAIN TIME; TO PROVIDE THAT A CANDIDATE AGGRIEVED BY THE DECISION OF AN ELECTION COMMISSION TO NOT PLACE HIS OR HER NAME ON THE BALLOT MAY FILE A PETITION FOR JUDICIAL REVIEW TO THE CIRCUIT COURT OF THE COUNTY IN WHICH THE ELECTION OFFICIALS WHOSE DECISION IS BEING REVIEWED SITS; TO PROVIDE THE PROCESS FOR THE JUDICIAL REVIEW; TO PROVIDE THAT SUCH JUDICIAL REVIEW SHALL BE SOLE AND ONLY MANNER IN WHICH A CANDIDATE MAY APPEAL THE APPROPRIATE EXECUTIVE COMMITTEE'S DECISION TO NOT PLACE THE CANDIDATE'S NAME ON THE BALLOT; TO BRING FORWARD SECTIONS 23-15-961 AND 23-15-963, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1514",
+  "title": "Contract lobbyists; prohibit agencies, governing authorities and universities and colleges from hiring with public funds.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1514"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Owen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Owen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1514IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1514IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1514IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Owen.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1514.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE NEW SECTION 5-8-27, MISSISSIPPI CODE OF 1972, TO PROHIBIT STATE AGENCIES AND GOVERNING AUTHORITIES FROM EXPENDING PUBLIC FUNDS TO PAY CONTRACT LOBBYISTS; TO PROVIDE THAT A COMMUNITY OR JUNIOR COLLEGE MAY NOT EXPEND PUBLIC FUNDS TO PAY ANY PERSON TO PERFORM CONTRACT LOBBYING; TO AMEND SECTION 5-8-3, MISSISSIPPI CODE OF 1972, TO DEFINE ADDITIONAL TERMS USED UNDER THE LOBBYING LAW REFORM ACT OF 1994; TO AMEND SECTION 27-104-7, MISSISSIPPI CODE OF 1972, TO DELETE CONTRACTS FOR LEGISLATIVE ADVOCACY SERVICES FROM THE VARIOUS TYPES OF CONTRACTS SUBJECT TO OVERSIGHT BY THE PUBLIC PROCUREMENT REVIEW BOARD; TO BRING FORWARD SECTION 5-8-7, MISSISSIPPI CODE OF 1972, WHICH EXEMPTS CERTAIN PERSONS FROM THE LOBBYING LAWS, FOR THE PURPOSE OF POSSIBLE AMENDMENT; TO AMEND SECTION 5-8-13, MISSISSIPPI CODE OF 1972, WHICH PROHIBITS LOBBYISTS AND LOBBYISTS' CLIENTS FROM PARTICIPATING IN CERTAIN ACTS, TO CONFORM TO THE PROVISIONS OF THIS ACT; TO BRING FORWARD SECTION 37-101-15, MISSISSIPPI CODE OF 1972, WHICH PROHIBITS EMPLOYEES OR AGENTS REPRESENTING THE SEPARATE STATE INSTITUTIONS OF HIGHER LEARNING FROM APPEARING BEFORE THE LEGISLATURE EXCEPT UPON ORDER OF THE BOARD OF TRUSTEES OF STATE INSTITUTIONS OF HIGHER LEARNING OR UPON THE REQUEST OF THE LEGISLATURE, FOR PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

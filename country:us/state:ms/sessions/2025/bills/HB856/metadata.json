@@ -1,0 +1,408 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB856",
+  "title": "Pharmacy Practice Act; extend repealer on and make various changes to.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb856"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-02-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Returned For Concurrence",
+      "date": "2025-03-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Decline to Concur/Invite Conf",
+      "date": "2025-03-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conferees Named Creekmore IV,Yancey,Hines",
+      "date": "2025-03-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conferees Named Bryan,Parks,Wiggins",
+      "date": "2025-03-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Filed",
+      "date": "2025-03-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Filed",
+      "date": "2025-03-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Adopted",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Conference Report Adopted",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered (Creekmore IV, Felsher)",
+      "date": "2025-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Tabled",
+      "date": "2025-04-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-04-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-04-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Approved by Governor",
+      "date": "2025-04-23T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Creekmore IV",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0856SG.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0856SG.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0856IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0856IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed the lower",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0856PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0856PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment Report for House Bill No.  856",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/Amendment_Report_for_HB0856.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/Amendment_Report_for_HB0856.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/HB0856_H_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/HB0856_H_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB0856_S_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB0856_S_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Amendment No 1 to Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB0856_S_Amend_01_to_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB0856_S_Amend_01_to_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0856SG.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0856.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REENACT SECTIONS 73-21-71 THROUGH 73-21-87, 73-21-91, 73-21-93, AND 73-21-97 THROUGH 73-21-129, MISSISSIPPI CODE OF 1972, WHICH COMPRISE THE MISSISSIPPI PHARMACY PRACTICE ACT; TO AMEND SECTION 73-21-69, MISSISSIPPI CODE OF 1972, TO EXTEND THE DATE OF THE REPEALER ON THE MISSISSIPPI PHARMACY PRACTICE ACT; TO AMEND REENACTED SECTION 73-21-71, MISSISSIPPI CODE OF 1972, TO CLARIFY THE CODE SECTIONS THAT COMPRISE THE MISSISSIPPI PHARMACY PRACTICE ACT; TO AMEND REENACTED SECTION 73-21-73, MISSISSIPPI CODE OF 1972, TO REVISE, ADD AND DELETE CERTAIN DEFINITIONS; TO AMEND REENACTED SECTION 73-21-79, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE BOARD OF PHARMACY TO DELEGATE POWERS TO THE EXECUTIVE DIRECTOR OF THE BOARD; TO AMEND REENACTED SECTION 73-21-83, MISSISSIPPI CODE OF 1972, TO CLARIFY THE BOARD'S AUTHORITY TO REGULATE MANUFACTURING OF DRUGS, AND PROVIDE THAT THE BOARD WILL REGULATE PHARMACY SERVICES ADMINISTRATIVE ORGANIZATIONS; TO AMEND REENACTED SECTION 73-21-85, MISSISSIPPI CODE OF 1972, TO CLARIFY A REFERENCE TO PHARMACY SCHOOLS IN MISSISSIPPI; TO AMEND REENACTED SECTION 73-21-91, MISSISSIPPI CODE OF 1972, TO INCREASE THE AMOUNT OF THE SURCHARGE ON A LICENSE RENEWAL FEE TO FUND AN IMPAIRED PHARMACISTS OR PHARMACY STUDENTS PROGRAM; TO CLARIFY THAT THE BOARD DOES NOT GIVE THE LICENSURE EXAM BUT APPROVES IT; TO INCLUDE PHARMACY SERVICES ADMINISTRATIVE ORGANIZATIONS IN THE RENEWAL LICENSE FEE PROVISIONS; TO AMEND REENACTED SECTION 73-21-93, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING PROVISION; TO AMEND REENACTED SECTION 73-21-97, MISSISSIPPI CODE OF 1972, AS AMENDED BY SENATE BILL NO. 2699, 2025 REGULAR SESSION, TO CLARIFY THAT THE BOARD MAY IMPOSE A MONETARY PENALTY AGAINST A LICENSEE; TO INCLUDE INTERNS/EXTERNS, PHARMACY TECHNICIANS, REGISTRANTS AND PERMIT HOLDERS IN THE DISCIPLINARY PROVISIONS OF THE BOARD; TO AMEND REENACTED SECTION 73-21-99, MISSISSIPPI CODE OF 1972, TO INCLUDE REGISTRANTS IN THE DISCIPLINARY PROVISIONS OF THE BOARD; TO EXEMPT MEETINGS OF THE INVESTIGATIONS REVIEW COMMITTEE FROM THE OPEN MEETINGS ACT AND EXEMPT MINUTES OF THE MEETINGS OF THE COMMITTEE FROM THE PUBLIC RECORDS ACT; TO AUTHORIZE THE BOARD TO ISSUE SUBPOENAS FOR THE PURPOSE OF CONDUCTING INVESTIGATIONS TO OBTAIN PAPERS, DOCUMENTS, PRESCRIPTIONS OR ANY OTHER RECORDS DEEMED RELEVANT TO AN INVESTIGATION; TO PROVIDE THAT ALL RECORDS OF INVESTIGATION SHALL BE KEPT CONFIDENTIAL AND SHALL NOT BE SUBJECT TO DISCOVERY OR SUBPOENA; TO AUTHORIZE THE BOARD TO ORDER SUMMARY SUSPENSION OF AN INDIVIDUAL'S LICENSE OR REGISTRATION OR A PERMIT OF A FACILITY WITHOUT A HEARING IF THE BOARD DETERMINES THAT THERE IS AN IMMEDIATE DANGER TO THE PUBLIC; TO AMEND REENACTED SECTION 73-21-101, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT IF A BOARD ORDER IS APPEALED, THE APPEAL WILL ACT AS A SUPERSEDEAS AS TO ANY MONETARY PENALTY, BUT NO SUCH PERSON SHALL BE ALLOWED TO PRACTICE PHARMACY IN VIOLATION OF ANY DISCIPLINARY ORDER WHILE THE APPEAL IS PENDING; TO AMEND REENACTED SECTION 73-21-103, MISSISSIPPI CODE OF 1972, TO REMOVE THE MINIMUM AMOUNT OF MONETARY PENALTIES AUTHORIZED BY THE BOARD; TO PROVIDE THAT VIOLATIONS MAY BE ASSESSED BEGINNING WITH THE DATE THAT THE OFFENDER FIRST CONDUCTED BUSINESS IN THE STATE; TO AMEND REENACTED SECTION 73-21-105, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT ALL ENTITIES INVOLVED IN THE DRUG SUPPLY CHAIN MUST BE REGISTERED WITH THE BOARD; TO PROVIDE THAT PERMITS MAY BE ISSUED FOR UP TO A TRIENNIAL PERIOD AND TO INCREASE THE MAXIMUM FEE FOR SUCH PERMITS; TO AMEND REENACTED SECTION 73-21-106, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT ANY PHARMACY LOCATED OUTSIDE THIS STATE THAT PERFORMS ANY SERVICES INCLUDED IN THE DEFINITION OF THE PRACTICE OF PHARMACY FOR RESIDENTS OF THIS STATE SHALL BE CONSIDERED A NONRESIDENT PHARMACY AND MUST BE PERMITTED BY THE BOARD; TO AMEND REENACTED SECTION 73-21-107, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE BOARD TO ENTER AND INSPECT ANY FACILITY IDENTIFIED IN THE SUPPLY CHAIN THAT SHIPS, OR CAUSES TO BE SHIPPED, OR RECEIVES ANY CONTROLLED SUBSTANCES OR PRESCRIPTION OR LEGEND DRUGS OR DEVICES; TO AMEND REENACTED SECTION 73-21-108, MISSISSIPPI CODE OF 1972, TO CLARIFY THAT ENTITIES LOCATED IN THIS STATE OR OUTSIDE OF THIS STATE THAT PROVIDE ANY HOME MEDICAL EQUIPMENT TO PATIENTS IN THIS STATE MUST BE PERMITTED BY THE BOARD; TO AMEND REENACTED SECTION 73-21-115, MISSISSIPPI CODE OF 1972, TO DELETE PROVISIONS SPECIFYING THE FORMAT AND CONTENT OF PRESCRIPTION FORMS; TO AMEND REENACTED SECTION 73-21-117, MISSISSIPPI CODE OF 1972, TO DELETE REQUIREMENTS FOR PHARMACISTS TO KEEP CERTAIN RECORDS ABOUT DISPENSING BIOLOGICAL PRODUCTS AND COMMUNICATING THAT INFORMATION TO THE PRESCRIBER; TO AMEND REENACTED SECTION 73-21-124, MISSISSIPPI CODE OF 1972, AS AMENDED BY HOUSE BILL NO. 1463, 2025 REGULAR SESSION, TO MAKE A MINOR, NONSUBSTANTIVE CHANGE; TO AMEND REENACTED SECTION 73-21-125, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT REFERENCES TO COMMUNITY PHARMACIES WILL INSTEAD BE TO CHARITY PHARMACIES; TO AMEND REENACTED SECTION 73-21-126, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE BOARD SHALL ISSUE AND RENEW LICENSES AND PERMITS FOR BOTH IN- AND OUT-OF-STATE PERSONS, BUSINESSES AND ENTITIES OWNING OR SHIPPING INTO, WITHIN OR OUT OF THE STATE; TO AUTHORIZE THE BOARD TO USE AN OUTSIDE AGENCY TO ACCREDIT ALL PERSONS, BUSINESSES AND FACILITIES LICENSED OR PERMITTED WITH THE BOARD; TO AMEND REENACTED SECTION 73-21-127, MISSISSIPPI CODE OF 1972, TO CLARIFY CERTAIN PROVISIONS RELATING TO THE PRESCRIPTION MONITORING PROGRAM; TO AMEND REENACTED SECTION 73-21-127.1, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE PRESCRIPTION MONITORING PROGRAM SHALL PROVIDE A REPORT TO THE LEGISLATURE UPON REQUEST THAT INDICATES THE NUMBER OF OPIOID PRESCRIPTIONS THAT WERE PROVIDED TO PATIENTS DURING THAT YEAR, INSTEAD OF PROVIDING AN ANNUAL REPORT; TO AMEND REENACTED SECTION 73-21-129, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT ANY ENTITY ASSISTING WITH THE RETURN OF OUTDATED DRUGS TO A MANUFACTURER ON BEHALF OF A PHARMACY SHALL REGISTER WITH THE BOARD AND HAVE A PERMIT; TO REPEAL SECTION 73-21-89, MISSISSIPPI CODE OF 1972, WHICH PROVIDED THAT A LICENSE TO PRACTICE PHARMACY WOULD BE ISSUED TO PERSONS PRESENTING PROOF OF GRADUATION FROM THE UNIVERSITY OF MISSISSIPPI SCHOOL OF PHARMACY BEFORE A CERTAIN DATE, AND SECTION 73-21-95, MISSISSIPPI CODE OF 1972, WHICH ABOLISHED THE ASSISTANT PHARMACIST LICENSE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

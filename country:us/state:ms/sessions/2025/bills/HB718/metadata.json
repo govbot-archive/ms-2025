@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB718",
+  "title": "Opioid use disorder; require substance use disorder facilities to provide pregnant women with onsite access to certain treatments.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb718"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Summers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Summers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0718IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0718IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0718IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Summers.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0718.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE EACH SUBSTANCE USE DISORDER FACILITY THAT PROVIDES TREATMENT FOR OPIOID USE DISORDER TO PREGNANT WOMEN TO PROVIDE ONSITE ACCESS TO AT LEAST ONE FORM OF FDA-APPROVED OPIOID AGONIST TREATMENT; TO DEFINE THE TERM \"SUBSTANCE USE DISORDER FACILITY\" AS A FACILITY OR PROGRAM OPERATED OR CERTIFIED BY THE STATE DEPARTMENT OF MENTAL HEALTH THAT PROVIDES TREATMENT TO PERSONS WITH SUBSTANCE USE DISORDERS; TO DEFINE THE TERM \"ONSITE ACCESS\" AS DELIVERY OF THE TREATMENT TO THE PATIENT AT THE LOCATION OF THE SUBSTANCE USE DISORDER FACILITY; TO REQUIRE, FROM AND AFTER JULY 1, 2026, EACH SUBSTANCE USE DISORDER FACILITY SUBJECT TO THE REQUIREMENTS OF THIS ACT THAT IS CERTIFIED BY THE DEPARTMENT TO SUBMIT TO THE DEPARTMENT ON ITS INITIAL CERTIFICATION APPLICATION OR ITS CERTIFICATION RENEWAL APPLICATION AN ATTESTATION AS TO WHETHER IT IS COMPLYING WITH THE REQUIREMENTS OF THIS ACT; TO DIRECT THE DEPARTMENT TO MONITOR COMPLIANCE BY SUBSTANCE USE DISORDER FACILITIES WITH THE REQUIREMENTS OF THIS ACT TO ENSURE CONTINUED ACCESS TO OPIOID USE DISORDER TREATMENT FOR PREGNANT WOMEN, AND TO MAKE CERTAIN REPORTS ANNUALLY TO THE PUBLIC HEALTH COMMITTEES OF THE HOUSE AND SENATE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB777",
+  "title": "\"Mississippi Children's Assessment and Mental Health Opportunity (CAMHED) Act of 2025\"; create to require screenings and assessments in all public schools.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb777"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rosebud",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rosebud\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0777IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0777IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0777IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Rosebud.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0777.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI CHILDREN'S ASSESSMENT AND MENTAL HEALTH EVALUATION OPPORTUNITY (CAMHEO) ACT OF 2025, FOR THE PURPOSE OF PROVIDING MENTAL HEALTH ASSESSMENTS AND SCREENINGS TO PUBLIC SCHOOL STUDENTS IN KINDERGARTEN THROUGH GRADE 12; TO PROVIDE LEGISLATIVE FINDINGS; TO REQUIRE THE STATE BOARD OF EDUCATION AND THE MISSISSIPPI DEPARTMENT OF MENTAL HEALTH TO DEVELOP THE FRAMEWORK AND GUIDELINES FOR USE BY PUBLIC SCHOOLS IN PROVIDING COMPREHENSIVE, COORDINATED MENTAL HEALTH PREVENTION, SCREENINGS AND ASSESSMENTS, EARLY INTERVENTION AND TREATMENT SERVICES FOR PUBLIC SCHOOL STUDENTS; TO PRESCRIBE THE MINIMUM REQUIREMENTS FOR THE FRAMEWORK AND GUIDELINES; TO CREATE THE CHILDREN'S MENTAL HEALTH PARTNERSHIP, WHICH SHALL BE RESPONSIBLE FOR DEVELOPING THE ASSESSMENTS AND SCREENERS TO BE USED BY CERTIFIED SCHOOL EMPLOYEES TO DETECT ANY MENTAL HEALTH DEFICIENCIES IN STUDENTS; TO PRESCRIBE THE COMPOSITION OF THE PARTNERSHIP; TO REQUIRE THE STATE BOARD OF EDUCATION, BEFORE THE BEGINNING OF THE 2026-2027 SCHOOL YEAR, TO DEVELOP AND IMPLEMENT A POLICY REQUIRING ALL PUBLIC SCHOOL DISTRICTS TO PROVIDE MENTAL HEALTH SCREENINGS AND ASSESSMENTS TO STUDENTS IN KINDERGARTEN THROUGH GRADE 12, WHO EXHIBIT SIGNS OF MENTAL DISTRESS AND INCAPACITY; TO PRESCRIBE THE MINIMUM REQUIREMENTS OF THE POLICY CONTENT; TO REQUIRE EVERY PUBLIC SCHOOL DISTRICT TO DEVELOP A POLICY FOR INCORPORATING SOCIAL AND EMOTIONAL DEVELOPMENT INTO THE DISTRICT'S EDUCATIONAL PROGRAM BEFORE THE BEGINNING OF THE 2026-2027 SCHOOL YEAR; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1376",
+  "title": "Hemp beverages; legalize the manufacture and sale of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1376"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Zuber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Zuber\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1376IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1376IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1376IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Zuber.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1376.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 67-3-1, 67-3-3, 67-3-5, 67-3-7, 67-3-9, 67-3-13, 67-3-15, 67-3-17, 67-3-19, 67-3-22, 67-3-25, 67-3-27, 67-3-28, 67-3-29, 67-3-41, 67-3-45, 67-3-46, 67-3-48, 67-3-48.1, 67-3-49, 67-3-51, 67-3-52, 67-3-53, 67-3-54, 67-3-55, 67-3-57, 67-3-59, 67-3-61, 67-3-63, 67-3-65, 67-3-67, 67-3-69, 67-3-70, 67-3-73, 67-3-74, 67-1-5, 67-1-18, 67-1-51, 67-1-51.1, 67-1-72, 67-7-3, 67-7-5, 67-7-7, 67-7-9, 67-7-11, 67-9-1, 27-65-241, 27-71-301, 27-71-303, 27-71-307, 27-71-311, 27-71-315, 27-71-317, 27-71-325, 27-71-327, 27-71-333, 27-71-335, 27-71-345, 27-71-349, 27-71-509, 45-9-101 AND 97-5-49, MISSISSIPPI CODE OF 1972, TO LEGALIZE THE MANUFACTURE AND SALE OF HEMP BEVERAGES, TO BE REGULATED IN THE SAME MANNER AS BEER, LIGHT WINE AND LIGHT SPIRIT PRODUCTS, COLLECTIVELY TO BE REFERRED TO AS \"LIGHT INTOXICATING BEVERAGES\"; TO LEVY PRIVILEGE TAXES ON PERSONS ENGAGED IN THE BUSINESS OF SELLING HEMP BEVERAGES AND INCREASE THE AMOUNT OF THE CURRENT PRIVILEGE TAXES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2733",
+  "title": "NPLEx; require manufacturers of certain pseudoephedrine or ephedrine products to pay fees to support the administration of.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2733"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare;Finance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fillingane",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fillingane\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2733IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2733IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2733IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Fillingane.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2733.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 73-21-124, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT AS OF OCTOBER 1, 2025, ANY MANUFACTURER OF ANY LAWFUL PSEUDOEPHEDRINE OR EPHEDRINE PRODUCT THAT IS SOLD IN OR INTO THE STATE MUST PAY MONTHLY FEES TO THE NATIONAL ASSOCIATION OF DRUG DIVERSION INVESTIGATORS TO SUPPORT THE ADMINISTRATION OF THE NATIONAL PRECURSOR LOG EXCHANGE (NPLEX); TO PROVIDE THAT THE NATIONAL ASSOCIATION OF DRUG DIVERSION INVESTIGATORS SHALL SET SUCH FEES; TO REQUIRE MANUFACTURERS REQUIRED TO PAY SUCH FEES TO PROVIDE, AT THE REQUEST OF THE MISSISSIPPI STATE BOARD OF PHARMACY, WRITTEN DOCUMENTATION DEMONSTRATING PAYMENT OF THE FEES; TO CLARIFY PROVISIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

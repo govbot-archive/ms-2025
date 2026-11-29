@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2683",
+  "title": "CON; remove requirement for and delete moratorium on issuance for certain facilities, reform and organize.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2683"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Blackwell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Blackwell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2683IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2683IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2683IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Blackwell.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2683.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 41-7-173, MISSISSIPPI CODE OF 1972, TO INCREASE THE CAPITAL EXPENDITURE THRESHOLD FOR MAJOR MEDICAL EQUIPMENT, FOR CLINICAL SERVICES AND FOR NONCLINICAL SERVICES AND TO ADD A PROVISION FOR ANNUAL ADJUSTMENT OF SUCH THRESHOLDS BASED ON THE CONSUMER PRICE INDEX (CPI); TO REMOVE PSYCHIATRIC HOSPITALS, CHEMICAL DEPENDENCY HOSPITALS, END-STAGE RENAL DISEASE (ESRD) FACILITIES, INTERMEDIATE CARE FACILITIES, INTERMEDIATE CARE FACILITIES FOR INDIVIDUALS WITH INTELLECTUAL DISABILITIES AND PSYCHIATRIC RESIDENTIAL TREATMENT FACILITIES FROM THE REQUIREMENTS OF THE HEALTH CARE CERTIFICATE OF NEED LAW; TO CLARIFY THE DEFINITION OF AMBULATORY SURGICAL FACILITY; TO AMEND SECTION 41-7-191, MISSISSIPPI CODE OF 1972, TO REDUCE THE PERIOD IN WHICH A HEALTH CARE FACILITY MAY CEASE TO OPERATE WITHOUT REQUIRING A CERTIFICATE OF NEED TO REOPEN; TO DELETE THE MORATORIUM ON THE ISSUANCE OF CERTIFICATES OF NEED FOR SKILLED NURSING FACILITIES AND INTERMEDIATE CARE FACILITIES OR FOR THE CONVERSION OF VACANT HOSPITAL BEDS TO PROVIDE SKILLED OR INTERMEDIATE NURSING HOME CARE; TO REMOVE THE MORATORIUM ON THE ISSUANCE OF CERTIFICATES OF NEED FOR HOME HEALTH AGENCIES ESTABLISHED WITHIN OR BY A HOSPITAL; TO PROVIDE THAT A CERTAIN LONG-TERM CARE HOSPITAL IN HARRISON COUNTY MAY NOT PARTICIPATE IN THE MEDICAID PROGRAM EXCEPT AS A CROSSOVER ENROLLED PROVIDER; TO PROVIDE THAT THE REPAIR OR REBUILDING OF CERTAIN HEALTH CARE FACILITIES THAT SUSTAIN SIGNIFICANT DAMAGE FROM A NATURAL DISASTER MUST BE WITHIN FIVE (5) MILES OF THE PRE-DISASTER LOCATION OF THE CAMPUS OF THE DAMAGED HEALTH CARE FACILITY; AND TO CONFORM TO THE PROVISIONS OF THIS ACT; TO CREATE NEW SECTIONS 41-7-191.1, 41-7-191.2, 41-7-191.3, 41-7-191.4 AND 41-7-191.5, MISSISSIPPI CODE OF 1972, TO ORGANIZE VARIOUS PROVISIONS OF THE HEALTH CARE CERTIFICATE OF NEED LAW INTO SEPARATE CODE SECTIONS; TO AMEND SECTION 41-7-197, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT ANY PARTY REQUESTING A HEARING ON AN APPLICATION FOR A HEALTH CARE CERTIFICATE OF NEED WHO DOES NOT PREVAIL AT THE HEARING SHALL PAY ALL ATTORNEY, CONSULTANT AND OTHER FEES; TO PROVIDE THAT SUCH HEARINGS SHALL BE BASED ON THE DISCRETION OF THE STATE DEPARTMENT OF HEALTH WITH NO JUDICIAL REVIEW FOLLOWING HEARING DETERMINATIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

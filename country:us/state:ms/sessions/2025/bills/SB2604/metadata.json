@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2604",
+  "title": "School athletics and extracurricular activities; require SBE to review and recommend revisions for administration of.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2604"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "DeBar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeBar\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2604IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2604IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2604IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/DeBar.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2604.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO IMPOSE CONDITIONS ON A SCHOOL BOARD'S AUTHORITY TO REGULATE ATHLETICS AND EXTRACURRICULAR ACTIVITIES AND TO EXPEND FUNDS FOR CERTAIN PURPOSES; TO PROVIDE FOR THE CREATION OF A SPECIAL COMMITTEE CONSISTING OF THREE MEMBERS OF THE STATE BOARD OF EDUCATION AND FOUR LEGISLATIVE APPOINTEES TO STUDY THE OVERSIGHT AND REGULATION OF SCHOOL ATHLETICS AND EXTRACURRICULAR ACTIVITIES AND TO DECIDE, BY JANUARY 1, 2026, WHETHER THE REGULATION SHALL BE ACCOMPLISHED BY A PRIVATE NOT-FOR-PROFIT CORPORATION CREATED BY THE SEVEN-MEMBER COMMITTEE OR BY ANY NOT-FOR-PROFIT CORPORATION CURRENTLY INVOLVED IN THE REGULATION OF SCHOOL ATHLETICS AND EXTRACURRICULAR ACTIVITIES; TO RESTRICT THE SCHOOL BOARD'S AUTHORITY TO PAY FUNDS UNDER THEIR CONTROL TO ORGANIZATIONS THAT CURRENTLY REGULATE SCHOOL ATHLETICS AND EXTRACURRICULAR ACTIVITIES; TO PROHIBIT ANY SUCH NOT-FOR-PROFIT ESTABLISHED FOR THE PURPOSE OF REGULATING PUBLIC HIGH SCHOOL ATHLETICS AND EXTRACURRICULAR ACTIVITIES FROM DENYING MEMBER SCHOOLS FROM COMPETING AGAINST NONMEMBER SCHOOLS WHEN IT IS THE DESIRE OF SAID SCHOOLS TO COMPETE ONE AGAINST THE OTHER; TO AMEND SECTION 37-7-301, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2468",
+  "title": "Free to Speak Law; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education",
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2468"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "England",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"England\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2468IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2468IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2468IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/England.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2468.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE FREE TO SPEAK LAW; TO DEFINE TERMS; TO PROVIDE THAT AN EMPLOYEE OF A PUBLIC SCHOOL, COMMUNITY COLLEGE OR UNIVERSITY SHALL NOT ADDRESS AN UNEMANCIPATED MINOR STUDENT BY A NAME OTHER THAN THE STUDENT'S LEGAL NAME OR BY A PRONOUN OR TITLE THAT IS INCONSISTENT WITH THE STUDENT'S SEX WITHOUT THE WRITTEN PERMISSION OF A STUDENT'S PARENT OR GUARDIAN; TO PROVIDE THAT AN EMPLOYEE OF A PUBLIC SCHOOL, COMMUNITY COLLEGE OR UNIVERSITY, SHALL NOT BE SUBJECT TO AN ADVERSE EMPLOYMENT ACTION FOR DECLINING TO ADDRESS A PERSON USING A NAME OTHER THAN THE PERSON'S LEGAL NAME OR BY A PRONOUN OR TITLE THAT IS INCONSISTENT WITH THE PERSON'S SEX OR FOR DECLINING TO IDENTIFY HIS OR HER PRONOUNS; TO PROVIDE THAT A STUDENT OF A PUBLIC SCHOOL, COMMUNITY COLLEGE OR UNIVERSITY SHALL NOT BE SUBJECT TO ANY DISCIPLINARY ACTION FOR DECLINING TO ADDRESS A PERSON USING A NAME OTHER THAN THE PERSON'S LEGAL NAME OR BY A PRONOUN OR TITLE THAT IS INCONSISTENT WITH THE PERSON'S SEX OR FOR DECLINING TO IDENTIFY HIS OR HER PRONOUNS. AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

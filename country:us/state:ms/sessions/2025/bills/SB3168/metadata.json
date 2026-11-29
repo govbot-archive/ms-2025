@@ -1,0 +1,164 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB3168",
+  "title": "Data center enterprises; revise certain definitions and other provisions relating to tax exemptions.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance",
+    "State Affairs",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb3168"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Finance",
+      "date": "2025-02-24T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-02-25T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To State Affairs;Ways and Means",
+      "date": "2025-02-28T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Harkins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Harkins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/3100-3199/SB3168PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/3100-3199/SB3168PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/3100-3199/SB3168IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/3100-3199/SB3168IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/3100-3199/SB3168PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Harkins.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB3168.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 57-113-21, MISSISSIPPI CODE OF 1972, TO REVISE THE DEFINITIONS OF CERTAIN TERMS FOR PURPOSES OF THE SALES, USE AND FRANCHISE TAX EXEMPTIONS FOR DATA CENTER ENTERPRISES; TO AMEND SECTION 57-113-23, MISSISSIPPI CODE OF 1972, TO REVISE THE REQUIRED CONTENTS OF THE APPLICATION TO BE SUBMITTED BY BUSINESS ENTERPRISES SEEKING THE EXEMPTIONS; TO PROVIDE THAT A BUSINESS ENTERPRISE SHALL AUTOMATICALLY BE ELIGIBLE FOR UP TO TWO TEN-YEAR EXTENSIONS OF THE TAX EXEMPTIONS FOR A QUALIFYING ADDITION OR EXPANSION, INCLUDING HARDWARE REPLACEMENT, TO A DATA CENTER; TO AMEND SECTION 57-113-25, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A BUSINESS ENTERPRISE HAS 60 DAYS FROM THE DATE OF NOTICE OF NONCOMPLIANCE TO REMEDY THE NONCOMPLIANCE BEFORE FORFEITING ITS TAX-EXEMPT STATUS, SUBJECT TO ANY PENALTIES PROVIDED IN MISSISSIPPI DEVELOPMENT AUTHORITY RULES AND REGULATIONS; TO PROVIDE THAT A BUSINESS ENTERPRISE SEEKING AN EXTENSION OF THE TAX EXEMPTIONS BASED ON A QUALIFYING ADDITION OR EXPANSION TO A DATA CENTER SHALL APPLY DIRECTLY TO THE DEPARTMENT OF REVENUE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

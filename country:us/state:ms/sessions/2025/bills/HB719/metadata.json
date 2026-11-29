@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB719",
+  "title": "Mississippi Department of Environmental Quality; require to evaluate toxic air pollutants and revise air quality standards.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Conservation and Water Resources"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb719"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Conservation and Water Resources",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Summers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Summers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0719IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0719IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0719IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Summers.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0719.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THE MISSISSIPPI DEPARTMENT OF ENVIRONMENTAL QUALITY TO ESTABLISH A LIST OF CERTAIN TOXIC AIR POLLUTANTS AND CONTAMINANTS THAT MAY CAUSE THE PUBLIC, ESPECIALLY INFANTS AND CHILDREN, TO BE SUSCEPTIBLE TO ILLNESS; TO REQUIRE THE DEPARTMENT TO REVIEW AND REVISE ANY CONTROL MEASURES ADOPTED FOR THE TOXIC AIR POLLUTANTS AND CONTAMINANTS IDENTIFIED ON SUCH LIST WITHIN TWO YEARS OF THE ESTABLISHMENT OF THE LIST; TO REQUIRE THE DEPARTMENT TO PREPARE A REPORT ON THE NEED FOR RULES OR REGULATIONS FOR UP TO FIVE OF THOSE TOXIC AIR POLLUTANTS AND CONTAMINANTS FOR WHICH NO CONTROL MEASURES HAVE BEEN PREVIOUSLY ADOPTED WITHIN THREE YEARS OF THE ESTABLISHMENT OF SUCH LIST; TO REQUIRE THE DEPARTMENT TO ADOPT WITHIN THAT SAME THREE-YEAR TIMEFRAME ANY NEW CONTROL MEASURES TO REDUCE EXPOSURE TO THOSE TOXIC AIR POLLUTANTS AND CONTAMINANTS TO PROTECT PUBLIC HEALTH, PARTICULARLY THE HEALTH OF INFANTS AND CHILDREN; TO REQUIRE THE DEPARTMENT TO ANNUALLY EVALUATE AT LEAST FIFTEEN TOXIC AIR POLLUTANTS AND CONTAMINANTS IDENTIFIED OR DESIGNATED BY THE DEPARTMENT AND PROVIDE THRESHOLD EXPOSURE LEVELS AND NONTHRESHOLD HEALTH VALUES FOR THOSE TOXIC AIR POLLUTANTS AND CONTAMINANTS; TO REQUIRE THE DEPARTMENT TO PREPARE A REPORT ON THE NEED FOR REGULATIONS FOR UP TO FIVE OF THE TOXIC AIR POLLUTANTS AND CONTAMINANTS CONTAINED ON SUCH LIST FOR WHICH NO CONTROL MEASURES HAVE BEEN PREVIOUSLY ADOPTED, OR FOR AT LEAST FIVE OF THE TOXIC AIR POLLUTANTS AND CONTAMINANTS IF MORE THAN FIVE TOXIC AIR POLLUTANTS AND CONTAMINANTS HAVE BEEN IDENTIFIED; TO REQUIRE THE DEPARTMENT TO PROMULGATE RULES AND REGULATIONS TO REDUCE EMISSIONS AND AIRBORNE LEVELS OF SUCH TOXIC AIR POLLUTANTS AND CONTAMINANTS TO COMPLY WITH CERTAIN STANDARDS;   TO PROVIDE THAT THE DEPARTMENT SHALL, WITH THE PARTICIPATION OF, AND IN CONSULTATION WITH, AFFECTED SOURCES, THE INTERESTED PUBLIC, AND A DIVERSE GROUP OF EXPERTS, PREPARE A REPORT ON THE NEED AND APPROPRIATE DEGREE OF REGULATION FOR EACH SUBSTANCE WHICH THE DEPARTMENT HAS DETERMINED TO BE A TOXIC AIR POLLUTANT OR CONTAMINANT; TO PROVIDE CERTAIN REQUIREMENTS FOR SUCH REPORT; TO PROVIDE THAT SUCH REPORT AND RELEVANT COMMENTS RECEIVED DURING CONSULTATION WITH AFFECTED SOURCES AND THE PUBLIC SHALL BE MADE AVAILABLE FOR PUBLIC REVIEW AND COMMENT AT LEAST FORTY-FIVE DAYS PRIOR TO A PUBLIC HEARING; TO BRING FORWARD SECTIONS 49-2-31, 49-17-19, 49-17-21, 49-17-25, 49-17-27, 49-17-29, 49-17-31, 49-17-33, 49-17-34 AND 49-17-35, MISSISSIPPI CODE OF 1972, WHICH RELATE TO RISK ASSESSMENT, AIR QUALITY STANDARDS, PUBLIC NOTICE OF EMERGENCY, ADOPTION OF REGULATIONS AND PUBLIC HEARINGS, FOR PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

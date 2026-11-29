@@ -1,0 +1,210 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2750",
+  "title": "DMH; require to promulgate performance standards and perform periodic audits to assess community mental health centers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2750"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Tabled",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Referred To Public Health and Human Services;Accountability, Efficiency, Transparency",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2750PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2750PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2750IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2750IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2750CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2750CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2750PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2750.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 41-4-7, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT THE DEPARTMENT OF MENTAL HEALTH SHALL DEVELOP AND PROMULGATE A RATING SCALE WITH PERFORMANCE STANDARDS TO USE IN PERFORMANCE AUDITS OF COMMUNITY MENTAL HEALTH CENTERS; TO REQUIRE THE DEPARTMENT TO DEVELOP AND PROMULGATE THE PERFORMANCE STANDARDS BY JUNE 30, 2026; TO PROVIDE THAT THE DEPARTMENT SHALL BEGIN CONDUCTING PERFORMANCE AUDITS DURING FISCAL YEAR 2027; TO REQUIRE THE DEPARTMENT TO PERFORM A PERFORMANCE AUDIT OF EACH COMMUNITY MENTAL HEALTH CENTER AT LEAST ONCE EVERY TWO YEARS; TO PROVIDE THAT THE DEPARTMENT SHALL PLACE ON A SIX-MONTH PROBATIONARY PERIOD REGIONAL COMMISSIONS OR COMMUNITY MENTAL HEALTH CENTERS THAT DO NOT ACHIEVE A PASSING SCORE ON A PERFORMANCE AUDIT; TO PROVIDE THAT IF THE COMMUNITY MENTAL HEALTH CENTER DOES NOT ACHIEVE A PASSING SCORE ON THE PERFORMANCE AUDIT AFTER THE PROBATIONARY PERIOD, THE REGIONAL COMMISSION SHALL REPLACE THE COMMUNITY MENTAL HEALTH CENTER'S EXECUTIVE DIRECTOR AND ANY OTHER OFFICERS IDENTIFIED BY THE DEPARTMENT WITH CONTRACTORS; TO PROVIDE THAT THE CONTRACTOR OR CONTRACTORS SHALL REMAIN IN PLACE UNTIL THE DEPARTMENT DETERMINES THAT THE COMMUNITY MENTAL HEALTH CENTER HAS ATTAINED SUSTAINED COMPLIANCE WITH THE PERFORMANCE STANDARDS; TO PROVIDE THAT NO RULES, REGULATIONS, OPERATIONAL STANDARDS, PERFORMANCE STANDARDS OR OTHER STANDARDS PROMULGATED BY THE BOARD OF MENTAL HEALTH OR THE DEPARTMENT SHALL BE CONSTRUED TO CREATE A CAUSE OF ACTION; TO AMEND SECTION 27-104-7, MISSISSIPPI CODE OF 1972, TO EXEMPT FROM PUBLIC PROCUREMENT REVIEW BOARD APPROVAL ANY PERSONAL OR PROFESSIONAL SERVICES CONTRACT ENTERED INTO BY THE DEPARTMENT OF MENTAL HEALTH IN CARRYING OUT ITS RESPONSIBILITIES SET FORTH IN SECTION 41-4-7(MM); AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

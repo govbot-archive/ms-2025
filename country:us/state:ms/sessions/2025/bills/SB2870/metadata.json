@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2870",
+  "title": "Mississippi Families' Rights and Responsibilities Act; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2870"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fillingane",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fillingane\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2800-2899/SB2870IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2870IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2870IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Fillingane.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2870.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE MISSISSIPPI FAMILIES' RIGHTS AND RESPONSIBILITIES ACT TO PROVIDE THAT THE STATE, ANY POLITICAL SUBDIVISION OF THE STATE, OR ANY OTHER GOVERNMENTAL ENTITY SHALL NOT SUBSTANTIALLY BURDEN THE FUNDAMENTAL RIGHT OF A PARENT TO DIRECT THE UPBRINGING, EDUCATION, HEALTH CARE AND MENTAL HEALTH OF THAT PARENT'S CHILD WITHOUT DEMONSTRATING THAT THE BURDEN IS REQUIRED BY A COMPELLING GOVERNMENTAL INTEREST OF THE HIGHEST ORDER AS APPLIED TO THE PARENT AND THE CHILD AND IS THE LEAST RESTRICTIVE MEANS OF FURTHERING THAT COMPELLING GOVERNMENTAL INTEREST; TO REQUIRE THE CONSENT OF A PARENT OR GUARDIAN FOR CERTAIN ACTIONS, INCLUDING PRESCRIBING MEDICATION OR PERFORMING SURGERY; TO SET CERTAIN EXCEPTIONS TO THE CONSENT REQUIREMENT; TO PROVIDE THAT NO STATE EMPLOYEE SHALL WITHHOLD INFORMATION ABOUT THE CHILD'S PHYSICAL, EMOTIONAL OR MENTAL HEALTH FROM THE PARENT; TO PROVIDE A CAUSE OF ACTION TO PARENTS FOR ANY VIOLATION OF THE ACT; TO PROVIDE THAT A PARENT MAY RAISE THE PROVISIONS OF THIS ACT AS A DEFENSE AGAINST CERTAIN JUDICIAL OR ADMINISTRATIVE PROCEEDINGS; TO PROVIDE CERTAIN LIMITATIONS ON THE PROVISIONS OF THE ACT; TO SET CERTAIN TRANSPARENCY MEASURES FOR PUBLIC SCHOOLS AND CHARTER SCHOOLS; TO ESTABLISH TEACHERS' EXPRESSIVE RIGHTS WITHIN A SCHOOL; TO PROVIDE RULES OF CONSTRUCTION RELATED TO THE ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

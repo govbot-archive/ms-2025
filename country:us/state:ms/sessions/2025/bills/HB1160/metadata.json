@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1160",
+  "title": "Transparency and Accountability of Patient Premiums Invested in Dental Care Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1160"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Yancey",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Yancey\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1160IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1160IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1160IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Yancey.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1160.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE TRANSPARENCY AND ACCOUNTABILITY OF PATIENT PREMIUMS INVESTED IN DENTAL CARE ACT; TO DEFINE \"MEDICAL LOSS RATIO\" AS THE MINIMUM PERCENTAGE OF ALL PREMIUM FUNDS COLLECTED BY A DENTAL INSURANCE PLAN EACH YEAR THAT MUST BE SPENT ON ACTUAL PATIENT CARE RATHER THAN ADMINISTRATIVE AND OVERHEAD COSTS; TO DEFINE \"ADMINISTRATIVE AND OVERHEAD COSTS\"; TO PROVIDE THAT A HEALTH CARE SERVICE PLAN THAT ISSUES, SELLS, RENEWS OR OFFERS A SPECIALIZED HEALTH CARE SERVICE PLAN CONTRACT COVERING DENTAL SERVICES SHALL FILE A DENTAL LOSS RATIO WITH THE DEPARTMENT OF INSURANCE THAT IS ORGANIZED BY MARKET AND PRODUCT TYPE AND CONTAINS THE INFORMATION ESTABLISHED IN THE PROVISIONS OF THIS ACT; TO PROVIDE THE TIMELINE FOR SUBMITTING INFORMATION FOR DATA VERIFICATION OF THE HEALTH CARE SERVICE PLAN'S REPRESENTATIONS IN THE MEDICAL LOSS RATIO ANNUAL REPORT; TO PROVIDE THAT THE MEDICAL LOSS RATIO FOR DENTAL INSURANCE PLANS SHALL BE 83%; TO PROVIDE THE METHOD FOR CALCULATING THE TOTAL AMOUNT OF AN ANNUAL REBATE REQUIRED; TO PROVIDE THE TIME THAT A CARRIER OFFERING DENTAL BENEFIT PLANS HAS TO FILE GROUP PRODUCT BASE RATES AND ANY CHANGES; TO AUTHORIZE THE DEPARTMENT OF INSURANCE TO DISAPPROVE ANY BASE RATE CHANGES THAT ARE EXCESSIVE, INADEQUATE OR UNREASONABLE IN RELATION TO BENEFITS CHARGED; TO PROVIDE WHEN THE COMMISSIONER OF INSURANCE MAY PRESUMPTIVELY DISAPPROVE AS EXCESSIVE A DENTAL BENEFIT PLAN CARRIER'S RATE; TO PROVIDE THE HEARING PROCESS FOR WHEN A PROPOSED RATE CHANGE HAS BEEN PRESUMPTIVELY DISAPPROVED; TO AUTHORIZE THE DEPARTMENT OF INSURANCE TO PROMULGATE RULES AND REGULATIONS; TO PROVIDE THE APPLICABILITY OF THE ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

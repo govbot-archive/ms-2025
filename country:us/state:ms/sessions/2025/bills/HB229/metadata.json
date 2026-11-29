@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB229",
+  "title": "Parole eligibility; revise for certain offenders and require Parole Board hearing before release of certain inmates.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Corrections",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb229"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Corrections;Judiciary B",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Johnson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Johnson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0200-0299/HB0229IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0229IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0200-0299/HB0229IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Johnson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0229.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 47-7-3, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT OFFENDERS WHO COMMITTED OFFENSES AFTER JUNE 30, 1995, AND SUCH OFFENDERS ARE SENTENCED FOR A VIOLENT OFFENSE MAY BE ELIGIBLE FOR PAROLE AFTER SERVING 25% OR TEN YEARS OF THEIR SENTENCES, WHICHEVER IS LESS, AND TO EXTEND THE DATE OF REPEAL ON THIS SECTION; TO AMEND SECTION 47-7-3.2, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT CERTAIN OFFENDERS MAY BE RELEASED BY THE DEPARTMENT OF CORRECTIONS AFTER SERVING A CERTAIN PERCENTAGE OF A SENTENCE IMPOSED BY THE COURT; TO AMEND SECTION 47-7-5, MISSISSIPPI CODE OF 1972, TO REQUIRE AN AFFIRMATIVE VOTE OF AT LEAST THREE MEMBERS OF THE PAROLE BOARD TO GRANT PAROLE TO AN INMATE CONVICTED OF A CRIME OF VIOLENCE AFTER JUNE 30, 1995; TO AMEND SECTION 47-7-13, MISSISSIPPI CODE OF 1972, TO REQUIRE AN AFFIRMATIVE VOTE OF AT LEAST FOUR MEMBERS OF THE PAROLE BOARD TO GRANT PAROLE TO CERTAIN INMATES CONVICTED OF CAPITAL MURDER OR A SEX OFFENSE; TO DELETE THE REQUIREMENT THAT THE PRINCIPAL PLACE FOR CONDUCTING PAROLE HEARINGS BY THE STATE PAROLE BOARD MUST BE AT THE STATE PENITENTIARY AT PARCHMAN; TO AMEND SECTION 47-7-15, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTION; TO AMEND SECTION 47-7-17, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE PAROLE BOARD TO ORDER A PSYCHIATRIC OR PSYCHOLOGICAL EXAMINATION WHEN THE BOARD DETERMINES SUCH EXAMINATION IS NEEDED TO MAKE A PAROLE DECISION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

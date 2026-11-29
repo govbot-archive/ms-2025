@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1289",
+  "title": "Fire extinguishers; provide for regulation and servicing of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1289"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McMillan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McMillan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Varner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Varner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Waldo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Waldo\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1289IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1289IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1289IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McMillan.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Varner.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Waldo.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1289.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THE LICENSING OF BUSINESSES ENGAGED IN THE SALE, INSTALLATION, OR MAINTENANCE OF COMMERCIAL FIRE-EXTINGUISHING EQUIPMENT AND HOOD SYSTEMS FOR COOKING OPERATIONS; TO PROVIDE FOR THE ADMINISTRATION OF SUCH LICENSING BY THE STATE FIRE MARSHAL; TO MANDATE COMPLIANCE WITH THE NATIONAL FIRE PROTECTION ASSOCIATION STANDARDS AND THE INTERNATIONAL FIRE CODE; TO AUTHORIZE THE STATE FIRE MARSHAL TO ESTABLISH RULES AND REGULATIONS FOR LICENSING; TO REQUIRE LICENSES BY JULY 1, 2025, FOR PERSONS, COMPANIES OR CORPORATIONS INVOLVED IN THESE ACTIVITIES, EXCLUDING THE SALES AND MAINTENANCE OF PORTABLE FIRE EXTINGUISHERS; TO ESTABLISH APPLICATION REQUIREMENTS INCLUDING CERTIFICATION OF COMPLIANCE AND PASSING A COMPETENCY TEST; TO AUTHORIZE THE STATE FIRE MARSHAL TO IMPOSE A LICENSE FEE NOT EXCEEDING $400 FOR ADMINISTRATION AND ENFORCEMENT; TO EMPOWER THE STATE FIRE MARSHAL TO ISSUE CEASE-AND-DESIST ORDERS FOR VIOLATIONS AND PRESCRIBE PENALTIES FOR NONCOMPLIANCE, INCLUDING LICENSE REVOCATION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB362",
+  "title": "Fresh Start Act; revise certain provisions of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business and Commerce",
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb362"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce;Judiciary B",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: BC To JB",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Yancey",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Yancey\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0362IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0362IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0362IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Yancey.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0362.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 73-77-1, 73-77-3, 73-77-5, 73-77-7 AND 73-77-9, MISSISSIPPI CODE OF 1972, TO REVISE THE FRESH START ACT; TO PROVIDE THAT THE FRESH START ACT SHALL SUPERSEDE ANY OTHER PROVISION OF LAW TO THE CONTRARY; TO MAKE TECHNICAL, NONSUBSTANTIVE CHANGES; TO AMEND SECTIONS 19-5-353, 45-4-9, 45-6-11, 73-1-13, 73-3-339, 73-9-61, 73-11-57, 73-14-35, 73-15-29, 73-19-23, 73-21-97, 73-25-29, 73-25-101, 73-27-13, 73-29-13, 73-29-31, 73-31-21, 73-34-109, 73-39-77, 73-42-9, 73-42-11, 73-53-8, 73-55-19, 73-65-13, 73-71-33, 73-73-7, 73-75-19, 75-76-35, 75-76-131, 83-7-207, 83-39-15, 9-13-109, 21-27-131, 21-27-151, 27-109-5, 37-3-2, 41-29-303, 51-5-3, 67-3-19, 73-2-7, 73-3-2, 73-3-25, 73-4-17, 73-6-13, 73-9-23, 73-11-51, 73-13-23, 73-13-77, 73-15-19, 73-15-21, 73-17-9, 73-17-11, 73-19-17, 73-21-85, 73-21-87, 73-21-111, 73-23-47, 73-23-51, 73-24-19, 73-24-21, 73-25-3, 73-25-14, 73-25-32, 73-26-3, 73-27-5, 73-27-12, 73-27-16, 73-29-19, 73-30-9, 73-31-13, 73-33-1, 73-38-9, 73-39-67, 73-39-71, 73-53-13, 73-54-13, 73-63-27, 73-67-21, 73-71-19, 75-27-305, 75-57-49, 75-60-31, 75-60-33, 75-76-67, 81-18-9, 83-17-75, 83-39-9, 73-34-14, 73-35-10, 73-69-7, 73-69-11, 75-15-11, 75-67-323, 75-67-421, 75-67-509, 75-67-609, 27-115-55, 37-13-89, 37-9-17, 37-29-232, 73-3-41, 73-4-25, 73-6-19, 73-7-27, 73-17-15, 73-23-59, 73-30-21, 73-35-21, 73-38-27, 73-53-17, 73-60-31, 73-67-27, 73-75-13, 75-15-9, 75-60-19, 75-76-137, 77-8-25, 83-1-191, 83-17-71, 83-17-421, 83-17-519, 83-21-19, 83-49-11 AND 97-33-315, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PROVISIONS OF THIS ACT; TO BRING FORWARD SECTIONS 73-15-201, 73-15-29, 73-3-339, 73-15-19 AND 73-15-21, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

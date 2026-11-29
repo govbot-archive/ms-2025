@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2668",
+  "title": "Dental hygienists; authorize to work under general supervision of dentists in nursing homes and correctional facilities.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2668"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "DeBar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeBar\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2668IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2668IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2668IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/DeBar.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2668.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 73-9-5, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A DENTAL HYGIENIST MAY WORK UNDER GENERAL SUPERVISION OF A DENTIST IN A LICENSED NURSING HOME, INSTITUTION FOR THE AGED OR INFIRM, PUBLIC OR PRIVATE PRISON, DETENTION CENTER OR CORRECTIONAL FACILITY IF THE HYGIENIST MEETS CERTAIN REQUIREMENTS; TO PROVIDE THAT A DENTAL HYGIENIST WHO QUALIFIES UNDER THIS ACT SHALL HAVE NO LIMIT ON THE NUMBER OF DAYS THAT THE HYGIENIST MAY WORK UNDER GENERAL SUPERVISION, BUT SHALL ADHERE TO ALL OTHER RESTRICTIONS SET FORTH IN STATUTE OR OTHERWISE REQUIRED BY THE STATE BOARD OF DENTAL EXAMINERS; TO AUTHORIZE SUCH DENTAL HYGIENISTS TO PERFORM CERTAIN FUNCTIONS WHILE UNDER THE GENERAL SUPERVISION OF DENTISTS; TO PROVIDE THAT A DENTIST MAY ONLY SUPERVISE A MAXIMUM OF SIX DENTAL HYGIENISTS AT A LICENSED NURSING HOME, INSTITUTION FOR THE AGED OR INFIRM, PUBLIC OR PRIVATE PRISON, DETENTION CENTER OR CORRECTIONAL FACILITY; TO SET CERTAIN REQUIREMENTS OF DENTAL HYGIENISTS AND DENTISTS; TO PROVIDE THAT THIS ACT SHALL NOT BE CONSTRUED TO ALLOW A DENTAL HYGIENIST TO DIAGNOSE A PATIENT'S CONDITION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

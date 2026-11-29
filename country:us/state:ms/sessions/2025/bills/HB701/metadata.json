@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB701",
+  "title": "Publication of child sexual exploitation; authorize civil liability for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb701"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ford (73rd)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ford (73rd)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0701IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0701IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0701IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ford_(73rd).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0701.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROVIDE DEFINITIONS FOR CIVIL REMEDIES AGAINST THOSE WHO DISTRIBUTE CHILD EXPLOITATION MATERIALS; TO PROVIDE THAT ANY COMMERCIAL ENTITY THAT KNOWINGLY AND INTENTIONALLY PUBLISHES OR DISTRIBUTES OBSCENE MATERIAL, OR MATERIAL THAT DEPICTS, DESCRIBES, OR PROMOTES CHILD SEXUAL EXPLOITATION, ON THE INTERNET SHALL BE LIABLE FOR NOMINAL DAMAGES, ACTUAL DAMAGES, COURT COSTS AND REASONABLE ATTORNEY FEES AS ORDERED BY THE COURT; TO PROVIDE THAT AN INTERNET OR WIRELESS SERVICE PROVIDER, AFFILIATE, OR SUBSIDIARY OF AN INTERNET OR WIRELESS SERVICE PROVIDER, SEARCH ENGINE, OR CLOUD SERVICE PROVIDER SHALL NOT BE IN VIOLATION OF THIS ACT FOR PROVIDING ACCESS OR CONNECTION TO OR FROM A WEBSITE, WITH CERTAIN EXCEPTIONS; TO AUTHORIZE THE ATTORNEY GENERAL TO SEEK INJUNCTIVE AND OTHER EQUITABLE RELIEF AGAINST A COMMERCIAL ENTITY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

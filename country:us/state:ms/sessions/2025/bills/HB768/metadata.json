@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB768",
+  "title": "\"Ensuring Likeness, Voice and Image Security (ELVIS) Act of 2025\"; enact to expand protections against artificial intelligence deep fakes.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A",
+    "Technology"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb768"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Technology;Judiciary A",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ford (73rd)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ford (73rd)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0768IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0768IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0768IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ford_(73rd).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0768.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE \"ENSURING LIKENESS, VOICE AND IMAGE SECURITY (ELVIS) ACT OF 2025\"; TO DEFINE TERMS; TO STIPULATE THAT EVERY INDIVIDUAL HAS A PROPERTY RIGHT IN THE USE OF THAT INDIVIDUAL'S NAME, PHOTOGRAPH, VOICE OR LIKENESS FOR THE PURPOSE OF EXPANDING ARTIFICIAL INTELLIGENCE PROTECTIONS TO INDIVIDUALS' SAID PROPERTY RIGHTS; TO STIPULATE THAT PROPERTY RIGHTS PROVIDED IN THIS ACT ARE EXCLUSIVE TO THE INDIVIDUAL; TO IMPLEMENT COMMERCIAL EXPLOITATION GUIDELINES; TO CREATE A CIVIL ACTION UPON VIOLATION OF THIS ACT; TO STIPULATE THAT VIOLATION OF THIS ACT IS A MISDEMEANOR; TO DESCRIBE THE ABILITIES OF THE COURT IN CASES CONCERNING THIS ACT; TO ALLOW THE COURT TO GRANT INJUNCTIONS; TO DESCRIBE REMEDIES AVAILABLE UNDER THIS ACT; TO DESCRIBE FAIR USE EXCEPTIONS TO THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

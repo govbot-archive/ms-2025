@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2529",
+  "title": "Mississippi Resident Tuition Assistance and Promise Grant Program; create to provide financial assistance to students.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations",
+    "Universities and Colleges"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2529"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Universities and Colleges;Appropriations",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2529IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2529IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2529IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2529.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE MISSISSIPPI CAREER PROMISE GRANT PROGRAM, TO SERVE AS A LAST-DOLLAR GRANT PROGRAM FOR ELIGIBLE STUDENTS ENROLLED IN AN ACADEMIC CREDIT CERTIFICATE OR ASSOCIATE DEGREE-SEEKING PROGRAM AT A PUBLICLY FUNDED COMMUNITY OR JUNIOR COLLEGE AND PURSUING CREDENTIALS IN SPECIFIED EMPLOYMENT SECTORS; TO PROVIDE THAT THE PROGRAM SHALL BE ADMINISTERED BY THE MISSISSIPPI POSTSECONDARY EDUCATION FINANCIAL ASSISTANCE BOARD; TO PRESCRIBE THE CRITERIA TO DETERMINE A STUDENT'S ELIGIBILITY FOR RECEIPT OF A MISSISSIPPI CAREER PROMISE GRANT AWARD; TO SPECIFY THE EMPLOYMENT SECTORS IDENTIFIED BY THE OFFICE OF WORKFORCE DEVELOPMENT (ACCELERATEMS) WHICH QUALIFY AS OCCUPATIONS FOR WHICH GRANT FUNDS MAY BE AWARDED; TO REQUIRE RECIPIENTS TO BE ENROLLED ON AT LEAST A HALF-TIME BASIS; TO PROVIDE THAT GRANT FUNDS SHALL ONLY BE APPLIED TOWARD A STUDENT'S COST OF ATTENDANCE AFTER ALL OTHER FINANCIAL ASSISTANCE HAS BEEN APPLIED TO THE STUDENT'S COST OF ATTENDANCE BALANCE; TO PRESCRIBE PENALTIES FOR FALSIFICATION OF INFORMATION AS A MEANS OF PROCURING MISSISSIPPI CAREER PROMISES GRANT FUNDS; TO PRESCRIBE REQUIREMENTS FOR A STUDENT'S CONTINUED ELIGIBILITY UNDER THE PROGRAM; TO PRESCRIBE REQUIREMENTS FOR AN INSTITUTION TO REMAIN ELIGIBLE FOR ITS STUDENTS TO PARTICIPATE IN THE MISSISSIPPI CAREER PROMISE GRANT PROGRAM; TO LIMIT A STUDENT'S ABILITY TO RECEIVE A MISSISSIPPI CAREER PROMISE GRANT THAT EXCEEDS THE EQUIVALENT NUMBER OF SEMESTERS OR QUARTERS REQUIRED TO COMPLETE ONE CERTIFICATE OR ASSOCIATE DEGREE PROGRAM; TO REQUIRE PROGRAM PARTICIPANTS AND GRANT AWARDEES TO COMMIT TO TWO YEARS OF EMPLOYMENT WITHIN THE STATE OF MISSISSIPPI EMPLOYED IN AN OCCUPATION WITHIN THE EMPLOYMENT SECTOR FOR WHICH HIS OR HER CERTIFICATE OR DEGREE WAS CONFERRED; TO REQUIRE THE REPAYMENT OF GRANT FUNDS FOR RECIPIENTS WHO FAILS TO UPHOLD THE EMPLOYMENT COMMITMENT; TO ESTABLISH THE \"MISSISSIPPI CAREER PROMISE GRANT FUND,\" IN THE STATE TREASURY AS A SPECIAL FUND FOR THE DEPOSIT OF FUNDS APPROPRIATED BY THE LEGISLATURE AND ANY OTHER FUNDS FOR THE PURPOSE OF IMPLEMENTING THE MISSISSIPPI CAREER PROMISE GRANT PROGRAM; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

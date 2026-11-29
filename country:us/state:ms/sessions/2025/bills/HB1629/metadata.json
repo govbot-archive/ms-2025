@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1629",
+  "title": "\"Mississippi Regional Early/Middle College High School Act of 2025\"; create to increase high school and college completion rate.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1629"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-22T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1629IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1629IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1629IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Roberson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1629.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"MISSISSIPPI REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOL ACT OF 2025\"; TO DECLARE THE LEGISLATIVE PURPOSES OF REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS; TO DEFINE CERTAIN TERMS AND PHRASES USED IN THE ACT; TO INITIATE THE DEVELOPMENT OF RULES AND REGULATIONS FOR REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS; TO ESTABLISH THAT THE LOCATION OF EARLY/MIDDLE COLLEGE HIGH SCHOOLS SHALL BE ON THE CAMPUSES OF POSTSECONDARY EDUCATIONAL INSTITUTIONS; TO PROVIDE GUIDANCE ON THE GOVERNING BOARD FOR REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS; TO PRESCRIBE A FUNDING STRUCTURE FOR REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS THAT WOULD ALLOW PER-PUPIL STATE AND FEDERAL FUNDING TO TRANSFER FROM THE STATE DEPARTMENT OF EDUCATION TO THE POSTSECONDARY EDUCATIONAL INSTITUTIONS FOR THE PURPOSES OF SUPPORTING REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOL STUDENTS; TO PRESCRIBE STANDARDS FOR THE ESTABLISHMENT OF THE REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS; TO ALLOW POSTSECONDARY EDUCATIONAL INSTITUTIONS TO INITIATE AND GOVERN REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS; TO ESTABLISH REQUIREMENTS RELATING TO THE ENROLLMENT OF STUDENTS IN REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS RESIDING IN THE STATE OF MISSISSIPPI AND A LOTTERY PROCESS FOR SELECTING STUDENTS WHEN CAPACITY IS INSUFFICIENT TO ENROLL ALL STUDENTS DESIRING TO ATTEND AN EARLY/MIDDLE COLLEGE HIGH SCHOOL; TO ESTABLISH NOTIFICATION EXPECTATIONS; TO REQUIRE REGIONAL EARLY/MIDDLE COLLEGE HIGH SCHOOLS TO DEMONSTRATE ADHERENCE TO THE STATEWIDE ACCOUNTABILITY AND ACCREDITATION STANDARDS; TO ENSURE NONDISCRIMINATORY PRACTICES; TO ESTABLISH ELIGIBILITY GUIDELINES FOR EXTRACURRICULAR ACTIVITIES AND OPPORTUNITIES; TO ENSURE THE GRANTING OF CERTAIN WAIVERS THAT MAY IMPEDE SCHOOL INNOVATIONS; TO AMEND SECTIONS 37-151-93, 37-151-103, 37-57-107, 37-15-31 AND 37-15-38, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS; TO BRING FORWARD SECTIONS 37-16-3, 37-16-4, 37-16-5, 37-17-6 AND 37-17-7, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

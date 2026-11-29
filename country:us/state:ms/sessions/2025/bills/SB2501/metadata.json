@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2501",
+  "title": "Child sexual exploitation; provide civil liability for depiction, description or promotion of.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2501"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Williams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2501IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2501IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2501IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Williams.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2501.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PENALIZE CERTAIN ENTITIES THAT KNOWINGLY PUBLISH OR DISTRIBUTE OBSCENE MATERIAL OR MATERIAL THAT PROMOTES CHILD SEXUAL EXPLOITATION, OR SELL CHILD SEXUAL EXPLOITATION DEVICES OR IMAGES; TO DEFINE TERMS; TO PROVIDE THAT ANY COMMERCIAL ENTITY THAT KNOWINGLY PUBLISHES OR DISTRIBUTES OBSCENE MATERIAL OR MATERIAL THAT DEPICTS, DESCRIBES, OR PROMOTES CHILD SEXUAL EXPLOITATION, ON THE INTERNET MAY BE HELD CIVILLY LIABLE; TO PROVIDE A CIVIL PENALTY AND CIVIL LIABILITY FOR ANY PERSON WHO KNOWINGLY BUYS, SELLS, DELIVERS, OR DISTRIBUTES ANY CHILD SEXUAL EXPLOITATION DEVICE OR IMAGE OR POSSESSES SUCH DEVICE OR IMAGE WITH THE INTENT TO DO SO OR POSSESSES A CHILD SEXUAL EXPLOITATION DEVICE OR IMAGE THAT HAS BEEN SO BOUGHT, SOLD, DELIVERED, OR DISTRIBUTED; TO AUTHORIZE THE ATTORNEY GENERAL TO SEEK INJUNCTIVE RELIEF AGAINST A COMMERCIAL ENTITY THAT VIOLATES THE PROVISIONS OF THIS ACT; TO REQUIRE THE ATTORNEY TO PROMULGATE RULES AND REGULATIONS; TO PROVIDE PROCEDURAL PROVISIONS FOR AN ACTION BROUGHT UNDER THIS ACT; TO EXEMPT CERTAIN ENTITIES FROM THE ACT; TO PROVIDE THAT THE ACT SHALL BE SEVERABLE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

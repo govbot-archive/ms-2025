@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1516",
+  "title": "\"Parents' Bill of Rights Act\"; enact and bring forward provisions related to.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1516"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Owen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Owen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1516IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1516IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1516IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Owen.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1516.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE \"PARENTS' BILL OF RIGHTS ACT\"; TO DEFINE TERMINOLOGY USED HEREIN; TO ESTABLISH THAT A PARENT'S LIBERTY TO DIRECT THE UPBRINGING, EDUCATION, HEALTH CARE AND MENTAL HEALTH OF HIS OR HER CHILD IS A FUNDAMENTAL RIGHT; TO PROHIBIT THE STATE OR ANY POLITICAL SUBDIVISION THEREOF FROM SUBSTANTIALLY BURDENING A PARENT'S FUNDAMENTAL RIGHT WITHOUT DEMONSTRATING THAT THE BURDEN IS REQUIRED BY A COMPELLING GOVERNMENTAL INTEREST; TO PROVIDE THAT ALL PARENTAL RIGHTS ARE EXCLUSIVELY RESERVED TO A PARENT OF A CHILD WITHOUT OBSTRUCTION BY OR INTERFERENCE FROM THE STATE OR ANY POLITICAL SUBDIVISION THEREOF; TO PROVIDE THAT ABUSE OR NEGLECT OF A CHILD BY A PARENT OR THE ACTION OR DECISION OF A PARENT THAT WOULD END LIFE ARE NOT AUTHORIZED BY THIS ACT; TO PROHIBIT EMPLOYEES OF THIS STATE AND ANY POLITICAL SUBDIVISION THEREOF, EXCEPT FOR LAW ENFORCEMENT PERSONNEL, FROM ENCOURAGING OR COERCING A CHILD TO WITHHOLD INFORMATION FROM THE CHILD'S PARENT; TO FURTHER PROHIBIT SUCH EMPLOYEES FROM WITHHOLDING INFORMATION THAT IS RELEVANT TO A CHILD'S PHYSICAL, EMOTIONAL OR MENTAL HEALTH FROM A CHILD'S PARENT; TO REQUIRE THE BOARD OF EDUCATION OF A SCHOOL DISTRICT TO DEVELOP AND ADOPT A POLICY TO PROMOTE THE INVOLVEMENT OF PARENTS OF CHILDREN ENROLLED IN THE DISTRICT'S SCHOOLS; TO PRESCRIBE THE MINIMUM REQUIREMENT PROCEDURES TO BE ADDRESSED BY THE POLICY; TO PROVIDE THE BOARD OF EDUCATION OF A SCHOOL DISTRICT WITH THE DISCRETION TO ADOPT A POLICY TO PROVIDE TO PARENTS THE INFORMATION IN AN ELECTRONIC FORM; TO REQUIRE PARENTS TO SUBMIT A WRITTEN OR ELECTRONIC REQUEST FOR THE CHILD'S INFORMATION TO THE SCHOOL PRINCIPAL OR THE SUPERINTENDENT OF THE SCHOOL DISTRICT; TO REQUIRE THE SCHOOL PRINCIPAL OR SUPERINTENDENT TO PROVIDE THE REQUESTED INFORMATION TO THE PARENTS WITHIN TEN DAYS OF RECEIVING THE REQUEST, OR SUBMIT TO THE PARENT A WRITTEN EXPLANATION OF THE REASONS FOR THE DENIAL OF THE REQUESTED INFORMATION; TO PRESCRIBE THE PROCESS BY WHICH A PARENT MAY SUBMIT A FORMAL CONSIDERATION OF THE REQUEST OF INFORMATION WITH THE SCHOOL BOARD IF THE REQUESTED INFORMATION IS NOT RECEIVED FIVE DAYS AFTER SUBMITTING THE INITIAL REQUEST; TO ESTABLISH A CAUSE OF ACTION FOR VIOLATION OF THIS ACT; TO PROVIDE THAT THIS ACT SHALL SERVE AS A DEFENSE TO ANY CAUSE OF ACTION THAT IS RAISED AS A RESULT OF A VIOLATION THEREOF; TO PROVIDE THAT THE RULES OF CONSTRUCTION SHALL PROVIDE BROAD PROTECTION OF A PARENT'S FUNDAMENTAL RIGHTS AS INALIENABLE UNLESS THOSE RIGHTS HAVE BEEN LEGALLY WAIVED OR LEGALLY TERMINATED; TO BRING FORWARD SECTIONS 37-3-49, 37-13-173, 37-15-3, 37-7-301, 37-13-171 AND 43-21-105, MISSISSIPPI CODE OF 1972, FOR PURPOSES OF POSSIBLE AMENDMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

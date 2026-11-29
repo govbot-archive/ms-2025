@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB588",
+  "title": "\"Mississippi Homebound State Identification Card Act\"; establish to create unit within DPS to provide in-home services for disabled persons.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb588"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gibbs (72nd)",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gibbs (72nd)\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0500-0599/HB0588IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0588IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0500-0599/HB0588IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Gibbs_(72nd).xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0588.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE \"MISSISSIPPI HOMEBOUND STATE IDENTIFICATION CARD ACT\"; TO REQUIRE THE DEPARTMENT OF PUBLIC SAFETY TO ESTABLISH A HOMEBOUND IDENTIFICATION UNIT RESPONSIBLE FOR ADMINISTERING IN-HOME SERVICES FOR THE ISSUANCE OF STATE IDENTIFICATION CARDS TO INDIVIDUALS WHO ARE HOMEBOUND DUE TO PHYSICAL IMPAIRMENTS OR SEVERE MEDICAL CONDITIONS AS DEFINED UNDER THE AMERICANS WITH DISABILITIES ACT; TO PRESCRIBE THE MINIMUM RESPONSIBILITIES AND DUTIES OF THE HOMEBOUND IDENTIFICATION UNIT; TO AUTHORIZE THE DEPARTMENT TO PROMULGATE RULES AND REGULATIONS  FOR THE IMPLEMENTATION AND ADMINISTRATION OF THE UNIT; TO REQUIRE THE LEGISLATURE TO APPROPRIATE FUNDS TO THE DEPARTMENT TO SUPPORT THE ESTABLISHMENT AND OPERATION OF THE UNIT; TO REQUIRE THE DEPARTMENT TO SUBMIT AN ANNUAL REPORT ON THE PROGRAM'S STATUS TO THE GOVERNOR AND LEGISLATURE; TO PRESCRIBE ELIGIBILITY REQUIREMENTS FOR IN-HOME STATE IDENTIFICATION CARD SERVICES; TO AMEND SECTION 45-35-51, MISSISSIPPI CODE OF 1972, TO UPDATE TERMS AND DEFINITIONS IN A MANNER CONSISTENT WITH THE CREATION OF THE PROGRAM; TO BRING FORWARD SECTION 45-35-53, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

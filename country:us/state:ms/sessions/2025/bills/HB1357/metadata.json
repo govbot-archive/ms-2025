@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1357",
+  "title": "Advanced practice registered nurses; revise provisions relating to the collaborative relationship requirement.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1357"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eubanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eubanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1357IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1357IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1357IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Eubanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1357.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 73-15-5, MISSISSIPPI CODE OF 1972, TO DELETE CERTAIN DEFINITIONS AND REVISE CERTAIN DEFINITIONS IN THE NURSING PRACTICE LAW REGARDING ADVANCED NURSING PRACTICE; TO AMEND SECTION 73-15-20, MISSISSIPPI CODE OF 1972, TO REVISE CERTAIN PROVISIONS RELATING TO THE PRACTICE OF ADVANCED PRACTICE REGISTERED NURSES; TO PROVIDE THAT THE PHYSICIAN OR DENTIST WITH WHOM AN ADVANCED PRACTICE REGISTERED NURSE HAS ENTERED INTO A COLLABORATIVE/CONSULTATIVE RELATIONSHIP SHALL NOT CHARGE OR REQUIRE ANY PAYMENT FROM THE ADVANCED PRACTICE REGISTERED NURSE FOR SERVING IN THAT CAPACITY WITH THE ADVANCED PRACTICE REGISTERED NURSE; TO PROVIDE THAT AFTER AN ADVANCED PRACTICE REGISTERED NURSE, EXCEPT A CERTIFIED REGISTERED NURSE ANESTHETIST, HAS COMPLETED NOT LESS THAN 5,000 CLINICAL PRACTICE HOURS IN A COLLABORATIVE/CONSULTATIVE RELATIONSHIP WITH A PHYSICIAN OR WITH AN ADVANCED PRACTICE REGISTERED NURSE WHO HAS COMPLETED NOT LESS THAN 5,000 CLINICAL PRACTICE HOURS, THE ADVANCED PRACTICE REGISTERED NURSE IS EXEMPT FROM THE REQUIREMENT OF ENTERING AND MAINTAINING A COLLABORATIVE/CONSULTATIVE RELATIONSHIP WITH A LICENSED PHYSICIAN OR DENTIST; TO PROVIDE THAT AFTER A CERTIFIED REGISTERED NURSE ANESTHETIST HAS COMPLETED NOT LESS THAN 8,000 CLINICAL PRACTICE HOURS IN A COLLABORATIVE/CONSULTATIVE RELATIONSHIP WITH A PHYSICIAN OR WITH AN ADVANCED PRACTICE REGISTERED NURSE WHO HAS COMPLETED NOT LESS THAN 5,000 CLINICAL PRACTICE HOURS, THE CERTIFIED REGISTERED NURSE ANESTHETIST IS EXEMPT FROM MAINTAINING A COLLABORATIVE/CONSULTATIVE RELATIONSHIP WITH A LICENSED PHYSICIAN OR DENTIST; TO PROVIDE THAT ADVANCED PRACTICE REGISTERED NURSES MAY APPLY HOURS WORKED BEFORE THE EFFECTIVE DATE OF THIS ACT TO FULFILL THEIR RESPECTIVE CLINICAL PRACTICE HOUR REQUIREMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB3124",
+  "title": "Tobacco/ENDS; impose ENDS excise tax, and increase other tobacco excise taxes and presumed costs of doing business.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb3124"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Finance",
+      "date": "2025-02-24T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hopson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hopson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/3100-3199/SB3124IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/3100-3199/SB3124IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/3100-3199/SB3124IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Hopson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB3124.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-69-3, MISSISSIPPI CODE OF 1972, TO DEFINE THE TERM \"ELECTRONIC NICOTINE DELIVERY SYSTEMS\" OR \"ENDS PRODUCTS\" UNDER THE TOBACCO TAX LAW; TO AMEND SECTION 27-69-13, MISSISSIPPI CODE OF 1972, TO INCREASE THE EXCISE TAX ON CIGARETTES FROM 3.4\u00a2 TO 4.4\u00a2 PER CIGARETTE SOLD WITH A MAXIMUM LENGTH OF 120 MILLIMETERS; TO INCREASE THE EXCISE TAX ON CIGARS, CHEROOTS, STOGIES, SNUFF, CHEWING AND SMOKING TOBACCO AND ALL OTHER TOBACCO PRODUCTS EXCEPT CIGARETTES, HEATED TOBACCO PRODUCTS AND ENDS PRODUCTS FROM 15% TO 25% OF THE MANUFACTURER'S LIST PRICE; TO LEVY AN EXCISE TAX OF 10\u00a2 PER LIQUID MILLILITER OF NICOTINE ON ENDS PRODUCTS; TO AMEND SECTION 27-69-27, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AMEND SECTION 75-23-5, MISSISSIPPI CODE OF 1972, TO INCREASE THE PRESUMED COST OF DOING BUSINESS BY A WHOLESALE DEALER UNDER THE UNFAIR CIGARETTE SALES LAW FROM 2% TO 4% OF THE BASIC COST OF CIGARETTES TO THE WHOLESALE DEALER; TO INCREASE THE PRESUMED COST OF DOING BUSINESS BY A RETAILER UNDER THE UNFAIR CIGARETTE SALES LAW FROM 6% TO 9-1/2% OF THE BASIC COST OF CIGARETTES TO THE RETAILER; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

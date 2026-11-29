@@ -1,0 +1,348 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB916",
+  "title": "Cigarettes and vape products; require Commissioner of Revenue to establish separate directories to regulate sale of.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb916"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Ways and Means",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-01-28T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Finance",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-02-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Entered",
+      "date": "2025-03-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Motion to Reconsider Tabled",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Returned For Concurrence",
+      "date": "2025-03-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Concurred in Amend From Senate",
+      "date": "2025-03-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-03-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-03-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Approved by Governor",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lamar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lamar\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0916SG.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0916SG.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0916IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0916IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0916CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0916CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed the lower",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0916PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0916PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment Report for House Bill No.  916",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/Amendment_Report_for_HB0916.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/Amendment_Report_for_HB0916.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB0916_S_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB0916_S_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Amendment No 1 to Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/sam/HB0916_S_Amend_01_to_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/sam/HB0916_S_Amend_01_to_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0916SG.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Lamar.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0916.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT RELATING TO THE SALE OF CIGARETTES IN MISSISSIPPI; TO DEFINE CERTAIN TERMS; TO REQUIRE EACH CIGARETTE MANUFACTURER WHOSE CIGARETTES ARE SOLD IN MISSISSIPPI TO FILE AN ANNUAL CERTIFICATION WITH THE COMMISSIONER OF REVENUE CONTAINING SPECIFIED INFORMATION ABOUT THE MANUFACTURER AND ITS CIGARETTES; TO REQUIRE THE COMMISSIONER TO MAINTAIN A STATE CIGARETTE DIRECTORY AVAILABLE TO THE PUBLIC ON THE DEPARTMENT OF REVENUE'S WEBSITE; TO PROHIBIT THE SALE OF A MANUFACTURER'S CIGARETTES IF THE MANUFACTURER IS NOT LISTED ON THE DIRECTORY; TO GIVE RETAILERS AND IMPORTERS, DISTRIBUTORS AND WHOLESALERS AN OPPORTUNITY TO DISPOSE OF THEIR CIGARETTE INVENTORY THAT IS NOT AUTHORIZED TO BE SOLD IN THE DIRECTORY BEFORE THE INVENTORY IS SEIZED; TO ESTABLISH CIVIL PENALTIES FOR RETAILERS AND OTHER ENTITIES SELLING CIGARETTES THAT ARE NOT INCLUDED IN THE DIRECTORY; TO REQUIRE MANUFACTURERS TO HAVE A REGISTERED AGENT IN THE STATE FOR SERVICE OF PROCESS; TO REQUIRE UNANNOUNCED COMPLIANCE CHECKS BY THE DEPARTMENT OF REVENUE; TO AUTHORIZE THE COMMISSIONER OF REVENUE TO PROMULGATE RULES AND REGULATIONS, AND TO USE FEES AND PENALTIES COLLECTED, FOR THE ADMINISTRATION AND ENFORCEMENT OF THIS ACT; TO REQUIRE ANNUAL REPORTS TO THE LEGISLATURE ON THE STATUS OF THE STATE CIGARETTE DIRECTORY AND ENFORCEMENT ACTIVITIES; TO BRING FORWARD SECTION 27-69-53, MISSISSIPPI CODE OF 1972, WHICH AUTHORIZES THE CONFISCATION OF CIGARETTES NOT HAVING STAMPS AFFIXED TO THE PACKAGE AS REQUIRED UNDER THE TOBACCO TAX LAW, FOR PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 27-69-55, MISSISSIPPI CODE OF 1972, WHICH ESTABLISHES PROCEDURES FOR THE SEIZURE OF CERTAIN TOBACCO PRODUCTS UNDER THE TOBACCO TAX LAW, FOR PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 27-69-59, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR THE SEARCH AND SEIZURE OF ILLEGALLY SOLD TOBACCO PRODUCTS, FOR PURPOSES OF POSSIBLE AMENDMENT; TO PROVIDE THAT, NO LATER THAN SEPTEMBER 1, 2025, EVERY MANUFACTURER OF AN ELECTRONIC NICOTINE DELIVERY SYSTEMS (ENDS) PRODUCT THAT IS SOLD FOR RETAIL SALE OR SALE TO A CONSUMER IN MISSISSIPPI SHALL EXECUTE AND DELIVER TO THE COMMISSIONER OF REVENUE A CERTIFICATION THAT THE MANUFACTURER IS COMPLIANT WITH THIS ACT AND FEDERAL LAW; TO PROVIDE THAT THE INFORMATION SUBMITTED BY THE MANUFACTURER IS CONSIDERED CONFIDENTIAL COMMERCIAL OR FINANCIAL INFORMATION FOR PURPOSES OF THE MISSISSIPPI PUBLIC RECORDS ACT OF 1983; TO PROVIDE THAT, BEGINNING ON OCTOBER 1, 2025, THE COMMISSIONER SHALL MAINTAIN AND MAKE PUBLICLY AVAILABLE ON THE DEPARTMENT OF REVENUE'S OFFICIAL WEBSITE A DIRECTORY THAT LISTS ALL ENDS PRODUCT MANUFACTURERS, BRAND NAMES, CATEGORIES, PRODUCT NAMES, AND FLAVORS FOR WHICH CERTIFICATION FORMS HAVE BEEN SUBMITTED AND APPROVED BY THE COMMISSIONER AND SHALL REQUIRE THE UPDATE OF THE DIRECTORY AT LEAST MONTHLY TO ENSURE ACCURACY; TO REQUIRE THE COMMISSIONER TO ESTABLISH A PROCESS TO PROVIDE MANUFACTURERS, LICENSED RETAILERS, DISTRIBUTORS, AND WHOLESALERS NOTICE OF THE INITIAL PUBLICATION OF THE DIRECTORY AND CHANGES MADE TO THE DIRECTORY IN THE PRIOR MONTH; TO PROVIDE THAT NEITHER A MANUFACTURER NOR ITS ENDS PRODUCTS SHALL BE INCLUDED OR RETAINED IN THE DIRECTORY IF THE COMMISSIONER DETERMINES THAT THE MANUFACTURER FAILED TO PROVIDE A COMPLETE AND ACCURATE CERTIFICATION AND PROVIDE PAYMENT; TO PROVIDE THAT, AFTER 30 CALENDAR DAYS FOLLOWING REMOVAL FROM THE DIRECTORY, THE ENDS PRODUCT OF A MANUFACTURER IDENTIFIED IN THE NOTICE OF REMOVAL AND INTENDED FOR SALE IN MISSISSIPPI ARE SUBJECT TO SEIZURE, FORFEITURE, AND DESTRUCTION, AND SHALL NOT BE PURCHASED OR SOLD FOR RETAIL SALE OR SALE TO A CONSUMER IN MISSISSIPPI; TO PROVIDE THAT, BEGINNING ON OCTOBER 1, 2025, OR ON THE DATE THAT THE COMMISSIONER FIRST MAKES THE DIRECTORY AVAILABLE FOR PUBLIC INSPECTION ON THE DEPARTMENT OF REVENUE'S WEBSITE, WHICHEVER IS LATER, ENDS PRODUCTS NOT INCLUDED IN THE DIRECTORY, SHALL NOT BE SOLD FOR RETAIL SALE OR SALE TO A CONSUMER IN MISSISSIPPI, EITHER DIRECTLY OR THROUGH AN IMPORTER, DISTRIBUTOR, WHOLESALER, RETAILER, OR SIMILAR INTERMEDIARY OR INTERMEDIARIES; TO PROVIDE THAT EACH RETAILER SHALL HAVE 60 DAYS FROM THE DATE THAT THE COMMISSIONER FIRST MAKES THE DIRECTORY AVAILABLE FOR INSPECTION ON THE DEPARTMENT'S WEBSITE TO SELL PRODUCTS THAT WERE IN ITS INVENTORY AND NOT INCLUDED IN THE DIRECTORY OR REMOVE THOSE PRODUCTS FROM INVENTORY; TO PROVIDE THAT, AFTER 60 CALENDAR DAYS FOLLOWING PUBLICATION OF THE DIRECTORY, ENDS PRODUCTS NOT LISTED IN THE DIRECTORY AND INTENDED FOR RETAIL SALE OR SALE TO A CONSUMER IN MISSISSIPPI ARE SUBJECT TO SEIZURE, FORFEITURE, AND DESTRUCTION, AND MAY NOT BE PURCHASED OR SOLD FOR RETAIL SALE OR SALE TO A CONSUMER IN MISSISSIPPI EXCEPT AS OTHERWISE PROVIDED; TO PROVIDE THAT A MANUFACTURER, RETAILER, DISTRIBUTOR, WHOLESALER, OR IMPORTER WHO SELLS OR OFFERS FOR SALE AN ENDS PRODUCT FOR RETAIL SALE OR SALE TO A CONSUMER IN MISSISSIPPI THAT IS NOT INCLUDED IN THE DIRECTORY SHALL BE SUBJECT TO A CRIMINAL PENALTY OF NOT MORE THAN $500.00 PER DAY FOR EACH INDIVIDUAL ENDS PRODUCT OFFERED FOR SALE IN VIOLATION OF THIS ACT, WHICH SHALL BE INCREASED TO AT LEAST $750.00, BUT NOT MORE THAN $1,000.00, PER PRODUCT PER DAY FOR A SECOND VIOLATION IN A 12-MONTH PERIOD, AND TO AT LEAST $1,000.00, BUT NOT MORE THAN $1,500.00, PER PRODUCT PER DAY FOR A THIRD VIOLATION IN A 12-MONTH PERIOD; TO PROVIDE THAT, FOR SUBSEQUENT VIOLATIONS, THE ATTORNEY GENERAL OR DISTRICT ATTORNEY MAY BRING AN ACTION IN STATE COURT TO PREVENT A MANUFACTURER, RETAILER, DISTRIBUTOR, WHOLESALER, OR IMPORTER FROM SELLING OR OFFERING TO SELL AN ENDS PRODUCT THAT IS NOT INCLUDED IN THE DIRECTORY; TO PROVIDE FOR TREBLE PENALTIES, PLUS ANY OTHER PENALTY PROVIDED BY LAW FOR THE SALE, POSSESSION, OR FURNISHING OF A CONTROLLED SUBSTANCE, IF THE ENDS PRODUCT CONTAINS ANY CONTROLLED SUBSTANCE THAT CAUSES THE RECIPIENT TO REQUIRE EMERGENCY MEDICAL CARE; TO PROVIDE THAT A MANUFACTURER WHOSE ENDS PRODUCTS ARE NOT LISTED IN THE DIRECTORY AND WHO CAUSES THE PRODUCTS THAT ARE NOT LISTED TO BE SOLD FOR RETAIL SALE OR SALE TO A CONSUMER IN MISSISSIPPI, IS SUBJECT TO A CIVIL PENALTY OF $2,500.00 FOR EACH INDIVIDUAL ENDS PRODUCT OFFERED FOR SALE IN VIOLATION OF THIS ACT; TO REQUIRE A MANUFACTURER LOCATED OUTSIDE OF THE UNITED STATES TO CAUSE EACH OF ITS IMPORTERS OF ANY OF ITS PRODUCTS TO BE SOLD IN MISSISSIPPI TO APPOINT, AND CONTINUALLY ENGAGE WITHOUT INTERRUPTION, THE SERVICES OF AN AGENT IN THE STATE; TO REQUIRE A MANUFACTURER TO PROVIDE WRITTEN NOTICE TO THE COMMISSIONER 30 CALENDAR DAYS PRIOR TO THE TERMINATION OF THE AUTHORITY OF AN AGENT; TO PROVIDE THAT EACH RETAILER, DISTRIBUTOR, AND WHOLESALER THAT SELLS OR DISTRIBUTES ENDS PRODUCTS IN THIS STATE SHALL BE SUBJECT TO AT LEAST TWO UNANNOUNCED COMPLIANCE CHECKS BY THE DEPARTMENT OF REVENUE; TO PROVIDE THAT THE ATTORNEY GENERAL'S OFFICE SHALL ALSO HAVE THE AUTHORITY TO CONDUCT RANDOM, UNANNOUNCED INSPECTIONS AT LOCATIONS WHERE ENDS PRODUCTS ARE SOLD TO ENSURE COMPLIANCE WITH THIS ACT; TO PROVIDE THAT, BEGINNING ON JANUARY 31, 2026, AND ANNUALLY THEREAFTER, THE COMMISSIONER SHALL PROVIDE A REPORT TO THE LEGISLATURE THAT CONTAINS CERTAIN INFORMATION RELATED TO THE REGISTRY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

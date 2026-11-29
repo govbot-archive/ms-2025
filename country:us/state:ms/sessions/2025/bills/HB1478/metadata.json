@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1478",
+  "title": "\"The Prison to Paycheck Act of 2025\"; enact.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Corrections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1478"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Corrections;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: CN To AP",
+      "date": "2025-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Currie",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Currie\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1478IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1478IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1478IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Currie.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1478.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE PRISON TO PAYCHECK ACT OF 2025; TO AUTHORIZE THE SHERIFFS OF REGIONAL CORRECTIONAL FACILITIES TO ESTABLISH A WORK RELEASE PROGRAM; TO PROVIDE THE ELIGIBILITY CRITERIA FOR INMATES FOR SUCH PROGRAM AND TO REQUIRE PARTICIPATING EMPLOYERS TO PAY NO LESS THAN THE PREVAILING WAGE; TO PROVIDE THAT SUCH FACILITIES SHALL RECEIVE A CERTAIN DAILY PER DIEM UNDER CERTAIN CIRCUMSTANCES; TO ESTABLISH A WORK PROGRAM AT THE DELTA CORRECTIONAL FACILITY; TO PROVIDE THE ELIGIBILITY CRITERIA FOR INMATES FOR SUCH PROGRAM; TO PROVIDE THAT ANY STATE INMATE WHO IS HOUSED IN A COUNTY REGIONAL CORRECTIONAL FACILITY OR COUNTY JAIL SHALL RECEIVE A CERTAIN DAILY PER DIEM; TO AMEND SECTIONS 47-5-901 AND 47-5-905, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTION; TO AUTHORIZE ANY SHERIFF OF A COUNTY CORRECTIONAL FACILITY, WHERE STATE INMATES ARE HOUSED, AND THE MISSISSIPPI DEPARTMENT OF TRANSPORTATION TO ESTABLISH A WORK PROGRAM THAT UTILIZES SUCH STATE INMATES; TO PROVIDE THAT THE DEPARTMENT OF TRANSPORTATION SHALL PROVIDE TRANSPORTATION FOR THE STATE INMATES TO THE WORK SITE AND THAT THE SHERIFF SHALL PROVIDE SECURITY; TO PROVIDE THE ELIGIBILITY CRITERIA FOR THE INMATES FOR SUCH PROGRAM; TO PROVIDE THAT THE CORRECTIONAL FACILITY SHALL RECEIVE A CERTAIN DAILY PER DIEM FOR THE INMATES FROM THE DEPARTMENT OF CORRECTIONS; TO AMEND SECTIONS 47-5-933 AND 65-1-8, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

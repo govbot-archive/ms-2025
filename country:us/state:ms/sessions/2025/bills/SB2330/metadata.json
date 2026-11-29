@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2330",
+  "title": "Homeless encampments; prohibit camping, panhandling or loitering on public and private property with conditions.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division B",
+    "Municipalities"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2330"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Municipalities;Judiciary, Division B",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: MU To JB",
+      "date": "2025-01-31T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McMahan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McMahan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2300-2399/SB2330IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2330IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2300-2399/SB2330IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/McMahan.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2330.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROHIBIT CAMPING, PANHANDLING OR LOITERING ON PUBLIC AND PRIVATE PROPERTY LOCATED WITHIN THE STATE OF MISSISSIPPI; TO PROVIDE DEFINITIONS; TO AUTHORIZE LOCAL MUNICIPAL GOVERNING AUTHORITIES AND COUNTY BOARDS OF SUPERVISORS TO CREATE A PERMITTING PROGRAM FOR SUPPORTING CAMPING ON PUBLIC AND PRIVATE PROPERTY UNDER CERTAIN STANDARDS; TO PRESCRIBE CONDITIONS AND STANDARDS FOR THE ENFORCEMENT OF ILLEGAL CAMPING, PANHANDLING AND LOITERING BY LOCAL AND COUNTY LAW ENFORCEMENT OFFICERS; TO PROVIDE THAT A VIOLATION OF SAID PROHIBITIONS IS A PUBLIC NUISANCE THAT CAN BE ABATED AND PREVENTED; TO PROVIDE THAT A VIOLATION OF SAID PROHIBITIONS MAY BE CHARGED AS A MISDEMEANOR; TO REQUIRE AT LEAST 48 HOURS' NOTICE BEFORE COMMENCEMENT OF ANY ENFORCEMENT ACTION; TO PROVIDE THAT CONVICTIONS UNDER THIS SECTION SHALL NOT APPEAR ON A PERSON'S PUBLIC ARREST RECORD; TO AUTHORIZE THE REMOVAL OF HOMELESS ENCAMPMENTS ON PRIVATE PROPERTY IN A HUMANE MANNER AFTER 72 HOURS' NOTICE; TO PROVIDE THAT THE LOCAL GOVERNING AUTHORITIES MAY ESTABLISH A DILAPIDATED PROPERTY FUND AND MAKE EXPENDITURES FOR THE LEGAL REMOVAL OF HOMELESS ENCAMPMENTS ON PUBLIC AND PRIVATE PROPERTY; TO AMEND SECTIONS 21-19-11 AND 19-5-105, MISSISSIPPI CODE OF 1972, TO INCLUDE HOMELESS ENCAMPMENTS ON PRIVATE PROPERTY IN THE PUBLIC NUISANCE LAW AND TO PROVIDE THAT THE COST OF ABATING SUCH ENCAMPMENT NUISANCES ON PRIVATE PROPERTY IS A LIEN ON THE PROPERTY WHICH MAY BE WAIVED BY THE MUNICIPALITY OR COUNTY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

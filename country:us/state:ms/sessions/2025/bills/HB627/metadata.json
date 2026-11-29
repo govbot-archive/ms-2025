@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB627",
+  "title": "Forgivable loan programs; revise authority of Postsecondary Education Financial Assistance Board to administer and repeal unfunded programs.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb627"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services;Appropriations A",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scoggin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scoggin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0600-0699/HB0627IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0627IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0627IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scoggin.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0627.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 37-106-47, MISSISSIPPI CODE OF 1972, TO REVISE THE AUTHORITY OF THE POSTSECONDARY EDUCATION FINANCIAL ASSISTANCE BOARD TO ADMINISTER FORGIVABLE LOAN PROGRAMS; TO REPEAL SECTION 37-106-61, MISSISSIPPI CODE OF 1972, WHICH CREATES THE STATE MEDICAL FORGIVABLE LOAN PROGRAM; TO REPEAL SECTION 37-106-63, MISSISSIPPI CODE OF 1972, WHICH CREATES THE STATE DENTAL FORGIVABLE LOAN PROGRAM; TO REPEAL SECTION 37-106-65, MISSISSIPPI CODE OF 1972, WHICH CREATES THE OUT-OF-STATE GRADUATE AND PROFESSIONAL SCHOOL FORGIVABLE LOAN PROGRAM; TO REPEAL SECTION 37-106-67, MISSISSIPPI CODE OF 1972, WHICH CREATES THE HEALTH CARE PROFESSIONS' FORGIVABLE LOAN PROGRAM; TO REPEAL SECTION 37-106-69, MISSISSIPPI CODE OF 1972, WHICH CREATES THE FAMILY PROTECTION SPECIALIST SOCIAL WORKER FORGIVABLE LOAN PROGRAM; TO REPEAL SECTION 37-106-73, MISSISSIPPI CODE OF 1972, WHICH CREATES THE SPEECH-LANGUAGE PATHOLOGISTS FORGIVABLE LOAN PROGRAM; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

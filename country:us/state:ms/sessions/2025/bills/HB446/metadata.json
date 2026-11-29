@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB446",
+  "title": "Child support enforcement and collection; terminate contract with private entity for and DHS shall perform.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb446"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hines",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hines\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0400-0499/HB0446IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0446IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0446IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hines.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0446.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROVIDE THAT FROM AND AFTER OCTOBER 1, 2025, THE STATE SHALL NOT PROVIDE ANY FUNDING FOR THE EXISTING CONTRACT BETWEEN THE DEPARTMENT OF HUMAN SERVICES AND ANY PRIVATE ENTITY FOR THE OPERATION OF CHILD SUPPORT COLLECTION AND ENFORCEMENT OFFICES AND/OR PROGRAMS BY THE PRIVATE ENTITY FOR THE DEPARTMENT; TO PROVIDE THAT AFTER THE FUNDING FOR THE CONTRACT HAS ENDED, THE DEPARTMENT SHALL TERMINATE THE CONTRACT AND THE DEPARTMENT SHALL PERFORM ALL OF THE CHILD SUPPORT AND ENFORCEMENT FUNCTIONS THAT WERE PERFORMED BY THE PRIVATE ENTITY FOR THE DEPARTMENT UNDER THE CONTRACT; TO PROVIDE THAT THE STATE SHALL NOT BE SUBJECT TO ANY MONETARY PENALTIES OR BE LIABLE FOR ANY MONETARY PAYMENTS TO THE PRIVATE ENTITY AS A RESULT OF THE TERMINATION OF THE CONTRACT; TO AMEND SECTION 43-1-3, MISSISSIPPI CODE OF 1972, TO PROHIBIT THE DEPARTMENT FROM ENTERING INTO ANY CONTRACT ON OR AFTER THE EFFECTIVE DATE OF THIS ACT WITH A PRIVATE ENTITY FOR THE OPERATION OF CHILD SUPPORT COLLECTION AND ENFORCEMENT OFFICES AND/OR PROGRAMS BY THE PRIVATE ENTITY FOR THE DEPARTMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

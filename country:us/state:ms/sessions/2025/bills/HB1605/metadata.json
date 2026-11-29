@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1605",
+  "title": "Mississippi Safe Dormitories Act; establish.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Universities and Colleges"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1605"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Universities and Colleges",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hobgood-Wilkes",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hobgood-Wilkes\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1605IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1605IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1605IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hobgood-Wilkes.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1605.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE \"MISSISSIPPI SAFE DORMS ACT\"; TO DECLARE LEGISLATIVE FINDINGS REGARDING STUDENT SAFETY AT STATE INSTITUTIONS OF HIGHER LEARNING; TO DEFINE RELEVANT TERMS; TO PROHIBIT STUDENTS REGISTERED UNDER THE SEX OFFENDER REGISTRATION LAWS FROM RESIDING IN ON-CAMPUS HOUSING; TO PROHIBIT EMPLOYEES OF STATE INSTITUTIONS OF HIGHER LEARNING FROM ENTERING INTO CONSENSUAL RELATIONSHIPS WITH STUDENTS OVER WHOM THEY HAVE AUTHORITY; TO REQUIRE STATE INSTITUTIONS OF HIGHER LEARNING TO PROVIDE SINGLE-SEX LIVING FACILITIES AND REQUIRE FIRST-YEAR STUDENTS TO RESIDE IN SUCH FACILITIES; TO ESTABLISH EXCEPTIONS FOR CERTAIN PERSONS ENTERING SINGLE-SEX FACILITIES; TO REQUIRE INSTITUTIONS TO DEVELOP MATERIALS AND PROCEDURES TO EDUCATE STUDENTS AND STAFF ABOUT POLICIES TO REDUCE SEXUAL ASSAULT RISKS; TO AUTHORIZE STUDENTS AGGRIEVED BY VIOLATIONS OF THIS ACT TO FILE CIVIL ACTIONS FOR RELIEF AND DAMAGES; TO SPECIFY A ONE-YEAR LIMITATION PERIOD FOR FILING SUCH SUITS; TO WAIVE IMMUNITY FOR STATE INSTITUTIONS OF HIGHER LEARNING THAT VIOLATE THIS ACT; TO PROVIDE FOR THE SEVERABILITY OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

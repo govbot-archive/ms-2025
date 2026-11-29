@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2511",
+  "title": "Mississippi Immigration Enforcement Act of 2025; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations",
+    "Judiciary, Division B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2511"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division B;Appropriations",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fillingane",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fillingane\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2511IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2511IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2511IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Fillingane.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2511.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE MISSISSIPPI IMMIGRATION ENFORCEMENT ACT OF 2025; TO IMPOSE A FEE ON CERTAIN LICENSEE PURSUANT TO THE MISSISSIPPI MONEY TRANSMITTERS ACT TO BE DIRECTED TO THE DEPARTMENT OF REVENUE; THE DEPARTMENT OF REVENUE SHALL DIRECT ALL REVENUES DERIVED FROM THIS FEE INTO THE ILLEGAL IMMIGRATION ENFORCEMENT FUND; TO CREATE THE ILLEGAL IMMIGRATION ENFORCEMENT FUND AS A SPECIAL FUND WITHIN THE STATE TREASURY; TO SET FORTH THE PURPOSES OF THE FUND; TO CREATE THE ILLEGAL IMMIGRATION ENFORCEMENT UNIT WITHIN THE DEPARTMENT OF PUBLIC SAFETY; TO PROVIDE THAT THE PURPOSE OF THE ILLEGAL IMMIGRATION ENFORCEMENT UNIT IS TO ENFORCE IMMIGRATION LAWS AS AUTHORIZED PURSUANT TO FEDERAL LAWS, INCLUDING UNDER SECTION 287(G) OF THE FEDERAL IMMIGRATION AND NATIONALITY ACT, 8 USC \u00a7 1357, AND PURSUANT TO THE LAWS OF THIS STATE; TO PROVIDE FOR A SPECIFIC APPROPRIATION TO THE ILLEGAL IMMIGRATION ENFORCEMENT UNIT; TO REQUIRE EACH LAW ENFORCEMENT AGENCY OPERATING A COUNTY DETENTION FACILITY MUST ENTER INTO A WRITTEN AGREEMENT WITH THE UNITED STATES IMMIGRATION AND CUSTOMS ENFORCEMENT TO PARTICIPATE IN THE IMMIGRATION PROGRAM ESTABLISHED UNDER SECTION 287(G) OF THE IMMIGRATION AND NATIONALITY ACT, 8 USC \u00a7 1357 BY A CERTAIN DATE; TO AUTHORIZE THE GOVERNOR TO REMOVE FROM OFFICE ANY SHERIFF OR OTHER LOCAL OFFICIAL RESPONSIBLE FOR OPERATING A COUNTY DETENTION FACILITY FOR NEGLECT OR FAILURE TO PERFORM THE DUTIES OF THE OFFICE AS REQUIRED BY THIS ACT; TO PROVIDE THAT A GOVERNMENTAL ENTITY MAY NOT EXECUTE, AMEND, OR RENEW A CONTRACT WITH A COMMON CARRIER OR CONTRACTED CARRIER IF THE CARRIER IS WILLFULLY PROVIDING ANY SERVICE IN FURTHERANCE OF TRANSPORTING A PERSON INTO THE STATE OF MISSISSIPPI KNOWING THAT THE PERSON IS AN UNAUTHORIZED ALIEN, EXCEPT TO FACILITATE THE DETENTION, REMOVAL OR DEPARTURE OF THE PERSON FROM THIS STATE OR THE UNITED STATES; TO ALLOW A TAX CREDIT EQUAL TO THE AMOUNT OF ALL MONEY TRANSMISSION FEES ASSESSED PURSUANT TO SECTION 2 OF THIS ACT AND PAID BY THE TAXPAYER DURING THE TAX YEAR; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

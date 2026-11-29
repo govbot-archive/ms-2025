@@ -1,0 +1,147 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB676",
+  "title": "Certified Community Behavioral Health Clinics; Dept. of Mental Health and Medicaid apply to join Demonstration Program for certification of CMHCs as.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb676"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Read the Third Time",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died On Calendar",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Creekmore IV",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Paden",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Paden\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Anthony",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anthony\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0600-0699/HB0676IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0676IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0600-0699/HB0676IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Paden.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Anthony.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0676.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT RELATING TO CERTIFIED COMMUNITY BEHAVIORAL HEALTH CLINICS (CCBHC); TO REQUIRE THE STATE DEPARTMENT OF MENTAL HEALTH AND THE DIVISION OF MEDICAID TO SUBMIT AN APPLICATION TO THE FEDERAL SUBSTANCE ABUSE AND MENTAL HEALTH SERVICES ADMINISTRATION (SAMSHA) TO JOIN THE MEDICAID CCBHC DEMONSTRATION PROGRAM AT THE NEXT AVAILABLE APPLICATION PERIOD; TO PROVIDE THAT THE DIVISION OF MEDICAID, IN COLLABORATION WITH STATE DEPARTMENT OF MENTAL HEALTH, SHALL SUBMIT A STATE PLAN AMENDMENT TO CMS FOR THE PURPOSE OF IMPLEMENTING THE CCBHC MODEL AS A PILOT PROGRAM IN COMMUNITY MENTAL HEALTH REGIONS 6 AND 9 AS SOON AS POSSIBLE AFTER THE EFFECTIVE DATE OF THIS ACT; TO PROVIDE THAT THE CCBHC SYSTEM IN THE PILOT PROGRAM SHALL BE CONSISTENT WITH THE DEMONSTRATION PROGRAM ESTABLISHED BY FEDERAL LAWS GOVERNING THE CCBHC MODEL; TO PROVIDE THAT THE STATE DEPARTMENT OF MENTAL HEALTH SHALL BE THE ENTITY CHARGED WITH CERTIFYING AND MONITORING COMPLIANCE OF CCBHC CLINICS, AND THE DIVISION OF MEDICAID SHALL BE RESPONSIBLE FOR ESTABLISHING A PROSPECTIVE PAYMENT SYSTEM TO FUND THE CCBHC PROGRAM; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

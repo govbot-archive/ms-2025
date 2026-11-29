@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB407",
+  "title": "Mental health; authorize Department of Mental Health to establish minimum standards and services for privately-owned providers.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb407"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hines",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hines\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0400-0499/HB0407IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0407IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0407IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hines.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0407.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 41-4-7, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE DEPARTMENT OF MENTAL HEALTH TO CERTIFY, COORDINATE AND ESTABLISH MINIMUM STANDARDS AND ESTABLISH MINIMUM REQUIRED SERVICES FOR THE CERTIFICATION OF PRIVATELY-OWNED MENTAL HEALTH PROVIDERS WHO ARE NOT A PART OF THE STATE-OPERATED MENTAL HEALTH COMMUNITY PROVIDERS AND DO NOT RECEIVE FUNDING FROM STATE MENTAL HEALTH FUNDS PROVIDED BY THE DEPARTMENT; TO PROVIDE THAT THE ADDITIONAL CERTIFICATION CLASSIFICATION SHALL BE REQUIRED TO MEET MINIMUM STANDARDS FOR SERVICES AND SAFETY AS THOSE PROMULGATED FOR REGIONAL AND COMMUNITY MENTAL HEALTH PROVIDERS; TO AUTHORIZE THE DEPARTMENT TO PERMANENTLY WAIVE ANY ADDITIONAL REQUIREMENTS THAT ARE NOT SUITABLE FOR THE ENVIRONMENT, STRUCTURE OR SERVICES OFFERED BY SUCH PRIVATELY-OWNED MENTAL HEALTH PROVIDERS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

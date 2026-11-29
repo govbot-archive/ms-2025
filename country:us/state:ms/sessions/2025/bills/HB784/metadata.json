@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB784",
+  "title": "Retirees; may be employed full time in critical need or shortage position with PERS employer and draw full benefits.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb784"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs;Appropriations A",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McMillan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McMillan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0784IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0784IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0784IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McMillan.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0784.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 25-11-127, MISSISSIPPI CODE OF 1972, TO AUTHORIZE RETIRED MEMBERS OF THE PUBLIC EMPLOYEES' RETIREMENT SYSTEM TO BE EMPLOYED IN A POSITION FOR WHICH THE EMPLOYER HAS A CRITICAL NEED FOR OR SHORTAGE OF EMPLOYEES AND DRAW THE FULL AMOUNT OF THE RETIREE'S RETIREMENT ALLOWANCE, DURING WHICH TIME THE RETIREE MAY WORK THE FULL NUMBER OF NORMAL WORKING DAYS FOR THE POSITION AND RECEIVE THE FULL AMOUNT OF THE SALARY IN EFFECT FOR THE POSITION AT THE TIME OF EMPLOYMENT; TO PROVIDE THAT BEFORE A RETIREE MAY BE EMPLOYED IN SUCH A POSITION, THE EMPLOYER MUST PROVIDE SATISFACTORY EVIDENCE WITH QUANTIFIABLE NUMBERS TO THE RETIREMENT SYSTEM OF THE EXISTENCE OF A CRITICAL NEED FOR OR SHORTAGE OF EMPLOYEES IN THE EMPLOYER'S AGENCY, DEPARTMENT, INSTITUTION OR POLITICAL SUBDIVISION, AND SATISFACTORY EVIDENCE THAT THE EMPLOYEE HAS THE EDUCATION AND EXPERIENCE NECESSARY FOR THE POSITION FOR WHICH THERE IS A CRITICAL NEED OR SHORTAGE AND IN WHICH HE OR SHE WILL BE EMPLOYED; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

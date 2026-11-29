@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1247",
+  "title": "Mississippi Dyslexia Education Loan Repayment Program; establish in place of forgivable loan program and prescribe requirements of eligibility.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1247"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scoggin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scoggin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1200-1299/HB1247IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1247IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1247IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scoggin.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1247.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 37-106-71, MISSISSIPPI CODE OF 1972, TO TRANSITION THE \"MISSISSIPPI DYSLEXIA EDUCATION FORGIVABLE LOAN PROGRAM\" TO A LOAN REPAYMENT PROGRAM TO BE ADMINISTERED BY THE MISSISSIPPI POSTSECONDARY EDUCATION FINANCIAL ASSISTANCE BOARD; TO PROVIDE THAT ELIGIBILITY IS LIMITED TO STUDENTS WHO HAVE GRADUATED WITH A MASTER'S DEGREE IN DYSLEXIA THERAPY FROM AN ACCREDITED INSTITUTION OF HIGHER LEARNING APPROVED BY THE STATE DEPARTMENT OF EDUCATION; TO PROVIDE ADDITIONAL RESIDENCY REQUIREMENTS AS WELL AS REQUIREMENTS FOR FULL-TIME EMPLOYMENT AS A LICENSED DYSLEXIA THERAPIST PROVIDING DYSLEXIA INSTRUCTION OR CLINICAL SERVICE IN A PUBLIC SCHOOL OR CHARTER SCHOOL, SCHOOL DISTRICT, OR NONPUBLIC SCHOOL APPROVED BY THE STATE DEPARTMENT OF EDUCATION; TO REQUIRE RECIPIENTS TO HAVE AN OUTSTANDING QUALIFYING EDUCATIONAL LOAN RECEIVED PRIOR AND NOT IN DEFAULT OR DELINQUENT ON ANY EXISTING EDUCATIONAL LOAN; TO PROVIDE THE AWARDS SHALL BE ISSUED ON A FIRST-COME, FIRST-SERVED BASIS, AND SHALL BE CAPPED AT $6,000.00 PER YEAR FOR EACH YEAR OF EMPLOYMENT UP TO A MAXIMUM OF THREE YEARS, TO PRESCRIBE ADDITIONAL CRITERIA REQUIRED BY THE MISSISSIPPI POSTSECONDARY EDUCATION FINANCIAL ASSISTANCE BOARD FOR ADMINISTRATION OF THE LOAN REPAYMENT PROGRAM; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

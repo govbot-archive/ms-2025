@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2648",
+  "title": "Mississippi Recall Act of 2025; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2648"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Elections;Accountability, Efficiency, Transparency",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "England",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"England\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2648IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2648IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2648IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/England.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2648.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI RECALL ACT OF 2025 TO PROVIDE A PROCEDURE FOR THE RECALL OF STATE OFFICIALS, MEMBERS OF THE LEGISLATURE AND LOCAL ELECTED OFFICIALS; TO PROVIDE DEFINITIONS; TO PRESCRIBE THOSE OFFICIALS SUBJECT TO RECALL; TO PRESCRIBE THE NUMBER OF ELECTORS NEEDED TO DEMAND A RECALL; TO PROVIDE FOR THE APPLICATION FOR AND TIME OF FILING A RECALL PETITION BY SPONSORS; TO PROVIDE A FORM FOR THE RECALL PETITION; TO PRESCRIBE THOSE ELECTORS ELIGIBLE TO SIGN A RECALL PETITION AND A PROCEDURE FOR THE VERIFICATION OF SIGNATURES; TO PROHIBIT CERTAIN PERSONS FROM CIRCULATING A PETITION OR APPLICATION; TO PROVIDE FOR THE DETERMINATION OF LEGAL SUFFICIENCY OF A PETITION BY THE LOCAL BOARD OF ELECTION COMMISSIONERS; TO PROVIDE FOR THE MANNER OF CONDUCTING A RECALL ELECTION; TO PROVIDE FOR THE FILING OF SUBSEQUENT RECALL PETITIONS FOLLOWING A RECALL ELECTION OR DENIAL OF RECALL PETITION; TO REQUIRE THE SECRETARY OF STATE TO PRINT THE APPLICATION FORMS AND PETITION FORMS AND DISTRIBUTE THE FORMS TO THE BOARDS OF ELECTION COMMISSIONERS; TO AUTHORIZE THE STATE BOARD OF ELECTION COMMISSIONERS TO PROMULGATE REGULATIONS TO IMPLEMENT THIS ACT; TO AUTHORIZE AN APPLICATION TO THE CIRCUIT COURT TO COMPEL COMPLIANCE WITH RECALL PROCEDURES; TO PROHIBIT GIVING OR RECEIVING MONEY TO SIGN PETITIONS OR AFFIDAVITS FOR RECALL AND OTHER RECALL INFRACTIONS, AND TO PROVIDE CRIMINAL PENALTIES THEREFOR; TO REPEAL SECTIONS 25-5-3 THROUGH 25-5-37, MISSISSIPPI CODE OF 1972, WHICH PROVIDE A RECALL PROCEDURE FOR LOCAL OFFICIALS PURSUANT TO PETITION AND ELECTION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

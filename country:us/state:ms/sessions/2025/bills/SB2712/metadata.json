@@ -1,0 +1,164 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2712",
+  "title": "Protecting Patient Access to Physician-Administered Drugs Act; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountability, Efficiency, Transparency",
+    "Insurance",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2712"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Public Health and Human Services;Accountability, Efficiency, Transparency",
+      "date": "2025-02-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boyd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2712PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2712PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2712IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2712IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2712PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2712.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ENACT THE PROTECTING PATIENT ACCESS TO PHYSICIAN-ADMINISTERED DRUGS ACT; TO STATE LEGISLATIVE INTENT; TO DEFINE CERTAIN TERMS; TO PROHIBIT A HEALTH INSURANCE ISSUER, PHARMACY BENEFIT MANAGER OR THE AGENT OF EITHER FROM REFUSING TO AUTHORIZE, APPROVE OR PAY A PARTICIPATING PROVIDER FOR PROVIDING COVERED PHYSICIAN-ADMINISTERED DRUGS AND RELATED SERVICES TO COVERED PERSONS; TO PROHIBIT A HEALTH INSURANCE ISSUER, PHARMACY BENEFIT MANAGER OR THE AGENT OF EITHER FROM REQUIRING A COVERED PERSON TO PAY ANY PENALTY OR ADDITIONAL FEE NOT OTHERWISE APPLICABLE TO COST-SHARING AMOUNTS PAYABLE BY THE COVERED PERSON TO OBTAIN THE PHYSICIAN-ADMINISTERED DRUG WHEN PROVIDED BY A PARTICIPATING PROVIDER; TO PROVIDE THAT ALL PROVIDER AGREEMENTS SHALL BE CONSTRUED TO INCLUDE A PROVISION THAT, WHEN ALL CRITERIA FOR MEDICAL NECESSITY ARE MET, THE DRUG AND ITS ADMINISTRATION SHALL BE PAYABLE IRRESPECTIVE OF WHETHER THE PARTICIPATING PROVIDER OBTAINS PHYSICIAN-ADMINISTERED DRUGS FROM A PHARMACY THAT IS NOT A PARTICIPATING PROVIDER IN THE HEALTH INSURANCE ISSUER'S NETWORK; TO PROVIDE PAYMENT RATES TO PARTICIPATING PROVIDERS; TO PROVIDE THAT CONTRACT PROVISIONS IN CONFLICT WITH THIS ACT SHALL BE NULL, VOID AND UNENFORCEABLE; TO PROVIDE THAT A VIOLATION OF THIS ACT SHALL BE CONSIDERED A VIOLATION OF THE CONSUMER PROTECTION ACT, AND SHALL SUBJECT THE VIOLATOR TO ANY AND ALL ACTIONS PROVIDED FOR IN THE CONSUMER PROTECTION ACT; TO AMEND SECTION 75-24-5, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PROVISIONS OF THIS ACT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

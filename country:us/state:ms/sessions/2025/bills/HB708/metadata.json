@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB708",
+  "title": "Nuclear generating plants; repeal provisions of law that provides ad valorem tax exemption for.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Utilities",
+    "Ways and Means"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb708"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Utilities;Ways and Means",
+      "date": "2025-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Harness",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Harness\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0700-0799/HB0708IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0708IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0700-0799/HB0708IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Harness.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0708.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 27-35-309, MISSISSIPPI CODE OF 1972, TO REPEAL THE PROVISION OF LAW THAT EXEMPTS FROM AD VALOREM TAXATION ANY NUCLEAR GENERATING PLANT LOCATED IN THE STATE WHICH IS OWNED OR OPERATED BY A PUBLIC UTILITY RENDERING ELECTRIC SERVICE WITHIN THE STATE AND WHICH IS NOT OWNED OR OPERATED BY AN INSTRUMENTALITY OF THE FEDERAL GOVERNMENT, AND THAT PROVIDES FOR SUCH A PUBLIC UTILITY TO MAKE PAYMENTS IN LIEU OF AD VALOREM TAXES; TO BRING FORWARD SECTIONS 19-9-151, 19-9-153, 19-9-155 AND 19-9-157, MISSISSIPPI CODE OF 1972, WHICH RELATE TO IN-LIEU PAYMENTS TO COUNTIES IN WHICH NUCLEAR GENERATING PLANTS ARE LOCATED, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 27-39-305, MISSISSIPPI CODE OF 1972, WHICH AUTHORIZES COUNTIES TO LEVY AD VALOREM TAXES FOR MAINTENANCE AND CONSTRUCTION OF ROADS AND BRIDGES, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 27-39-320, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR LIMITATIONS ON INCREASES OF AD VALOREM TAX REVENUES, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 33-15-51, MISSISSIPPI CODE OF 1972, WHICH CREATES THE GRAND GULF DISASTER ASSISTANCE TRUST FUND, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 37-57-105, MISSISSIPPI CODE OF 1972, WHICH AUTHORIZES AND PROVIDES THE PROCEDURE FOR THE LEVY OF CERTAIN AD VALOREM TAXES FOR SCHOOL DISTRICT PURPOSES, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 37-151-87, MISSISSIPPI CODE OF 1972, WHICH RELATES TO THE REDUCTION OF LOCAL SUPPLEMENT OR SUPPORT FROM AD VALOREM TAXATION UNDER THE MISSISSIPPI STUDENT FUNDING FORMULA, FOR THE PURPOSES OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTION 37-151-211, MISSISSIPPI CODE OF 1972, WHICH REQUIRES TAX ASSESSORS TO FILE CERTAIN REPORTS WITH THE STATE DEPARTMENT OF EDUCATION AND REQUIRES THE DEPARTMENT TO CALCULATE A SCHOOL DISTRICT'S REQUIRED MINIMUM MILLAGE AND THE CONTRIBUTION TO THE COST OF THE TOTAL FUNDING FORMULA REQUIRED OF EACH SCHOOL DISTRICT AND CHARTER SCHOOL UNDER THE MISSISSIPPI STUDENT FUNDING FORMULA, FOR THE PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2066",
+  "title": "Elections; authorize online voter registration and preelection day voting.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2066"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Elections",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Blount",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Blount\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2001-2099/SB2066IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2066IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2001-2099/SB2066IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Blount.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2066.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-49, MISSISSIPPI CODE OF 1972, TO AUTHORIZE QUALIFIED ELECTORS TO SUBMIT VOTER REGISTRATION APPLICATIONS THROUGH A SECURE INTERNET WEBSITE ESTABLISHED BY THE SECRETARY OF STATE; TO ESTABLISH THE PROCEDURE BY WHICH THE COUNTY REGISTRAR SHALL PROCESS ONLINE APPLICATIONS; TO AMEND SECTIONS 23-15-35, 23-15-37, 23-15-39, 23-15-41 AND 23-15-79, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AUTHORIZE A QUALIFIED ELECTOR TO VOTE NOT MORE THAN 21 DAYS NOR LESS THAN TWO DAYS BEFORE THE DATE OF AN ELECTION; TO PROVIDE THAT PREELECTION VOTING MAY BE CONDUCTED IN THE REGISTRAR'S OFFICE; TO REQUIRE A PERSON WHO DESIRES TO VOTE DURING THE PREELECTION DAY VOTING PERIOD TO APPEAR AT THE REGISTRAR'S OFFICE AND TO PROVIDE THAT AFTER SIGNING THE RECEIPT BOOK SUCH PERSON SHALL BE ENTITLED TO VOTE AT THE REGISTRAR'S OFFICE IN THE SAME MANNER AS HE OR SHE WOULD AT HIS OR HER VOTING PRECINCT ON THE DAY OF THE ELECTION; TO PROVIDE THAT THE ELECTION LAWS THAT GOVERN PROCEDURES FOR A PERSON WHO APPEARS TO VOTE ON THE DAY OF ELECTION SHALL APPLY WHEN A PERSON APPEARS TO VOTE DURING THE PREELECTION DAY VOTING PERIOD; TO PROVIDE THAT ALL VOTES CAST DURING THE PREELECTION DAY VOTING PERIOD SHALL BE FINAL; TO PROVIDE THAT THE VOTES CAST DURING THE PREELECTION DAY VOTING PERIOD SHALL BE ANNOUNCED SIMULTANEOUSLY WITH THE VOTES CAST ON ELECTION DAY; TO PROVIDE THAT EACH CANDIDATE SHALL HAVE THE RIGHT TO BE PRESENT AT THE REGISTRAR'S OFFICE AND TO CHALLENGE THE QUALIFICATIONS OF ANY PERSON OFFERING TO PREELECTION VOTE IN THE SAME MANNER AS PROVIDED BY LAW AT THE POLLING PLACE ON THE DAY OF THE ELECTION; TO REQUIRE THE SECRETARY OF STATE TO PROMULGATE RULES AND REGULATIONS NECESSARY TO EFFECTUATE PREELECTION DAY VOTING; TO AMEND SECTION 23-15-195, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; TO AMEND SECTION 23-15-627, MISSISSIPPI CODE OF 1972, TO REVISE THE CATEGORIES OF VOTERS WHO MAY CAST AN ABSENTEE BALLOT; TO AMEND SECTION 23-15-637, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT ALL ABSENTEE BALLOTS MUST BE RECEIVED BY THE REGISTRAR BY A CERTAIN TIME ON THE DAY BEFORE THE ELECTION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1389",
+  "title": "Nonopioid drugs for pain management; require health plans and Medicaid to cover and not make use of more restrictive than for opioid drugs.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1389"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance;Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cockerham",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cockerham\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1389IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1389IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1389IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Cockerham.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1389.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE ALL HEALTH BENEFIT PLANS TO DEVELOP A PLAN TO PROVIDE ADEQUATE COVERAGE AND ACCESS TO A BROAD SPECTRUM OF PAIN MANAGEMENT SERVICES, INCLUDING NONOPIOID MEDICINAL DRUGS OR DRUG PRODUCTS FOR THE TREATMENT OR MANAGEMENT OF PAIN, AND NONPHARMACOLOGIC, NONOPERATIVE PAIN MANAGEMENT MODALITIES, THAT SERVE AS ALTERNATIVES TO THE PRESCRIBING OF OPIOID DRUGS; TO REQUIRE HEALTH BENEFITS PLANS TO PROVIDE COVERAGE OF AT LEAST TWO ALTERNATIVE PRESCRIPTION MEDICATION TREATMENT OPTIONS APPROVED BY THE UNITED STATES FOOD AND DRUG ADMINISTRATION (FDA) FOR THE TREATMENT OF PAIN AND AT LEAST THREE ALTERNATIVE NONPHARMACOLOGIC TREATMENT MODALITIES; TO PROHIBIT HEALTH BENEFITS PLANS FROM ESTABLISHING UTILIZATION CONTROLS, INCLUDING PRIOR AUTHORIZATION OR STEP THERAPY REQUIREMENTS, FOR CLINICALLY APPROPRIATE NONOPIOID MEDICINAL DRUGS OR DRUG PRODUCTS APPROVED BY THE FDA FOR THE TREATMENT OR MANAGEMENT OF PAIN, THAT ARE MORE RESTRICTIVE OR EXTENSIVE THAN THE LEAST RESTRICTIVE OR EXTENSIVE UTILIZATION CONTROLS APPLICABLE TO ANY CLINICALLY APPROPRIATE OPIOID DRUG; TO AMEND SECTION 43-13-117, MISSISSIPPI CODE OF 1972, TO REQUIRE THE DIVISION OF MEDICAID, IN ESTABLISHING AND MAINTAINING A MANDATORY PREFERRED DRUG LIST, TO ENSURE THAT NO NONOPIOID DRUG APPROVED BY THE FDA FOR THE TREATMENT OR MANAGEMENT OF PAIN WILL BE DISADVANTAGED OR DISCOURAGED WITH RESPECT TO COVERAGE RELATIVE TO ANY OPIOID OR NARCOTIC DRUG FOR THE TREATMENT OR MANAGEMENT OF PAIN ON SUCH PREFERRED DRUG LIST; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

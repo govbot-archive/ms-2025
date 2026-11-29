@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB192",
+  "title": "Driver's license; suspend for failure of accused to appear in court.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb192"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Newman",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Newman\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0192IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0192IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0192IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Newman.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0192.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTIONS 63-1-51 AND 63-1-216, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE COMMISSIONER OF PUBLIC SAFETY TO SUSPEND THE DRIVER'S LICENSE OF PERSON WHO FAIL TO APPEAR FOR COURT OR OTHERWISE DISPOSE OF HIS OR HER CHARGES OF A SERIOUS TRAFFIC VIOLATION BEFORE THE SCHEDULED COURT APPEARANCE AS STATED ON THE UNIFORM TRAFFIC CITATION; TO PRESCRIBE THE PROCEDURE TO BE FOLLOWED BY THE CLERK OF THE COURT IN THE AFFECTED JURISDICTION TO PROVIDE NOTICE TO THE ACCUSED AND THE APPROPRIATE INFORMATION TO THE DEPARTMENT OF PUBLIC SAFETY-DRIVER SERVICES BUREAU TO EFFECTUATE THE SUSPENSION; TO PRESCRIBE THE CONDITIONS AND REQUIREMENTS UNDER WHICH THE DRIVERS'S LICENSE OF AN ACCUSED MAY BE REINSTATED; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

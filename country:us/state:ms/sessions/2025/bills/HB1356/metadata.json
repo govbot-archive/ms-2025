@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1356",
+  "title": "Election commissioners; require to conduct an audit of ballots in certain precincts.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Apportionment and Elections"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1356"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Apportionment and Elections",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eubanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eubanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1356IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1356IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1356IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Eubanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1356.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 23-15-615, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT, IN ADDITION TO THE PROCEDURAL AUDIT CONDUCTED BY THE SECRETARY OF STATE, THE ELECTION COMMISSIONERS, IN CONJUNCTION WITH THE REGISTRAR, SHALL MANUALLY TABULATE THE BALLOTS CAST IN THE PRECINCTS THAT THE SECRETARY OF STATE HAS CONDUCTED A PROCEDURAL AUDIT IN AND COMPARE THE RESULTS WITH THE RESULTS PRODUCED BY THE VOTING MACHINE; TO PROVIDE THAT IF A DISCREPANCY OF MORE THAN ONE PERCENT EXISTS, THE ELECTION COMMISSIONERS, IN CONJUNCTION WITH THE REGISTRAR, SHALL COMMENCE A FULL MANUAL HAND COUNT OF BALLOTS; TO PROVIDE THAT THE REGISTRAR SHALL PROMPTLY REPORT RESULTS OF THE MANUAL TABULATION TO THE SECRETARY OF STATE; TO PROVIDE WHAT SHALL BE INCLUDED IN THE REPORT; TO PROVIDE THAT THE SECRETARY OF STATE SHALL PUBLISH HIS REPORT AS WELL AS THE REPORT OF THE ELECTION COMMISSIONERS ON HIS OFFICIAL WEBSITE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

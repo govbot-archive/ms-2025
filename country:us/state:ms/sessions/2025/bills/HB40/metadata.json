@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB40",
+  "title": "Health insurance; require coverage of medically necessary treatment of mental health and substance use disorders.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb40"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Currie",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Currie\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0001-0099/HB0040IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0040IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0040IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Currie.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0040.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THAT EVERY INSURANCE POLICY ISSUED, AMENDED, OR RENEWED ON OR AFTER JANUARY 1, 2026, THAT PROVIDES HOSPITAL, MEDICAL, OR SURGICAL COVERAGE TO PROVIDE COVERAGE FOR MEDICALLY NECESSARY TREATMENT OF MENTAL HEALTH AND SUBSTANCE USE DISORDERS; TO PROHIBIT INSURERS FROM LIMITING BENEFITS OR COVERAGE FOR CHRONIC OR PERVASIVE MENTAL HEALTH AND SUBSTANCE USE DISORDERS TO SHORT-TERM OR ACUTE TREATMENT AT ANY LEVEL OF CARE PLACEMENT; TO PROHIBIT INSURERS FROM LIMITING BENEFITS OR COVERAGE FOR MEDICALLY NECESSARY SERVICES ON THE BASIS THAT THOSE SERVICES SHOULD BE OR COULD BE COVERED BY A PUBLIC ENTITLEMENT PROGRAM; TO PROHIBIT INSURERS FROM ADOPTING, IMPOSING, OR ENFORCING TERMS IN ITS POLICIES OR PROVIDER AGREEMENTS THAT UNDERMINE, ALTER, OR CONFLICT WITH THE REQUIREMENTS OF THIS ACT; TO REQUIRE INSURERS TO USE CURRENT GENERALLY ACCEPTED STANDARDS OF MENTAL HEALTH AND SUBSTANCE USE DISORDER CARE TO DETERMINE THE MEDICAL NECESSITY OF HEALTH CARE SERVICES AND BENEFITS FOR THE DIAGNOSIS, PREVENTION, AND TREATMENT OF MENTAL HEALTH AND SUBSTANCE USE DISORDERS; TO REQUIRE INSURERS, IN CONDUCTING UTILIZATION REVIEW OF ALL COVERED HEALTH CARE SERVICES AND BENEFITS FOR THE DIAGNOSIS, PREVENTION, AND TREATMENT OF MENTAL HEALTH AND SUBSTANCE USE DISORDERS, TO APPLY THE LEVEL OF CARE PLACEMENT CRITERIA AND PRACTICE GUIDELINES SET FORTH IN THE MOST RECENT VERSIONS OF SUCH CRITERIA AND PRACTICE GUIDELINES, DEVELOPED BY THE NONPROFIT PROFESSIONAL ASSOCIATION FOR THE RELEVANT CLINICAL SPECIALTY; TO REQUIRE INSURERS TO TAKE CERTAIN ACTIONS TO ENSURE THE PROPER USE OF THE CRITERIA DESCRIBED IN THE PRECEDING PROVISION; TO PROVIDE THAT IF AN INSURER CONTRACT CONTAINS A PROVISION THAT RESERVES DISCRETIONARY AUTHORITY TO THE INSURER TO DETERMINE ELIGIBILITY FOR BENEFITS OR COVERAGE, TO INTERPRET THE TERMS OF THE CONTRACT, OR TO PROVIDE STANDARDS OF INTERPRETATION OR REVIEW THAT ARE INCONSISTENT WITH THE LAWS OF THIS STATE, THAT PROVISION IS VOID AND UNENFORCEABLE; TO AUTHORIZE THE COMMISSIONER OF INSURANCE TO ASSESS CIVIL PENALTIES AGAINST INSURERS FOR EACH VIOLATION OF THIS ACT;\tTO AMEND SECTIONS 41-83-31, 83-9-27, 83-9-39, 83-9-41 AND 83-9-43, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING PROVISIONS; TO BRING FORWARD SECTIONS 83-9-29, 83-9-31 AND 83-9-37, MISSISSIPPI CODE OF 1972, WHICH RELATE TO INSURANCE COVERAGE FOR TREATMENT OF ALCOHOLISM AND MENTAL ILLNESS, FOR THE PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

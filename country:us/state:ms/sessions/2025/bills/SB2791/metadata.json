@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2791",
+  "title": "Grand jury investigations; require notice of investigation to law enforcement officers and opportunity to testify.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2791"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wiggins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wiggins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2700-2799/SB2791IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2791IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2700-2799/SB2791IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Wiggins.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2791.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THAT BEFORE A BILL OF INDICTMENT AGAINST A PRESENT OR FORMER LAW ENFORCEMENT OFFICER CHARGING THE OFFICER WITH A CRIME WHICH CONCERNS THE OFFICER'S USE OF LETHAL FORCE AND IS ALLEGED TO HAVE OCCURRED WHILE HE OR SHE WAS IN THE PERFORMANCE OF HIS OR HER DUTIES IS PRESENTED TO A GRAND JURY THAT THE OFFICER SHALL BE NOTIFIED IN WRITING OF THE CONTEMPLATED ACTION BY THE PROSECUTING ATTORNEY; TO REQUIRE THAT THE NOTICE TO THE OFFICER INFORM THE OFFICER OF THE GRAND JURY INVESTIGATION AND OFFER THE OFFICER THE OPPORTUNITY TO TESTIFY BEFORE THE GRAND JURY AT THE CONCLUSION OF THE STATE'S CASE-IN-CHIEF; TO PROVIDE THAT THE OFFICER MAY BE QUESTIONED BY THE PROSECUTING ATTORNEY OR MEMBERS OF THE GRAND JURY; TO PROVIDE A PROCEDURE FOR THE OFFICER TO TESTIFY; TO PROVIDE THAT THE OFFICER'S ATTORNEY SHALL NOT ASK THE OFFICER QUESTIONS OR OBJECT BASED ON EVIDENTIARY GROUNDS; TO AUTHORIZE THE PROSECUTING ATTORNEY TO PRESENT REBUTTAL EVIDENCE; TO PROHIBIT PROSECUTIONS FROM PROCEEDING WITHOUT A GRAND JURY INDICTMENT FOR SUCH CRIMES; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

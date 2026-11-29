@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1328",
+  "title": "Comprehensive Hurricane Damage Mitigation Program; rename to strengthen MS Homes Program and provide funding.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Insurance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1328"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Turner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Turner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1328IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1328IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1328IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Turner.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1328.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 83-1-191, MISSISSIPPI CODE OF 1972, TO RENAME THE COMPREHENSIVE HURRICANE DAMAGE MITIGATION PROGRAM TO THE STRENGTHEN MISSISSIPPI HOMES PROGRAM; TO INCLUDE WIND MITIGATION IN THE STRENGTHEN MISSISSIPPI HOMES PROGRAM; TO REMOVE THE PROVISIONS FOR A COST-BENEFIT STUDY ON WIND HAZARD MITIGATION CONSTRUCTION MEASURES, WIND CERTIFICATION AND HURRICANE MITIGATION INSPECTIONS, AND AN ADVISORY COUNCIL; TO INCREASE THE AMOUNTS OF FINANCIAL GRANTS OFFERED BY THE STRENGTHEN MISSISSIPPI HOMES PROGRAM TO FIFTEEN THOUSAND DOLLARS PER HOME AND TO ALLOW THE COMMISSIONER OF INSURANCE TO ESTABLISH CRITERIA FOR ISSUING OF GRANTS BY REGULATION; TO AUTHORIZE THE DEPARTMENT OF INSURANCE TO ENTER INTO CONTRACTS FOR PERSONAL AND PROFESSIONAL SERVICES TO IMPLEMENT THE STRENGTHEN MISSISSIPPI HOMES PROGRAM; TO RENAME THE COMPREHENSIVE HURRICANE DAMAGE MITIGATION PROGRAM FUND TO THE STRENGTHEN MISSISSIPPI HOMES PROGRAM FUND; TO AMEND SECTION 83-34-4, MISSISSIPPI CODE OF 1972, TO REVISE THE DIVERSION AND DISTRIBUTION OF THE NONADMITTED POLICY FEE; TO AMEND SECTION 83-5-73, MISSISSIPPI CODE OF 1972, TO INCREASE THE FEES OF AN AGENT'S CERTIFICATE OF AUTHORITY AND PROVIDE THAT PART OF THE FEE SHALL BE DEPOSITED INTO THE STRENGTHEN MISSISSIPPI HOMES FUND; TO AMEND SECTION 83-34-7, MISSISSIPPI CODE OF 1972, TO REVISE THE MAKEUP OF THE BOARD OF DIRECTORS OF THE MISSISSIPPI INSURANCE UNDERWRITING ASSOCIATION; TO PROVIDE THAT THE BOARD SHALL GET THE ADVICE AND CONSENT OF THE COMMISSIONER OF INSURANCE BEFORE REMOVAL OF THE EXECUTIVE DIRECTOR OF THE ASSOCIATION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

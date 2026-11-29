@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1489",
+  "title": "Technology Innovation Fund; establish.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1489"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "DR - TSDP: SA To AP",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Zuber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Zuber\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1400-1499/HB1489IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1489IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1400-1499/HB1489IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Zuber.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1489.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE TECHNOLOGY INNOVATION FUND TO BE ADMINISTERED BY THE MISSISSIPPI DEPARTMENT OF INFORMATION TECHNOLOGY SERVICES; TO PRESCRIBE THAT THE PURPOSE OF THE FUND IS TO PROVIDE FINANCIAL SUPPORT FOR TECHNOLOGY-DRIVEN PROJECTS THAT ADDRESS CRITICAL NEEDS, IMPROVE SERVICE DELIVERY AND FOSTER COLLABORATION AMONG PUBLIC AND PRIVATE ENTITIES; TO FACILITATE THE DEPLOYMENT OF EMERGING TECHNOLOGIES SUCH AS ARTIFICIAL INTELLIGENCE, BLOCKCHAIN, CLOUD COMPUTING, AND DATA ANALYTICS; TO PROMOTE EQUITABLE ACCESS TO TECHNOLOGY FOR UNDERSERVED COMMUNITIES; TO ENHANCE CYBERSECURITY AND PROTECT STATE DIGITAL INFRASTRUCTURE; TO AUTHORIZE FUNDING MECHANISMS INCLUDING INITIAL APPROPRIATION, CLOUD SERVICE SALES REVENUE, PUBLIC-PRIVATE PARTNERSHIPS, AND FEDERAL GRANTS; TO REQUIRE REPORTING AND ACCOUNTABILITY FOR FUNDED PROJECTS; TO AMEND SECTIONS 25-53-5 AND 25-53-29, MISSISSIPPI CODE OF 1972, IN CONFORMITY WITH THIS ACT; TO BRING FORWARD SECTION 25-53-151 FOR POSSIBLE AMENDMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

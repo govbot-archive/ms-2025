@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2895",
+  "title": "Parental consent for minor's healthcare treatment; establish certain provisions related thereto.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2895"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A;Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "England",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"England\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2800-2899/SB2895IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2895IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2800-2899/SB2895IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/England.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2895.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 41-41-3, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT A HEALTH CARE PROVIDER MAY PROVIDE HEALTH CARE NOT PROHIBITED BY LAW FOR AN UNEMANCIPATED MINOR ONLY AFTER FIRST OBTAINING THE CONSENT OF A PARENT, GUARDIAN OR SURROGATE; TO SET FORTH CERTAIN CONSENT REQUIREMENT EXCEPTIONS; TO AMEND SECTION 41-41-17, MISSISSIPPI CODE OF 1972, TO DELETE THE AUTHORIZATION THAT MINORS MAY PARTICIPATE AS SUBJECTS IN RESEARCH; TO AMEND SECTION 41-42-7, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT CONTRACEPTIVE SUPPLIES AND INFORMATION MAY NOT BE FURNISHED BY A PHYSICIAN TO ANY MINOR EXCEPT IN CERTAIN CASES; TO REPEAL SECTION 41-41-13, MISSISSIPPI CODE OF 1972, WHICH PROVIDES THAT NO PARENTAL CONSENT IS REQUIRED FOR TREATMENT OF VENEREAL DISEASE; TO REPEAL SECTION 41-41-14, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR MENTAL HEALTH TREATMENT OF MINORS AGE 15 AND OVER WITHOUT PARENTAL CONSENT; TO CREATE A NEW SECTION THAT AUTHORIZES A PARENT TO BRING SUIT FOR ANY VIOLATION OF THIS ACT; TO PROVIDE THAT ANY PERSON WHO SUCCESSFULLY ASSERTS A CLAIM OR DEFENSE UNDER THIS ACT MAY RECOVER DECLARATORY RELIEF, INJUNCTIVE RELIEF, NOMINAL DAMAGES, COMPENSATORY DAMAGES, REASONABLE ATTORNEY'S FEES AND COSTS AND ANY OTHER APPROPRIATE RELIEF; TO PROVIDE THAT SOVEREIGN, GOVERNMENTAL AND QUALIFIED IMMUNITIES TO SUIT AND FROM LIABILITY ARE WAIVED AND ABOLISHED TO THE EXTENT OF LIABILITY CREATED BY THIS ACT;  AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

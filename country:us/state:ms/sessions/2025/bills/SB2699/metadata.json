@@ -1,0 +1,301 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2699",
+  "title": "Patient's Right to Informed Health Care Choices Act & prohibitions against deceptive advertising by providers; delete repealers on.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services",
+    "Public Health and Welfare"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2699"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Welfare",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Transmitted To House",
+      "date": "2025-02-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass As Amended",
+      "date": "2025-02-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Passed As Amended",
+      "date": "2025-03-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Returned For Concurrence",
+      "date": "2025-03-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Concurred in Amend From House",
+      "date": "2025-03-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-03-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Signed",
+      "date": "2025-03-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Approved by Governor",
+      "date": "2025-03-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bryan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bryan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2699SG.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2699SG.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2699IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2699IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed the upper",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2600-2699/SB2699PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2699PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment Report for Senate Bill No. 2699",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/Amendment_Report_for_SB2699.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/Amendment_Report_for_SB2699.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Committee Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/SB2699_H_Cmte_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/SB2699_H_Cmte_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Amendment No 1 to Amendment No 1 (Adopted) (Voice Vote)",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/ham/SB2699_H_Amend_01_to_Amend_01.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/ham/SB2699_H_Amend_01_to_Amend_01.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2699SG.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Bryan.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2699.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REPEAL SECTION 41-121-11, MISSISSIPPI CODE OF 1972, WHICH IS THE REPEALER ON THE PATIENT'S RIGHT TO INFORMED HEALTH CARE CHOICES ACT RELATING TO ADVERTISEMENTS FOR HEALTH CARE SERVICES; TO REENACT SECTIONS 41-121-1 THROUGH 41-121-9, MISSISSIPPI CODE OF 1972, WHICH ARE THE PATIENT'S RIGHT TO INFORMED HEALTH CARE CHOICES ACT; TO AMEND REENACTED SECTION 41-121-3, MISSISSIPPI CODE OF 1972, TO MAKE A MINOR, NONSUBSTANTIVE CHANGE; TO AMEND SECTIONS 73-6-19, 73-9-61, 73-15-29, 73-19-23, 73-21-97, 73-26-5, 73-27-13 AND 73-39-77, MISSISSIPPI CODE OF 1972, TO DELETE THE REPEALERS ON THE PROVISIONS THAT MAKE VIOLATIONS OF THE PATIENT'S RIGHT TO INFORMED HEALTH CARE CHOICES ACT BY HEALTH CARE PRACTITIONERS SPECIFIC GROUNDS FOR DISCIPLINARY ACTION AGAINST LICENSEES; TO CREATE THE MISSISSIPPI GENETIC COUNSELOR PRACTICE ACT; TO PROVIDE FOR THE LICENSURE AND REGULATION OF GENETIC COUNSELORS BY THE STATE BOARD OF HEALTH; TO DEFINE CERTAIN TERMS AND DEFINE THE SCOPE OF PRACTICE OF GENETIC COUNSELING; TO PROVIDE THAT FROM AND AFTER JANUARY 1, 2025, A LICENSE ISSUED UNDER THIS ACT IS REQUIRED TO ENGAGE IN THE PRACTICE OF GENETIC COUNSELING; TO PROHIBIT PERSONS FROM HOLDING THEMSELVES OUT AS GENETIC COUNSELORS UNLESS THEY ARE LICENSED IN ACCORDANCE WITH THIS ACT; TO PRESCRIBE THE MINIMUM QUALIFICATIONS FOR GENETIC COUNSELING LICENSURE; TO PROVIDE FOR RECIPROCAL LICENSURE FOR PERSONS WHO ARE LICENSED OR REGISTERED AS A GENETIC COUNSELOR UNDER THE LAWS OF ANOTHER STATE; TO AUTHORIZE THE BOARD TO GRANT PROVISIONAL GENETIC COUNSELOR LICENSES FOR PERSONS WHO HAVE BEEN GRANTED ACTIVE CANDIDATE STATUS; TO PRESCRIBE CONTINUING EDUCATION REQUIREMENTS FOR LICENSEES; TO PROVIDE EXEMPTIONS FROM LICENSURE FOR CERTAIN PERSONS; TO CREATE THE MISSISSIPPI COUNCIL OF ADVISORS IN GENETIC COUNSELING TO ADVISE THE BOARD AND DEPARTMENT ON MATTERS RELATING TO THE ADMINISTRATION AND INTERPRETATION OF THE PROVISIONS OF THIS ACT; TO PRESCRIBE THE POWERS AND DUTIES OF THE BOARD IN ADMINISTERING THE PROVISIONS OF THIS ACT; TO AUTHORIZE THE BOARD TO DENY, SUSPEND OR REVOKE LICENSES FOR CERTAIN CONDUCT; TO AUTHORIZE THE BOARD TO RECEIVE AND PROCESS COMPLAINTS AND INVESTIGATE ALLEGATIONS OR PRACTICES VIOLATING THE PROVISIONS OF THIS ACT; TO AUTHORIZE THE BOARD TO SEEK INJUNCTIVE RELIEF TO PROHIBIT PERSONS FROM PROVIDING SERVICES AS A GENETIC COUNSELOR WITHOUT BEING LICENSED UNDER THIS ACT; TO PROVIDE CRIMINAL PENALTIES FOR VIOLATIONS OF THIS ACT; TO CREATE A TASK FORCE TO STUDY ALTERNATIVE FUNDING PROGRAMS AND THEIR EFFECT ON PATIENT ACCESS TO AFFORDABLE PRESCRIPTION DRUGS IN MISSISSIPPI; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

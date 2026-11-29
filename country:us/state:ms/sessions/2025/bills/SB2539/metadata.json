@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2539",
+  "title": "School resource officers; enhance provisions for.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2539"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Parker",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Parker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Boyd",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Boyd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Williams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2539IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2539IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2539IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Parker.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Boyd.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Williams.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2539.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROVIDE THAT, FOR THE 2025-2026 SCHOOL YEAR, THE STATE DEPARTMENT OF EDUCATION SHALL IMPLEMENT A PILOT PROGRAM IN 12 SCHOOL DISTRICTS REQUIRING THAT SCHOOL RESOURCE OFFICERS SERVE AS MENTORS FOR STUDENTS IN SCHOOLS; TO PROVIDE THAT THREE SCHOOL DISTRICTS FROM EACH CONGRESSIONAL DISTRICT SHALL BE SELECTED TO PARTICIPATE, UNLESS FEWER THAN THREE SCHOOL DISTRICTS FROM A CONGRESSIONAL DISTRICT APPLY; TO AMEND SECTION 37-3-82, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT ALL AGENCIES RECEIVING AWARDS THROUGH THE MISSISSIPPI COMMUNITY ORIENTED POLICING SERVICES IN SCHOOLS (MCOPS) GRANT PROGRAM MUST SEND THE SCHOOL RESOURCE OFFICERS FUNDED BY THE GRANT TO THE MISSISSIPPI LAW ENFORCEMENT OFFICERS' TRAINING ACADEMY, WHERE THEY SHALL BE REQUIRED TO PARTICIPATE IN TRAINING THROUGH THE ADVANCED LAW ENFORCEMENT RAPID RESPONSE TRAINING PROGRAM AT THE ACADEMY, OR TO ANOTHER STATE-RECOGNIZED LAW ENFORCEMENT ACADEMY, WHERE THEY SHALL BE REQUIRED TO PARTICIPATE IN A COMPARABLE TRAINING PROGRAM; TO PROVIDE THAT, BEGINNING WITH THE 2026-2027 SCHOOL YEAR, THE MCOPS PROGRAM SHALL PROVIDE A MINIMUM OF ONE GRANT FOR ONE SCHOOL RESOURCE OFFICER TO SERVE IN EACH SCHOOL DISTRICT, REGARDLESS OF WHETHER THE GRANT RECIPIENT IS A SCHOOL DISTRICT OR A LAW ENFORCEMENT AGENCY, PROVIDED THAT THE APPLICANT MEETS THE REQUIREMENTS FOR GRANT APPLICANTS; TO AMEND SECTION 37-7-321, MISSISSIPPI CODE OF 1972, TO REQUIRE A SCHOOL RESOURCE OFFICER'S TRAINING TO CONSIST OF STANDARD LAW ENFORCEMENT TRAINING, TOGETHER WITH A SPECIFIC TRAINING CURRICULUM FOR SCHOOL RESOURCE OFFICERS DEVELOPED BY THE STATE DEPARTMENT OF EDUCATION, WHICH SHALL INCLUDE INSTRUCTION ON MENTORING STUDENTS AND DEVELOPING RELATIONSHIPS WITH SCHOOL PERSONNEL, STUDENTS, PARENTS AND GUARDIANS, AND THE LOCAL COMMUNITY; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

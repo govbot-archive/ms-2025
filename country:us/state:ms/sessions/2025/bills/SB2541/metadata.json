@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2541",
+  "title": "Alcoholic beverages; authorize the sale of wine in grocery stores.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Finance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2541"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Finance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michel",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michel\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2500-2599/SB2541IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2541IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2500-2599/SB2541IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Michel.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2541.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 67-1-5, MISSISSIPPI CODE OF 1972, TO DEFINE THE TERM \"GROCERY STORE\"; TO AMEND SECTION 67-1-51, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE DEPARTMENT OF REVENUE TO ISSUE GROCERY STORE WINE-ONLY RETAILER'S PERMITS THAT AUTHORIZE THE HOLDER THEREOF TO SELL WINE AT RETAIL AT A GROCERY STORE IN ORIGINAL SEALED AND UNOPENED PACKAGES NOT TO BE CONSUMED ON THE PREMISES WHERE SOLD; TO PROVIDE THAT THE HOLDER OF A PACKAGE RETAILER'S PERMIT MAY SELL OTHER PRODUCTS AND MERCHANDISE, EXCEPT BEER, BUT MUST DERIVE AT LEAST 50% OF THE REVENUE OF THE LICENSED PREMISES FROM THE RETAIL SALE OF ALCOHOLIC BEVERAGES IN ORIGINAL SEALED AND UNOPENED PACKAGES NOT TO BE CONSUMED ON THE LICENSED PREMISES; TO AUTHORIZE A PERSON TO OWN OR CONTROL ANY INTEREST IN MORE THAN SIX PACKAGE RETAILER'S PERMITS; TO AMEND SECTION 27-71-5, MISSISSIPPI CODE OF 1972, TO PROVIDE THE LICENSE TAX REQUIRED FOR GROCERY STORE WINE-ONLY RETAILER'S PERMITS; TO AMEND SECTIONS 67-1-41, 67-1-75, 67-1-83 AND 67-1-85, MISSISSIPPI CODE OF 1972, IN CONFORMITY THERETO; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

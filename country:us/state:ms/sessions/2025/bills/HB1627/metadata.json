@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1627",
+  "title": "\"Students Safe at School Act\"; create to provide procedures for active shooter drills and simulations.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1627"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-22T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1627IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1627IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1627IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Roberson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1627.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE \"THE STUDENTS SAFE AT SCHOOL ACT\"; TO DEFINE TERMS UNDER THE ACT; TO OUTLINE STANDARDS; TO PROVIDE FOR STUDENT HEALTH AND WELLNESS PROTOCOLS; TO SET FORTH NOTICE REQUIREMENTS; TO ADDRESS STUDENT PARTICIPATION IN SHOOTER DRILLS; TO ADDRESS STUDENT PARTICIPATION IN ACTIVE SHOOTER SIMULATIONS; TO REQUIRE VIOLENCE PREVENTION TRAINING; TO PROVIDE FOR STUDENT PARTICIPATION IN SAFETY PLANNING; TO PROVIDE FOR PUBLICATION OF VENDORS; TO CREATE GUIDELINES TO MEASURE EFFECTIVENESS OF DRILLS; TO CREATE THE SCHOOL EMERGENCY RESPONSE MAPPING DATA GRANT PROGRAM WITHIN THE OFFICE OF THE ATTORNEY GENERAL; TO AUTHORIZE EACH SCHOOL DISTRICT, CHARTER SCHOOL GOVERNING BOARD AND PRIVATE SCHOOL GOVERNING BOARD, IN CONSULTATION WITH LOCAL LAW ENFORCEMENT AGENCIES, TO PROVIDE SCHOOL MAPPING DATA FOR EACH SCHOOL IN THE AREA OF THE LAW ENFORCEMENT AGENCY'S JURISDICTION; TO REQUIRE THE ENTITY PRODUCING THE DATA TO BE RESPONSIBLE FOR PROVIDING DATA TO THE SCHOOLS AND LOCAL LAW ENFORCEMENT AND PUBLIC SAFETY AGENCIES FOR USE IN RESPONSE TO EMERGENCIES; TO PRESCRIBE THE REQUIRED COMPONENTS OF WHAT SCHOOL MAPPING DATA SHOULD ENTAIL; TO REQUIRE THAT UPDATES TO THE SCHOOL MAPPING DATA BE ACCESSIBLE IN SOFTWARE PLATFORMS; TO ESTABLISH THE SCHOOL EMERGENCY RESPONSE MAPPING DATA GRANT PROGRAM IN THE STATE TREASURY; TO BRING FORWARD SECTION 37-11-5, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

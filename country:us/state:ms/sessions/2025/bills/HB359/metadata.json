@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB359",
+  "title": "Mississippi Tobacco Minimum Legal Sale Age of 21 Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary B",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb359"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary B;Public Health and Human Services",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0359IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0359IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0359IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Clark.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0359.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO BE KNOWN AS THE \"MISSISSIPPI TOBACCO MINIMUM LEGAL SALE AGE OF 21 ACT\"; TO MAKE CERTAIN LEGISLATIVE FINDINGS REGARDING THE EFFECTS OF TOBACCO USE BY MINORS; TO DEFINE CERTAIN TERMS; TO PROHIBIT THE SALE OR DISTRIBUTION OF TOBACCO PRODUCTS TO PERSONS UNDER THE AGE OF 21; TO REQUIRE DISTRIBUTORS TO VERIFY THE AGE OF THE RECIPIENTS BEFORE DISTRIBUTING ANY TOBACCO PRODUCT; TO REQUIRE TOBACCO SELLERS TO POST SIGNS ABOUT THE AGE RESTRICTION ON TOBACCO SALES; TO AUTHORIZE THE STATE DEPARTMENT OF HEALTH TO CONDUCT RANDOM, UNANNOUNCED INSPECTIONS TO TEST AND ENSURE COMPLIANCE WITH THIS ACT; TO PROVIDE FOR PENALTIES FOR VIOLATIONS OF THIS ACT; TO PROVIDE FOR CERTAIN EXCEPTIONS AND DEFENSES; TO AMEND SECTIONS 97-32-5, 97-32-11, 97-32-15 AND 97-32-27, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING SECTIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

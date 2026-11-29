@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2403",
+  "title": "Mississippi Public Adjuster Professional Standards Reform Act; enact.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2403"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Insurance",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michel",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michel\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2403IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2403IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2403IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Michel.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2403.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE MISSISSIPPI PUBLIC ADJUSTER PROFESSIONAL STANDARDS REFORM ACT; TO AMEND SECTION 83-17-503, MISSISSIPPI CODE OF 1972, TO PROVIDE FOR THE LICENSURE FOR INDEPENDENT, STAFF AND PUBLIC ADJUSTERS BY THE DEPARTMENT OF INSURANCE; TO PROVIDE HOW A PUBLIC ADJUSTER SHALL DEMONSTRATE FINANCIAL RESPONSIBILITY; TO PROVIDE WHEN LICENSES SHALL NOT BE REQUIRED; TO PROVIDE FOR TEMPORARY REGISTRATION FOR EMERGENCY INDEPENDENT OR STAFF ADJUSTERS; TO PROVIDE FOR THE LICENSING OF NONRESIDENTS; TO CREATE A NEW SECTION OF LAW THAT PROVIDES THAT A PUBLIC ADJUSTER SHALL NOT PROVIDE SERVICES TO AN INSURED UNTIL A WRITTEN CONTRACT WITH THE INSURED HAS BEEN EXECUTED; TO PROVIDE FOR THE TERMS AND THE CONTENT OF THE CONTRACT; TO CREATE A NEW SECTION OF LAW THAT REQUIRES A PUBLIC ADJUSTER TO GIVE AN INSURED WRITTEN NOTICE OF THE INSURED'S RIGHTS; TO PROVIDE THE RESPONSIBILITIES OF THE PUBLIC ADJUSTER; TO CREATE A NEW SECTION OF LAW THAT PROVIDES THAT ALL FUNDS RECEIVED OR HELD BY A PUBLIC ADJUSTER ON BEHALF OF AN INSURED TOWARD THE SETTLEMENT OF A CLAIM SHALL BE HANDLED IN A FIDUCIARY CAPACITY AND DEPOSITED INTO CERTAIN FIDUCIARY TRUST ACCOUNTS; TO CREATE A NEW SECTION OF LAW THAT PROVIDES FOR THE COMMISSIONS THAT A PUBLIC ADJUSTER MAY BE CHARGED AND THE FEES THAT A PUBLIC ADJUSTER MAY CHARGE; TO CREATE A NEW SECTION OF LAW THAT PROVIDES CAUSES FOR THE COMMISSIONER OF INSURANCE TO PLACE ON PROBATION, SUSPEND OR REVOKE A LICENSE OR REFUSE TO RENEW THE LICENSE; TO PROVIDE THE CIVIL PENALTIES AND FINES THAT MAY BE IMPOSED WHEN A LICENSE IS DENIED, SUSPENDED OR REVOKED; TO AUTHORIZE THE COMMISSIONER TO PROMULGATE RULES AND REGULATIONS; TO REPEAL SECTIONS 83-17-505, 83-17-507 AND 83-17-511, MISSISSIPPI CODE OF 1972, WHICH PROVIDE CERTAIN LICENSURE PROCEDURES FOR LICENSE AS A PUBLIC ADJUSTER BY THE COMMISSIONER OF INSURANCE; TO BRING FORWARD SECTIONS 83-17-501, 83-17-509, 83-17-513, 83-17-515, 83-17-517, 83-17-519, 83-17-521, 83-17-523, 83-17-525 AND 83-17-527, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; TO AMEND SECTIONS 83-17-401, 83-17-403, 83-17-405, 83-17-407, 83-17-409, 83-17-411, 83-17-413, 83-17-415, 83-17-417, 83-17-419, 83-17-421, 83-17-423 AND 83-17-425, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB813",
+  "title": "Nurse practitioners; authorize certain to practice to the full extent of their education and training if they provide services to Medicaid recipients.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb813"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scoggin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scoggin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0800-0899/HB0813IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0813IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0800-0899/HB0813IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scoggin.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0813.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE NEW SECTION 73-15-20.1, MISSISSIPPI CODE OF 1972, TO AUTHORIZE CERTIFIED REGISTERED NURSE PRACTITIONERS (CRNP) TO PRACTICE TO THE FULL EXTENT OF THEIR EDUCATION AND TRAINING IF THEY ARE ELIGIBLE TO PROVIDE SERVICES TO MEDICAID RECIPIENTS, SUBJECT TO THE REQUIREMENTS OF THIS SECTION; TO PROVIDE THAT A CRNP SHALL BE ELIGIBLE TO APPLY FOR FULL PRACTICE AUTHORITY IF THE CRNP HAS ACCUMULATED AT LEAST 10,000 HOURS OF DOCUMENTED CLINICAL PRACTICE AS A CRNP AND THE CRNP HAS NOT COMPLETED MORE THAN 25% OF THEIR CLINICAL HOURS THROUGH VIRTUAL OR TELEHEALTH MODALITIES; TO PROVIDE THAT THE MISSISSIPPI BOARD OF NURSING SHALL DEVELOP A RIGOROUS APPLICATION AND REVIEW PROCESS FOR CRNPS SEEKING FULL PRACTICE AUTHORITY; TO PROVIDE THAT A CRNP GRANTED FULL PRACTICE AUTHORITY UNDER THIS SECTION SHALL BE ENROLLED AS A MEDICAID PROVIDER AND ELIGIBLE TO RECEIVE DIRECT REIMBURSEMENT FOR COVERED SERVICES PROVIDED TO MEDICAID RECIPIENTS; TO AMEND SECTIONS 73-15-5 AND 73-15-20, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING PROVISIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

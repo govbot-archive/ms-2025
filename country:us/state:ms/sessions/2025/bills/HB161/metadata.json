@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB161",
+  "title": "\"Released-Time Moral Instruction Act of 2025\"; enact to permit students to receive religious instruction during the school day.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb161"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Newman",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Newman\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0161IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0161IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0161IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Newman.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0161.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"RELEASED-TIME MORAL INSTRUCTION ACT OF 2025\"; TO AUTHORIZE LOCAL SCHOOL BOARDS TO PERMIT THE RELEASED-TIME MORAL INSTRUCTION OF PUPILS; TO PERMIT SCHOOL BOARDS TO COMPLETE A SURVEY TO DETERMINE PUPILS WITHIN THE SCHOOL DISTRICT WHO DESIRE RELEASED-TIME MORAL INSTRUCTION AND WHO HAVE RECEIVED CONSENT FROM THEIR PARENT OR LEGAL GUARDIAN FOR SUCH INSTRUCTION; TO REQUIRE SCHOOL BOARDS TO ALLOW THOSE STUDENTS DESIRING RELEASED-TIME MORAL INSTRUCTION TO PARTICIPATE IN OFF-SITE FOR AT LEAST ONE HOUR, ONE DAY EACH WEEK; TO PROHIBIT THE SCHOOL DISTRICT FROM PROVIDING OR FACILITATING RELEASED-TIME MORAL INSTRUCTION ON SCHOOL PREMISES; TO PERMIT LOCAL SCHOOL BOARDS TO MAKE ARRANGEMENTS WITH THE PERSONS IN CHARGE OF THE RELEASED-TIME MORAL INSTRUCTION AS THE BOARD DEEMS NECESSARY AND ADVISABLE; TO PROVIDE THAT STUDENTS SHALL NOT BE PENALIZED OR CONSIDERED ABSENT FROM THE SCHOOL FOR PURPOSES OF ATTENDING RELEASED-TIME MORAL INSTRUCTION; TO PROVIDE THAT STUDENTS WHO DO NOT PARTICIPATE IN RELEASED-TIME MORAL INSTRUCTION SHALL CONTINUE IN THE REGULAR COURSE OF DAILY INSTRUCTION; TO PROVIDE THAT RELEASED-TIME MORAL INSTRUCTION SHALL BE GIVEN WITHOUT EXPENSE TO ANY LOCAL SCHOOL BOARD BEYOND THE COST OF THE ORIGINAL SURVEY; TO AMEND SECTION 37-13-91, MISSISSIPPI CODE OF 1972, IN CONFORMITY TO THE PRECEDING PROVISIONS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

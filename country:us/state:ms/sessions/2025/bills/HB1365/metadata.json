@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1365",
+  "title": "mRNA vaccinations; prohibit use of in food products and livestock intended for human consumption.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Agriculture",
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1365"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services;Agriculture",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eubanks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eubanks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1365IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1365IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1365IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Eubanks.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1365.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND TO PROHIBIT THE ADMINISTRATION OR INOCULATION OF ANY VACCINE DEVELOPED USING MESSENGER RIBONUCLEIC ACID (MRNA) TECHNOLOGY FOR USE IN ANY LIVESTOCK, AQUACULTURAL SPECIMEN, POULTRY, PRODUCE OR OTHER FOOD PRODUCT INTENDED FOR HUMAN CONSUMPTION IN THIS STATE; TO PROVIDE THAT A VIOLATION CONSTITUTES A MISDEMEANOR; TO AMEND SECTIONS 75-35-3 AND 75-33-3, MISSISSIPPI CODE OF 1972, TO DEFINE THE TERM MESSENGER RIBONUCLEIC ACID (MRNA) VACCINE; TO AMEND SECTION 75-35-7, MISSISSIPPI CODE OF 1972, TO PRESCRIBE DUTIES TO LIVESTOCK AND MEAT INSPECTORS APPOINTED BY THE COMMISSIONER OF AGRICULTURE AND COMMERCE; TO AMEND SECTION 75-35-15, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT NOTHING PROHIBITS A PERSON FROM LABELING MEAT OR A MEAT PRODUCT AS \"MRNA FREE\" IF THE ANIMALS FROM WHICH THE MEAT OR MEAT PRODUCT WAS DERIVED WERE NOT ADMINISTERED AN MRNA VACCINE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1626",
+  "title": "Mathematics Proficiency and Intervention Act; establish to provide intensive multitiered system of supports for students in kindergarten through Grade 3.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1626"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education",
+      "date": "2025-01-22T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1626IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1626IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1600-1699/HB1626IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Roberson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1626.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE \"MATHEMATICS PROFICIENCY AND INTERVENTION ACT\" TO IMPROVE MATHEMATICS SKILLS FOR STUDENTS IN GRADE 3; TO PRESCRIBE THE LEGISLATIVE FINDINGS AND INTENT; TO DEFINE TERMINOLOGY; TO REQUIRE THE STATE BOARD OF EDUCATION TO PROMULGATE ADMINISTRATIVE REGULATIONS TO DEFINE AND ESTABLISH A MULTITIERED SYSTEM OF SUPPORTS THAT INCLUDE EVIDENCE-BASED MATHEMATICS INSTRUCTION, INTERVENTION AND INSTRUCTIONAL STRATEGIES FOR USE BY SCHOOL DISTRICTS OR STUDENTS IN KINDERGARTEN THROUGH GRADE 3; TO REQUIRE THE STATE DEPARTMENT OF EDUCATION TO PROVIDE TECHNICAL ASSISTANCE TO LOCAL SCHOOL DISTRICTS IN THE IDENTIFICATION OF HIGH-QUALITY PROFESSIONAL DEVELOPMENT IN ORDER TO PROVIDE A MULTITIERED SYSTEM OF SUPPORT MATHEMATICS INSTRUCTION; TO REQUIRE THE STATE DEPARTMENT OF EDUCATION TO ESTABLISH THE USE OF AT LEAST ONE APPROPRIATE DIAGNOSTIC ASSESSMENT AND AT LEAST ONE UNIVERSAL SCREENER BY JULY 1, 2026; TO REQUIRE ALL TEACHERS OF STUDENTS IN KINDERGARTEN THROUGH GRADE 3, TO BE TRAINED ON ANY MATHEMATICS UNIVERSAL SCREENER AND DIAGNOSTIC ASSESSMENT SELECTED BY THE SUPERINTENDENT OR CHARTER SCHOOL GOVERNING BOARD; TO REQUIRE THE USE OF ACCELERATED, INTENSIVE AND DIRECT INSTRUCTION THAT ADDRESSES STUDENTS' INDIVIDUAL DIFFERENCES AND ENABLES STUDENTS TO ACHIEVE PROFICIENCY IN MATHEMATICS; TO REQUIRE THE UNIVERSAL SCREENER BE ADMINISTERED WITHIN THE FIRST 30 DAYS OF A SCHOOL YEAR BEGINNING WITH THE 2025-2026 SCHOOL YEAR; TO PROMOTE THAT THE MATHEMATICS IMPROVEMENT PLAN SHALL BE DEVELOPED AND IMPLEMENTED IN THE FIRST SIXTY CALENDAR DAYS OF THE SCHOOL YEAR BY A MATHEMATICS IMPROVEMENT TEAM FOR ANY STUDENT IN KINDERGARTEN THROUGH GRADE 3 IDENTIFIED AS NEEDING ACCELERATED INTERVENTIONS; TO REQUIRE WRITTEN QUARTERLY PROGRESS REPORTS BE PROVIDED TO A PARENT OR GUARDIAN OF ANY STUDENT SUBJECT TO A MATHEMATICS IMPROVEMENT PLAN; TO REQUIRE THE DEPARTMENT TO DEVELOP AND MAINTAIN A WEB-BASED RESOURCE DATABASE FOR SCREENING AND DIAGNOSTIC TOOLS, EVIDENCE-BASED CURRICULA AND OTHER INSTRUCTIONAL RESOURCE; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

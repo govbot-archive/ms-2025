@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1124",
+  "title": "Pharmacy benefit managers; require to disclose certain information on rebates and contracts.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1124"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Zuber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Zuber\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1124IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1124IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1124IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Zuber.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1124.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE A PHARMACY BENEFIT MANAGER TO DISCLOSE TO THE PLAN SPONSOR OR EMPLOYER ONE HUNDRED PERCENT OF ALL REBATES AND OTHER PAYMENTS THAT THE PHARMACY BENEFIT MANAGER RECEIVES DIRECTLY OR INDIRECTLY FROM PHARMACEUTICAL MANUFACTURERS AND/OR REBATE AGGREGATORS IN CONNECTION WITH CLAIMS ADMINISTERED ON BEHALF OF THE PLAN SPONSOR OR EMPLOYER AND THE RECIPIENTS OF SUCH REBATES; TO REQUIRE THE PHARMACY BENEFIT MANAGER TO REPORT ON SUCH REBATES; TO REQUIRE PHARMACY BENEFIT MANAGERS TO MAKE AVAILABLE TO THE PUBLIC UPON REQUEST, AND WITHOUT REDACTION, THIRD PARTY AGGREGATOR CONTRACTS AND CONTRACTS RELATING TO PHARMACY BENEFIT MANAGEMENT SERVICES BETWEEN A PHARMACY BENEFIT MANAGER AND ANY ENTITY, AND CONTRACTS WITH PHARMACY SERVICES ADMINISTRATIVE ORGANIZATIONS; TO PROVIDE THAT ONLY THOSE CONTRACTS WHERE THE STATE OF MISSISSIPPI OR A POLITICAL SUBDIVISION OF THE STATE IS A PARTY TO THE THIRD PARTY AGGREGATOR CONTRACT OR THE CONTRACT RELATING TO PHARMACY BENEFIT MANAGEMENT SERVICES OR WITH A PHARMACY SERVICES ADMINISTRATIVE ORGANIZATION SHALL BE REQUIRED TO BE MADE PUBLIC; TO AMEND SECTION 73-21-153, MISSISSIPPI CODE OF 1972, TO REMOVE THE EXEMPTION FOR THE MISSISSIPPI STATE AND SCHOOL EMPLOYEES HEALTH INSURANCE PLAN IN THE DEFINITION OF \"PHARMACY BENEFIT MANAGER\"; TO BRING FORWARD SECTIONS 73-21-155, 73-21-156, 73-21-157, 73-21-159, 73-21-161 AND 73-21-163, MISSISSIPPI CODE OF 1972, WHICH PROVIDE FOR THE PHARMACY BENEFIT PROMPT PAY ACT, FOR THE PURPOSE OF POSSIBLE AMENDMENT; TO BRING FORWARD SECTIONS 73-21-177, 73-21-179, 73-21-181, 73-21-183, 73-21-185, 73-21-187, 73-21-189 AND 73-21-191, MISSISSIPPI CODE OF 1972, WHICH PROVIDE FOR THE PHARMACY AUDIT INTEGRITY ACT, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

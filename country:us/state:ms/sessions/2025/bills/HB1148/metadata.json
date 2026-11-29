@@ -1,0 +1,189 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1148",
+  "title": "Medicaid; make various amendments to the provisions of the program.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Medicaid"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1148"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Medicaid",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-01-22T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Adopted",
+      "date": "2025-01-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-01-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-01-24T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Medicaid",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McGee",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McGee\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1148PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1148PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1148IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1148IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1148CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1148CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1148PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McGee.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1148.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 43-13-115, MISSISSIPPI CODE OF 1972, TO ALLOW THE FAMILY PLANNING WAIVER PROGRAM UNDER THE MEDICAID PROGRAM TO BE CONDUCTED UNDER A WAIVER OR THE STATE PLAN; TO PROVIDE THAT MEN OF REPRODUCTIVE AGE ARE ELIGIBLE UNDER THE FAMILY PLANNING PROGRAM; TO PROVIDE THAT CHILDREN IN STATE CUSTODY WHO ARE IN FOSTER CARE ON THEIR EIGHTEENTH BIRTHDAY SHALL BE MEDICAID ELIGIBLE UNTIL THEIR TWENTY SIXTH BIRTHDAY; TO PROVIDE THAT CHILDREN WHO HAVE AGED OUT OF FOSTER CARE WHILE ON MEDICAID IN OTHER STATES SHALL QUALIFY UNTIL THEIR TWENTY SIXTH BIRTHDAY; TO DELETE THE AUTHORITY FOR A WAIVER PROGRAM TO PROVIDE SERVICES TO CERTAIN INDIVIDUALS WHO ARE END STAGE RENAL DISEASE PATIENTS ON DIALYSIS, CANCER PATIENTS ON CHEMOTHERAPY OR ORGAN TRANSPLANT RECIPIENTS ON ANTIREJECTION DRUGS; TO AMEND SECTION 43-13-117, MISSISSIPPI CODE OF 1972, TO DELETE THE OPTION FOR CERTAIN RURAL HOSPITALS TO NOT BE REIMBURSED FOR OUTPATIENT HOSPITAL SERVICES USING THE APC METHODOLOGY; TO DIRECT THE DIVISION OF MEDICAID TO UPDATE THE CASE MIX PAYMENT SYSTEM FAIR RENTAL REIMBURSEMENT SYSTEM FOR NURSING FACILITY SERVICES AS NECESSARY TO MAINTAIN COMPLIANCE WITH FEDERAL LAW;  TO AUTHORIZE THE DIVISION TO IMPLEMENT A QUALITY OR VALUE-BASED COMPONENT TO THE NURSING FACILITY PAYMENT SYSTEM; TO DELETE THE LEGISLATIVE INTENT FOR THE DIVISION TO ENCOURAGE THE USE OF ALPHA HYDROXYPROGESTERONE CAPROATE TO PREVENT RECURRENT PRETERM BIRTHS; TO AUTHORIZE ORAL CONTRACEPTIVES TO BE PRESCRIBED AND DISPENSED IN TWELVE MONTH SUPPLY INCREMENTS UNDER FAMILY PLANNING SERVICES; TO UPDATE AND CLARIFY LANGUAGE ABOUT THE DIVISION'S TRANSITION FROM THE MEDICARE UPPER PAYMENTS LIMITS (UPL) PROGRAM TO THE MISSISSIPPI HOSPITAL ACCESS PROGRAM (MHAP); TO PROVIDE THAT THE DIVISION SHALL MAXIMIZE TOTAL FEDERAL FUNDING FOR MHAP, UPL AND OTHER SUPPLEMENTAL PAYMENT PROGRAMS IN EFFECT FOR STATE FISCAL YEAR 2025 AND SHALL NOT CHANGE THE METHODOLOGIES, FORMULAS, MODELS OR PREPRINTS USED TO CALCULATE THE DISTRIBUTION OF SUPPLEMENTAL PAYMENTS TO HOSPITALS FROM THOSE METHODOLOGIES, FORMULAS, MODELS OR PREPRINTS IN EFFECT AND AS APPROVED BY THE CENTERS FOR MEDICARE AND MEDICAID SERVICES FOR STATE FISCAL YEAR 2025; TO REQUIRE THAT POPULATIONS ELIGIBLE FOR RECEIVING PERINATAL RISK MANAGEMENT SERVICES FROM MANAGED CARE ORGANIZATIONS RECEIVE THE SERVICES FROM THE MANAGED CARE ORGANIZATIONS OR CONTRACT WITH THE STATE DEPARTMENT OF HEALTH FOR THOSE SERVICES; TO REINSTATE THE AUTHORITY TO PROVIDE MEDICAID REIMBURSEMENT FOR A BORDER CITY UNIVERSITY AFFILIATED PEDIATRIC TEACHING HOSPITAL; TO LIMIT THE PAYMENT FOR PROVIDING SERVICES TO MISSISSIPPI MEDICAID BENEFICIARIES UNDER THE AGE OF TWENTY ONE YEARS WHO ARE TREATED BY A BORDER CITY UNIVERSITY AFFILIATED PEDIATRIC TEACHING HOSPITAL; TO EXTEND THE DATE OF THE REPEALER ON PROVIDING MEDICAID REIMBURSEMENT FOR A BORDER CITY UNIVERSITY AFFILIATED PEDIATRIC TEACHING HOSPITAL; TO AUTHORIZE THE DIVISION TO EXPEDITE NOTICE TO THE CHAIRMEN OF THE MEDICAID COMMITTEES WHEN THE DIVISION PROPOSES A RATE CHANGE; AMEND SECTION 43-13-121, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE DIVISION TO EXPEDITE NOTICE TO THE CHAIRMEN OF THE MEDICAID COMMITTEES WHEN THE DIVISION PROPOSES A STATE PLAN AMENDMENT; TO AMEND SECTION 43-13-305, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT WHEN A THIRD PARTY PAYOR REQUIRES PRIOR AUTHORIZATION FOR AN ITEM OR SERVICE FURNISHED TO A MEDICAID RECIPIENT, THE PAYOR SHALL ACCEPT AUTHORIZATION PROVIDED BY THE DIVISION OF MEDICAID THAT THE ITEM OR SERVICE IS COVERED UNDER THE STATE PLAN AS IF SUCH AUTHORIZATION WERE THE PRIOR AUTHORIZATION MADE BY THE THIRD PARTY PAYOR FOR SUCH ITEM OR SERVICE; TO AMEND SECTION 43-13-107, MISSISSIPPI CODE OF 1972, TO ESTABLISH A MEDICAID ADVISORY COMMITTEE AND BENEFICIARY ADVISORY COMMITTEE AS REQUIRED PURSUANT TO FEDERAL REGULATIONS; TO PROVIDE THAT ALL MEMBERS OF THE MEDICAL CARE ADVISORY COMMITTEE SERVING ON JANUARY 1, 2025, SHALL BE SELECTED TO SERVE ON THE MEDICAID ADVISORY COMMITTEE AND SUCH MEMBERS SHALL SERVE UNTIL JULY 1, 2028; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

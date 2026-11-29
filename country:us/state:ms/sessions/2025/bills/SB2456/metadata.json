@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB2456",
+  "title": "Remote online notarization; allow.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Judiciary, Division A"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-sb2456"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Judiciary, Division A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Polk",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Polk\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2456IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2456IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2456IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/Senate_authors/Polk.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/SB/SB2456.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 25-34-3, MISSISSIPPI CODE OF 1972, TO UPDATE THE NOTARIAL ACT DEFINITIONS TO DEFINE TERMS ASSOCIATED WITH THE ALLOWANCE OF REMOTE ONLINE NOTARIZATION; TO AMEND SECTION 25-34-5, MISSISSIPPI CODE OF 1972, TO CHANGE THE EFFECTIVE DATE OF THIS CHAPTER; TO AMEND SECTION 25-34-7, MISSISSIPPI CODE OF 1972, TO ALLOW NOTARIAL OFFICERS TO CERTIFY TANGIBLE COPIES OF AN ELECTRONIC RECORD AS TRUE AND CORRECT; TO AMEND SECTION 25-34-9, MISSISSIPPI CODE OF 1972, TO ALLOW NOTARIAL OFFICERS TO CHARGE HIGHER RATES AS AUTHORIZED BY THE SECRETARY OF STATE; TO AMEND SECTION 25-34-11, MISSISSIPPI CODE OF 1972, TO OUTLINE HOW A NOTARIAL OFFICER MUST DETERMINE THE IDENTITY AND VALIDITY OF A SIGNATURE; TO AMEND SECTION 25-34-15, MISSISSIPPI CODE OF 1972, TO CLARIFY WHAT IS ALLOWED FOR PERSONAL OR REMOTE APPEARANCES; TO AMEND SECTION 25-34-17, MISSISSIPPI CODE OF 1972, TO SPECIFY WHEN A NOTARIAL OFFICER SHALL REFUSE TO PREFORM REMOTE ONLINE NOTARIZATIONS; TO AMEND SECTION 25-34-29, MISSISSIPPI CODE OF 1972, TO CONFORM; TO AMEND SECTION 25-34-31, MISSISSIPPI CODE OF 1972, TO REQUIRE THAT REMOTE ONLINE NOTARIZED DOCUMENTS INCLUDE LANGUAGE THAT INDICATE THAT REMOTE INK-SIGNED NOTARIZATION WAS USED TO NOTARIZE THE DOCUMENT; TO AMEND SECTION 25-34-33, MISSISSIPPI CODE OF 1972, TO CONFORM LANGUAGE; TO AMEND SECTION 25-34-37, MISSISSIPPI CODE OF 1972, TO INCLUDE THE NOTATION OF REMOTE ONLINE NOTARIZATION SYSTEMS AND TECHNOLOGY IN THE JOURNAL ENTRY REQUIREMENTS FOR NOTARIES; TO AMEND SECTION 25-34-51, MISSISSIPPI CODE OF 1972, TO AMEND THE RULES THAT THE SECRETARY OF STATE MAY PROMULGATE TO IMPLEMENT THE MISSISSIPPI ADMINISTRATIVE PROCEDURES LAWS; TO AMEND SECTIONS 25-34-53 AND 25-34-55, MISSISSIPPI CODE OF 1972, TO AMEND THE EFFECTIVE DATES WITHIN THE MISSISSIPPI ADMINISTRATIVE PROCEDURES LAW; AN ACT TO BRING FORWARD SECTIONS 25-34-1, 25-34-13, 25-34-19, 25-34-21, 25-34-23, 25-34-25, 25-34-27, 25-34-35, 25-34-39, 25-34-41, 25-34-43, 25-34-45, 25-34-47, 25-34-49 AND 25-34-57, MISSISSIPPI CODE OF 1972, FOR THE PURPOSE OF POSSIBLE AMENDMENT; TO AMEND SECTION 89-3-7, MISSISSIPPI CODE OF 1972, TO ALLOW CERTAIN LONG FORMS OF ACKNOWLEDGMENT TO BE USED FOR ELECTRONIC METHODS AFFECTING REAL OR PERSONAL PROPERTY AND TO MODIFY SUCH FORMS TO ENABLE THE USE OF DIGITAL APPEARANCE AND COMMUNICATION TECHNOLOGY FOR NOTARIAL ACTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

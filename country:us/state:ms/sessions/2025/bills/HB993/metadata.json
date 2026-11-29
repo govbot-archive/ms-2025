@@ -1,0 +1,188 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB993",
+  "title": "Mortgage brokers and lenders; authorize to perform organization activities at a remote location.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Banking and Financial Services",
+    "Business and Financial Institutions"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb993"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Banking and Financial Services",
+      "date": "2025-01-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Title Suff Do Pass Comm Sub",
+      "date": "2025-01-28T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Committee Substitute Tabled",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2025-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Transmitted To Senate",
+      "date": "2025-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Referred To Business and Financial Institutions",
+      "date": "2025-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Aguirre",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Aguirre\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0993PS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0993PS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0993IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0993IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Committee Substitute",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0900-0999/HB0993CS.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0993CS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0900-0999/HB0993PS.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Aguirre.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0993.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AUTHORIZE MORTGAGE LOAN ORIGINATORS TO PERFORM ORIGINATION ACTIVITIES AT A REMOTE LOCATION UNDER THE SUPERVISION AND IN COMPLIANCE WITH THE LICENSEE'S POLICIES AND PROCEDURES SUBJECT TO CERTAIN CONDITIONS; TO AMEND SECTION 81-18-3, MISSISSIPPI CODE OF 1972, TO DEFINE THE TERMS \"EMPLOYEE\", \"EXCLUSIVE AGENT\", \"INDEPENDENT CONTRACTOR\" AND \"REMOTE LOCATION\"; TO AMEND SECTION 81-18-9, MISSISSIPPI CODE OF 1972, TO INCREASE THE FEE FOR A MORTGAGE LOAN ORIGINATOR LICENSE; TO AMEND SECTION 81-18-11, MISSISSIPPI CODE OF 1972, TO INCREASE THE MAXIMUM SUM OF SURETY BOND FOR MORTGAGE BROKERS, MORTGAGE LENDERS AND INITIAL APPLICANTS; TO AMEND SECTION 81-18-25, MISSISSIPPI CODE OF 1972, TO PROVIDE THAT NOTHING IN THIS CHAPTER SHALL BE INTERPRETED TO PROHIBIT MORTGAGE LOAN ORIGINATORS OF A LICENSEE PERFORMING ORIGINATION ACTIVITIES AT A REMOTE LOCATION, HIS OR HER RESIDENCE, OR ANOTHER REMOTE LOCATION, PROVIDED THAT THE LICENSEE COMPLIES WITH THE PROVISIONS OF THIS ACT; TO AMEND SECTION 81-18-15, MISSISSIPPI CODE OF 1972, TO INCREASE THE LICENSE FEE FOR INITIAL APPLICATIONS FOR A LICENSE TO OPERATE AS A MORTGAGE BROKER OR LENDER; TO INCREASE THE ANNUAL RENEWAL FEE; TO AMEND SECTION 81-18-17, MISSISSIPPI CODE OF 1972, TO INCREASE THE APPLICATION FEE FOR A LICENSEE'S BRANCH OFFICE; TO INCREASE THE ANNUAL RENEWAL FEE FOR A LICENSEE'S BRANCH OFFICE; TO AMEND SECTION 81-18-21, MISSISSIPPI CODE OF 1972, TO INCREASE THE EXAMINATION FEE FOR LICENSEES IN THE STATE OF MISSISSIPPI; TO BRING FORWARD SECTIONS 81-18-5, 81-18-7, 81-18-8, 81-18-13, 81-18-14, 81-18-19, 81-18-23, 81-18-27, 81-18-28, 81-18-29, 81-18-31, 81-18-33, 81-18-35, 81-18-36, 81-18-37, 81-18-39, 81-18-40, 81-18-41, 81-18-43, 81-18-45, 81-18-47, 81-18-49, 81-18-53, 81-18-55, 81-18-61  AND 81-18-63, MISSISSIPPI CODE OF 1972, WHICH RELATE TO THE MISSISSIPPI S.A.F.E. MORTGAGE ACT, FOR PURPOSES OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1161",
+  "title": "Mississippi Autism Scholarship Program Act; establish.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1161"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Byrd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Byrd\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1161IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1161IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1161IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Byrd.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1161.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO ESTABLISH THE MISSISSIPPI AUTISM SCHOLARSHIP PROGRAM FOR STUDENTS DIAGNOSED WITH AUTISM SPECTRUM DISORDER; TO DEFINE CERTAIN TERMS USED IN THIS ACT; TO PROVIDE FOR STUDENT ELIGIBILITY REQUIREMENTS FOR RECEIPT OF A SCHOLARSHIP AND RESTRICTING ELIGIBILITY THEREFOR; TO PROVIDE FOR THE TERM OF THE SCHOLARSHIP; TO STIPULATE THE OBLIGATIONS OF PARENTS OR LEGAL GUARDIANS, STUDENTS AND SCHOOLS AND SCHOOL DISTRICTS; TO PRESCRIBE THE DUTIES OF THE DEPARTMENT OF EDUCATION AND THE STATE BOARD OF EDUCATION REGARDING THE ADMINISTRATION OF THE SCHOLARSHIP PROGRAM; TO PROVIDE THE DEPARTMENT OF EDUCATION WITH THE AUTHORITY TO VERIFY THE ELIGIBILITY OF NONPUBLIC SCHOOLS AND TO ESTABLISH THE PROCESS FOR NOTIFICATIONS OF VIOLATIONS; TO AUTHORIZE THE STATE BOARD OF EDUCATION TO DENY, SUSPEND OR REVOKE A SCHOOL'S PARTICIPATION IN THE SCHOLARSHIP PROGRAM AND THE PROCEDURES TAKEN WITH RESPECT THEREFOR; TO REQUIRE THAT ALL COMPULSORY\u0096SCHOOL\u0096AGE CHILDREN BE SCREENED FOR AUTISM SPECTRUM DISORDER DURING THE PERIOD BETWEEN THE SPRING OF KINDERGARTEN AND THE FALL OF GRADE 1 AND OTHER APPROPRIATE TIMES AS DEEMED NECESSARY IN THE PUBLIC SCHOOLS OF THIS STATE; TO ESTABLISH THE PROCEDURES TO BE FOLLOWED IN SCREENING AND EVALUATION OF STUDENTS FOR AUTISM SPECTRUM DISORDER AND RELATED DISORDERS AND PRESCRIBING WHO SHALL ADMINISTER THE SCREENING AND EVALUATION; TO REQUIRE THAT SCHOOL DIAGNOSTICIANS RECEIVE ADDITIONAL TRAINING IN THE EVALUATION AND DIAGNOSIS OF AUTISM SPECTRUM DISORDER; TO REQUIRE THE DEPARTMENT OF EDUCATION TO SUBMIT AN ANNUAL REPORT TO THE LEGISLATURE SUMMARIZING STUDENT PERFORMANCE, STUDENT ASSESSMENTS, FUNDING AND ANY RECOMMENDED CHANGES; TO PRESCRIBE APPROPRIATE QUALIFICATIONS FOR ADMINISTRATIVE AND INSTRUCTIONAL PERSONNEL; TO REQUIRE THE STATE DEPARTMENT OF EDUCATION TO SERVE AS THE LOCAL EDUCATIONAL AGENCY FOR THOSE SCHOOLS; TO REQUIRE THE STATE TO PAY DIRECTLY TO THE SCHOOL ANY FEDERAL OR STATE AID ATTRIBUTABLE TO A STUDENT WITH A DISABILITY ATTENDING THE SCHOOL; TO REQUIRE THE SCHOOL TO COMPLY WITH THE ANNUAL AUDIT AND BUDGET SUBMISSION REQUIREMENTS PRESCRIBED BY LAW IN TITLE 37, MISSISSIPPI CODE OF 1972; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

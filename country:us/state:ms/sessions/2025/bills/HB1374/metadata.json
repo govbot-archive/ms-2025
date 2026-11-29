@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1374",
+  "title": "Patient Privacy and Medical Recording Protection Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1374"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Porter",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Porter\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1374IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1374IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1374IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Porter.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1374.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO BE KNOWN AS THE PATIENT PRIVACY AND MEDICAL RECORDING PROTECTION ACT; TO PROHIBIT USING VIDEO, AUDIO OR OTHER RECORDING EQUIPMENT TO CAPTURE INTERACTIONS OR PROCEDURES IN PHYSICIANS' OFFICES OR OTHER MEDICAL FACILITIES WITHOUT THE EXPRESS CONSENT OF ALL PARTIES INVOLVED; TO PROVIDE FOR CERTAIN EXEMPTIONS; TO PROVIDE FOR FINES AND CIVIL REMEDIES FOR VIOLATIONS; TO PROHIBIT THE SHARING OF MEDICAL INFORMATION, INCLUDING IMAGES, VIDEOS OR RECORDINGS CONTAINING IDENTIFIABLE PATIENT INFORMATION, WITH OTHER MEDICAL PROFESSIONALS OR THIRD PARTIES UNLESS THE INFORMATION IS ANONYMIZED TO REMOVE ALL IDENTIFIABLE DETAILS OR THE PATIENT PROVIDES EXPLICIT WRITTEN CONSENT FOR SHARING IDENTIFIABLE INFORMATION; TO PROHIBIT MEDICAL FACILITIES AND PROVIDERS FROM SHARING REVEALING IMAGES OF PATIENTS WITHOUT THEIR EXPRESS CONSENT, EXCEPT AS REQUIRED BY LAW; TO PROVIDE FOR FINES AND CIVIL REMEDIES FOR VIOLATIONS; TO PROVIDE THAT THE STATE BOARD OF MEDICAL LICENSURE WILL OVERSEE ENFORCEMENT OF THIS ACT, INVESTIGATE COMPLAINTS, AND IMPOSE PENALTIES FOR NONCOMPLIANCE; TO AUTHORIZE PATIENTS AND MEDICAL PROVIDERS TO FILE COMPLAINTS ABOUT UNAUTHORIZED RECORDINGS OR DATA SHARING WITH THE BOARD; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:34Z"
+  }
+}

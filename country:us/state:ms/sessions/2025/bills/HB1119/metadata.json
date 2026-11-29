@@ -1,0 +1,434 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1119",
+  "title": "Pharmacy benefit managers; revise provisions related to.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Drug Policy",
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1119"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Drug Policy;State Affairs",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "DR - TSDPCS: DP To SA",
+      "date": "2025-01-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hobgood-Wilkes",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hobgood-Wilkes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bell (65th)",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bell (65th)\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bennett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bennett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Boyd (19th)",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Boyd (19th)\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carpenter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Carpenter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Crawford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Crawford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Creekmore IV",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Creekmore IV\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Currie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Currie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ford (73rd)",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ford (73rd)\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Foster",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Foster\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gibbs (72nd)",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gibbs (72nd)\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Holloway (76th)",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Holloway (76th)\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hurst",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hurst\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mansell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mansell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mattox",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mattox\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McCarty",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McCarty\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McLean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McLean\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Morgan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Morgan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Newman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Newman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Owen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Owen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sanford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sanford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Scoggin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scoggin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Summers",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Summers\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tubb",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tubb\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Varner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Varner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Waldo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Waldo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wallace",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wallace\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hulum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hulum\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1119IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1119IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1119IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hobgood-Wilkes.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Bell_(65th).xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Bennett.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Boyd_(19th).xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Carpenter.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Crawford.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Creekmore_IV.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Currie.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Ford_(73rd).xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Foster.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Gibbs_(72nd).xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Holloway_(76th).xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hurst.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Mansell.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Mattox.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McCarty.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/McLean.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Morgan.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Newman.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Owen.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Sanford.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Scoggin.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Summers.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Tubb.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Varner.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Waldo.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Wallace.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hulum.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1119.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 73-21-151, MISSISSIPPI CODE OF 1972, TO RENAME THE \"PHARMACY BENEFIT PROMPT PAY ACT\" TO THE \"REPRESENTATIVE ANDY STEPP PHARMACY BENEFIT PROMPT PAY ACT\"; TO AMEND SECTION 73-21-153, MISSISSIPPI CODE OF 1972, TO DEFINE NEW TERMS AND REVISE THE DEFINITIONS OF EXISTING TERMS UNDER THE PHARMACY BENEFIT PROMPT PAY ACT; TO AMEND SECTION 73-21-155, MISSISSIPPI CODE OF 1972, TO PROHIBIT PHARMACY BENEFIT MANAGERS FROM REIMBURSING A PHARMACY OR PHARMACIST FOR A PRESCRIPTION DRUG OR PHARMACIST SERVICE IN A NET AMOUNT LESS THAN THE NATIONAL AVERAGE DRUG ACQUISITION COST (NADAC) FOR THE PRESCRIPTION DRUG OR PHARMACIST SERVICE IN EFFECT AT THE TIME THE DRUG IS ADMINISTERED OR DISPENSED, PLUS A PROFESSIONAL DISPENSING FEE EQUAL TO THE PROFESSIONAL DISPENSING FEE PAID BY MISSISSIPPI DIVISION OF MEDICAID; TO REQUIRE A PHARMACY BENEFIT MANAGER TO MAKE PROMPT PAYMENT TO A PHARMACY; TO AMEND SECTION 73-21-156, MISSISSIPPI CODE OF 1972, TO REQUIRE PHARMACY BENEFIT MANAGERS TO PROVIDE A REASONABLE ADMINISTRATIVE APPEAL PROCEDURE TO ALLOW PHARMACIES TO CHALLENGE A REIMBURSEMENT FOR A SPECIFIC DRUG OR DRUGS AS BEING BELOW THE REIMBURSEMENT RATE REQUIRED BY THE PRECEDING PROVISION; TO AMEND SECTION 73-21-157, MISSISSIPPI CODE OF 1972, TO REQUIRE A PHARMACY SERVICES ADMINISTRATIVE ORGANIZATION TO BE LICENSED WITH THE MISSISSIPPI BOARD OF PHARMACY; TO REQUIRE A PHARMACY SERVICES ADMINISTRATIVE ORGANIZATION TO PROVIDE TO A PHARMACY OR PHARMACIST A COPY OF ANY CONTRACT ENTERED INTO ON BEHALF OF THE PHARMACY OR PHARMACIST BY THE PHARMACY SERVICES ADMINISTRATIVE ORGANIZATION; TO CREATE NEW SECTION 73-21-158, MISSISSIPPI CODE OF 1972, TO PROHIBIT PHARMACY BENEFIT MANAGERS FROM CHARGING A PLAN SPONSOR MORE FOR A PRESCRIPTION DRUG THAN THE NET AMOUNT IT PAYS A PHARMACY FOR THE PRESCRIPTION DRUG; TO PROHIBIT A PHARMACY BENEFIT MANAGER OR THIRD-PARTY PAYOR FROM CHARGING A PATIENT AN AMOUNT THAT EXCEEDS THE TOTAL AMOUNT RETAINED BY THE PHARMACY; TO AMEND SECTION 73-21-161, MISSISSIPPI CODE OF 1972, TO PROHIBIT A PHARMACY BENEFIT MANAGER OR PHARMACY BENEFIT MANAGER AFFILIATES FROM ORDERING A PATIENT TO USE A SPECIFIC PHARMACY OR PHARMACIES, INCLUDING AN AFFILIATE PHARMACY, OFFERING OR IMPLEMENTING PLAN DESIGNS THAT PENALIZE A PATIENT WHEN A PATIENT CHOOSES NOT TO USE A PARTICULAR PHARMACY, INCLUDING AN AFFILIATE PHARMACY,  ADVERTISING OR PROMOTING A PHARMACY, INCLUDING AN AFFILIATE PHARMACY, OVER ANOTHER IN-NETWORK PHARMACY, CREATING NETWORK OR ENGAGING IN PRACTICES THAT EXCLUDE AN IN-NETWORK PHARMACY, ENGAGING IN A PRACTICE THAT ATTEMPTS TO LIMIT THE DISTRIBUTION OF PRESCRIPTION DRUG TO CERTAIN PHARMACIES, AND INTERFERING WITH THE PATIENT'S RIGHT TO CHOOSE THE PATIENT'S PHARMACY OR PROVIDER OF CHOICE; TO EXEMPT FROM THESE PROHIBITIONS FACILITIES THAT ARE LICENSED TO FILL PRESCRIPTIONS SOLELY FOR EMPLOYEES OF A PLAN SPONSOR OR EMPLOYER; TO CREATE NEW SECTION 73-21-162, MISSISSIPPI CODE OF 1972, TO PROHIBIT PHARMACY BENEFIT MANAGERS AND PHARMACY BENEFIT MANAGER AFFILIATES FROM PENALIZING OR RETALIATING AGAINST A PHARMACIST, PHARMACY OR PHARMACY EMPLOYEE FOR EXERCISING ANY RIGHTS UNDER THIS ACT, INITIATING ANY JUDICIAL OR REGULATORY ACTIONS, OR APPEARING BEFORE ANY GOVERNMENTAL AGENCY, LEGISLATIVE MEMBER OR BODY OR ANY JUDICIAL AUTHORITY; TO AMEND SECTION 73-21-163, MISSISSIPPI CODE OF 1972, TO AUTHORIZE THE BOARD OF PHARMACY, FOR THE PURPOSES OF CONDUCTING INVESTIGATIONS, TO CONDUCT EXAMINATIONS OF PHARMACY BENEFIT MANAGERS AND TO ISSUE SUBPOENAS TO OBTAIN DOCUMENTS OR RECORDS THAT IT DEEMS RELEVANT TO THE INVESTIGATION; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB126",
+  "title": "TANF benefits; remove certain restrictions and penalties for applicants and recipients.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Public Health and Human Services"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb126"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Public Health and Human Services",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Johnson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Johnson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0126IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0126IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0100-0199/HB0126IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Johnson.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0126.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO AMEND SECTION 43-17-5, MISSISSIPPI CODE OF 1972, TO INCREASE THE MAXIMUM INCOME AND RESOURCES LIMITS FOR ELIGIBILITY FOR TANF BENEFITS; TO DELETE THE FAMILY CAP ON THE RECEIPT OF TANF BENEFITS; TO DELETE THE MANDATORY UP-FRONT JOB SEARCH FOR TANF APPLICANTS; TO DELETE THE REQUIREMENT TO BE IN COMPLIANCE WITH THE DRUG TESTING AND SUBSTANCE USE DISORDER TREATMENT REQUIREMENTS IN ORDER TO RECEIVE TANF BENEFITS; TO REMOVE THE FULL FAMILY SANCTION FOR REFUSAL OF AN ADULT OR CARETAKER RELATIVE TO PARTICIPATE IN ALLOWABLE WORK ACTIVITY AND HAVE THE SANCTION APPLY ONLY TO THAT PERSON; TO DELETE THE SANCTION FOR PERMANENT DISQUALIFICATION FOR TANF BENEFITS; TO PROVIDE THAT THE WORK REQUIREMENTS FOR TANF RECIPIENTS SHALL NOT APPLY TO THOSE RECIPIENTS WHO RESIDE IN AREAS THAT HAVE AN UNEMPLOYMENT RATE OR DO NOT HAVE A SUFFICIENT NUMBER OF JOBS TO PROVIDE EMPLOYMENT, AND SHALL NOT APPLY TO ANY TANF RECIPIENTS DURING A FORMAL STATE OR FEDERAL DECLARATION OF A NATURAL DISASTER OR STATE OF EMERGENCY; TO AMEND SECTION 43-12-35, MISSISSIPPI CODE OF 1972, TO CONFORM THE SANCTION PROVISIONS TO THOSE IN THE PRECEDING SECTION; TO REPEAL SECTION 43-12-27, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR A FAMILY CAP ON THE RECEIPT OF TANF BENEFITS; TO REPEAL SECTION 43-17-6, MISSISSIPPI CODE OF 1972, WHICH REQUIRES APPLICANTS FOR AND RECIPIENTS OF TANF BENEFITS TO BE SCREENED AND TESTED FOR CERTAIN DRUGS AND RECEIVE TREATMENT FOR SUBSTANCE USE DISORDERS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

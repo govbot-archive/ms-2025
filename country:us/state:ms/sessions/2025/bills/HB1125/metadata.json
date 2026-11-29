@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1125",
+  "title": "Pharmacy services; prohibit insurers and PBMs from requiring persons to obtain exclusively through pharmacies that they own.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "State Affairs"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1125"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To State Affairs",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Newman",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Newman\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1100-1199/HB1125IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1125IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1100-1199/HB1125IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Newman.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1125.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO PROHIBIT HEALTH INSURERS AND PHARMACY BENEFIT MANAGERS FROM REQUIRING COVERED INDIVIDUALS TO PURCHASE OR OTHERWISE OBTAIN PHARMACY SERVICES EXCLUSIVELY THROUGH A PHARMACY IN WHICH THE HEALTH INSURER OR PHARMACY BENEFITS MANAGER HAS AN OWNERSHIP INTEREST; TO PROHIBIT HEALTH INSURERS AND PHARMACY BENEFIT MANAGERS FROM OFFERING OR IMPLEMENTING HEALTH BENEFIT PLAN DESIGNS THAT INCREASE PLAN OR PATIENT COSTS FOR PHARMACY SERVICES IF THE COVERED INDIVIDUAL CHOOSES NOT TO USE A PHARMACY IN WHICH THE HEALTH INSURER OR PHARMACY BENEFITS MANAGER HAS AN OWNERSHIP INTEREST FOR THOSE PHARMACY SERVICES; TO PROHIBIT HEALTH INSURERS AND PHARMACY BENEFIT MANAGERS FROM REIMBURSING A PHARMACY OR PHARMACIST FOR COVERED PHARMACY SERVICES AN AMOUNT LESS THAN THE AMOUNT THAT THE HEALTH INSURER OR PHARMACY BENEFITS MANAGER REIMBURSES A PHARMACY IN WHICH THE HEALTH INSURER OR PHARMACY BENEFITS MANAGER HAS AN OWNERSHIP INTEREST FOR PROVIDING THE SAME COVERED SERVICES; TO PROHIBIT HEALTH INSURERS AND PHARMACY BENEFIT MANAGERS FROM DENYING A PHARMACY THE OPPORTUNITY TO PARTICIPATE IN ANY PHARMACY NETWORK AT PREFERRED PARTICIPATION STATUS IF THE PHARMACY IS WILLING TO ACCEPT THE TERMS AND CONDITIONS THAT THE HEALTH INSURER OR PHARMACY BENEFIT MANAGER HAS ESTABLISHED FOR OTHER PHARMACIES AS A CONDITION OF PREFERRED NETWORK PARTICIPATION STATUS; TO BRING FORWARD SECTION 83-9-6, MISSISSIPPI CODE OF 1972, WHICH PROVIDES FOR FREEDOM OF CHOICE FOR PHARMACY SERVICES, FOR THE PURPOSE OF POSSIBLE AMENDMENT; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

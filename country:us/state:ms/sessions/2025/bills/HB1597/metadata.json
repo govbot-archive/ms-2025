@@ -1,0 +1,124 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1597",
+  "title": "Medicaid; seek federal waiver for plan to allow Medicaid coverage for persons described in the federal Affordable Care Act.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Medicaid"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb1597"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Medicaid;Appropriations A",
+      "date": "2025-01-20T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Clark\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nelson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nelson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hale",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hale\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1597IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1597IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1500-1599/HB1597IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Clark.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Nelson.xml",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hale.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB1597.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO DIRECT THE DIVISION OF MEDICAID TO ENTER INTO NEGOTIATIONS WITH THE FEDERAL GOVERNMENT TO OBTAIN A WAIVER OF APPLICABLE PROVISIONS OF THE MEDICAID LAWS AND REGULATIONS TO CREATE A PLAN TO ALLOW MEDICAID COVERAGE IN MISSISSIPPI FOR INDIVIDUALS DESCRIBED IN THE FEDERAL AFFORDABLE CARE ACT, TO BE KNOWN AS HEALTHY MISSISSIPPI WORKS (HMW); TO SPECIFY THE PROVISIONS THAT THE DIVISION SHALL SEEK TO HAVE INCLUDED IN THE WAIVER PLAN, WHICH INCLUDE THE COVERAGE GROUP, COPAYMENTS FOR NONEMERGENCY USE OF THE EMERGENCY ROOM, BENEFIT PACKAGES, FUNDING OF THE PLAN, ENROLLMENT, AND THE TIMING FOR APPROVAL OF THE WAIVER; TO PROVIDE THAT THE COVERAGE GROUP FOR ELIGIBILITY UNDER HMW SHALL BE INDIVIDUALS WHO ARE 19 THROUGH 64 YEARS OF AGE WHOSE INCOME IS NOT MORE THAN 138% OF THE FEDERAL POVERTY LEVEL; TO PROVIDE THAT INDIVIDUALS IN THE COVERAGE GROUP MUST BE EMPLOYED FOR AT LEAST 80 HOURS PER MONTH OR BE ENROLLED AS A FULL-TIME STUDENT OR IN A WORKFORCE TRAINING PROGRAM; TO PROVIDE THAT THE COVERAGE GROUP SHALL NOT INCLUDE INDIVIDUALS WHO ARE OFFERED HEALTH INSURANCE THAT IS PROVIDED BY THEIR EMPLOYERS; TO PROVIDE THAT THE COVERAGE GROUP SHALL NOT INCLUDE NON-UNITED STATES CITIZENS WHO ARE INELIGIBLE FOR MEDICAID BENEFITS; TO PROVIDE THAT ALL INDIVIDUALS IN THE COVERAGE GROUP SHALL BE ENROLLED IN AND THEIR SERVICES SHALL BE PROVIDED BY THE MANAGED CARE ORGANIZATIONS (MCOS), COORDINATED CARE ORGANIZATIONS (CCOS) PROVIDER-SPONSORED HEALTH PLANS (PSHPS) AND OTHER SUCH ORGANIZATIONS PAID FOR SERVICES TO THE MEDICAID POPULATION ON A CAPITATED BASIS BY THE DIVISION; TO PROVIDE THAT ALL INDIVIDUALS IN THE COVERAGE GROUP ENROLLED UNDER HMW MUST PAY A COPAYMENT FOR NONEMERGENCY USE OF THE EMERGENCY ROOM, WHICH COPAYMENT WILL BE WAIVED UNDER CERTAIN CIRCUMSTANCES; TO PROVIDE THAT INDIVIDUALS IN THE COVERAGE GROUP ENROLLED UNDER HMW WHO ARE 19 OR 20 YEARS OF AGE WILL RECEIVE ALL EPSDT BENEFITS TO WHICH THEY MAY BE ENTITLED UNDER FEDERAL LAW AND REGULATION; TO PROVIDE THAT INDIVIDUALS ENROLLED UNDER HMW WHO ARE 21 THROUGH 64 YEARS OF AGE WILL HAVE ACCESS TO THE STATE PLAN BENEFIT PACKAGE FOR ADULTS ELIGIBLE UNDER THE FEDERAL AFFORDABLE CARE ACT; TO PROVIDE THAT THE MCOS, CCOS, PSHPS AND OTHER SUCH ORGANIZATIONS SHALL PROVIDE THE FOLLOWING SERVICES TO ASSIST INDIVIDUALS ENROLLED UNDER HMW WITH RESOURCES TO ENHANCE THEIR WORKFORCE OPPORTUNITIES; WORKFORCE TRAINING AND SKILLS-BUILDING TO ASSIST THE INDIVIDUAL WITH FINDING A JOB OR ADVANCING THEIR CAREER, AND FINANCIAL LITERACY MATERIALS TO PROMOTE WISE FINANCIAL DECISION-MAKING; TO PROVIDE THAT IF THE FEDERAL MATCHING FUND PROPORTION FOR MEDICAL SERVICES PROVIDED TO THE HMW POPULATION EVER FALLS BELOW 90%, THE WAIVER FOR HMW SHALL BE DISCONTINUED TO COINCIDE WITH THE EFFECTIVE DATE OF SUCH A DECREASE IN THE FEDERAL MATCHING FUND PROPORTION; TO PROVIDE THAT THE STATE MATCHING FUNDS FOR HMW SHALL INCLUDE CONTRIBUTIONS FROM HOSPITALS THAT ARE GENERATED THROUGH AN ASSESSMENT ON HOSPITALS AND CONTRIBUTIONS FROM MCOS, CCOS, PSHPS AND OTHER SUCH ORGANIZATIONS IN THE FORM OF AN ASSESSMENT AS PROVIDED IN THIS ACT; TO PROVIDE IF THE WAIVER AS DESCRIBED IN THIS ACT IS NOT SUBSTANTIALLY APPROVED BEFORE SEPTEMBER 30, 2024, OR IF THE WAIVER IS APPROVED BUT IS SUBSEQUENTLY TERMINATED, THEN THE DIVISION SHALL ALLOW FOR MEDICAID COVERAGE IN MISSISSIPPI FOR INDIVIDUALS DESCRIBED IN THE FEDERAL AFFORDABLE CARE ACT, TO BE KNOWN AS THE HEALTHY MISSISSIPPI WORKS (HMW) CATEGORY OF ELIGIBILITY, AND SHALL MOVE WITH ALL DELIBERATE SPEED TO SUBMIT THE REQUIRED STATE PLAN AMENDMENTS TO EFFECTUATE MEDICAID COVERAGE FOR THOSE INDIVIDUALS; TO PROVIDE THAT THE COVERAGE GROUP, DELIVERY SYSTEMS, BENEFIT PACKAGES AND FUNDING OF THE HMW CATEGORY OF ELIGIBILITY WILL BE SUBSTANTIALLY THE SAME AS THOSE IN THE WAIVER PLAN; TO PROVIDE FOR THE LEVY OF AN ASSESSMENT UPON EACH MANAGED CARE ORGANIZATION, COORDINATED CARE ORGANIZATION, PROVIDER SPONSORED HEALTH PLAN OR OTHER ORGANIZATION PAID FOR SERVICES ON A CAPITATED BASIS BY THE DIVISION, IN THE AMOUNT OF FOUR PERCENT ON THE TOTAL PAID CAPITATION, EXCLUDING ANY SUCH PAID AMOUNT THAT IS ATTRIBUTABLE TO SUPPLEMENTAL PAYMENTS; TO AMEND SECTION 43-13-115, MISSISSIPPI CODE OF 1972, TO CONFORM TO THE PRECEDING PROVISIONS; TO PROVIDE THAT ALL OF THE PROVISIONS OF THIS ACT SHALL STAND REPEALED ON JANUARY 31, 2030; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:32Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB342",
+  "title": "Mississippi Benefit Corporation Act; create.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Business and Commerce"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb342"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Business and Commerce;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Paden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Paden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0300-0399/HB0342IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0342IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0300-0399/HB0342IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Paden.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0342.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO CREATE THE \"MISSISSIPPI BENEFIT CORPORATION ACT\"; TO PROVIDE THAT A CORPORATION SUBJECT TO THE MISSISSIPPI BENEFIT CORPORATION ACT MAY BE SIMULTANEOUSLY SUBJECT TO THE MISSISSIPPI BUSINESS CORPORATION ACT AND THE MISSISSIPPI PROFESSIONAL CORPORATION ACT; TO PROVIDE CERTAIN DEFINITIONS; TO REQUIRE A BENEFIT CORPORATION TO BE INCORPORATED IN ACCORDANCE WITH THE MISSISSIPPI BUSINESS CORPORATION ACT; TO PROVIDE THAT A BUSINESS CORPORATION MAY ELECT TO BECOME A BENEFIT CORPORATION; TO PROVIDE THAT A BENEFIT CORPORATION MAY TERMINATE ITS BENEFIT CORPORATION STATUS; TO REQUIRE A BENEFIT CORPORATION TO HAVE A PURPOSE OF CREATING GENERAL PUBLIC BENEFIT; TO SPECIFY THE STANDARD OF CONDUCT FOR BENEFIT CORPORATION DIRECTORS; TO AUTHORIZE THE BOARD OF DIRECTORS OF A BENEFIT CORPORATION TO DESIGNATE A BENEFIT DIRECTOR; TO SPECIFY THE STANDARD OF CONDUCT FOR OFFICERS; TO AUTHORIZE A BENEFIT CORPORATION TO DESIGNATE A BENEFIT OFFICER; TO LIMIT THE LIABILITY OF BENEFIT CORPORATIONS FOR CERTAIN ACTIONS REGARDING ITS FAILURE TO PURSUE GENERAL PUBLIC BENEFIT; TO REQUIRE A BENEFIT CORPORATION TO PREPARE AN ANNUAL BENEFIT REPORT; TO REQUIRE A BENEFIT CORPORATION TO SEND ITS BENEFIT REPORT TO SHAREHOLDERS AND MAKE IT AVAILABLE ON ITS WEBSITE OR PROVIDE COPIES UPON REQUEST; TO BRING FORWARD SECTIONS 79-4-2.01, 79-4-2.02, 79-4-2.03, 79-4-2.04, 79-4-2.05, 79-4-2.06, 79-4-2.07, 79-4-3.01, 79-4-7.40, 79-4-7.48, 79-4-8.08, 79-4-8.09, 79-4-8.30, 79-4-8.41, 79-4-8.42 AND 79-10-19, MISSISSIPPI CODE OF 1972, FOR PURPOSES OF POSSIBLE AMENDMENT; TO AMEND SECTION 79-4-11.04, MISSISSIPPI CODE OF 1972, TO MAKE CERTAIN TECHNICAL AMENDMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}

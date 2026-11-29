@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB408",
+  "title": "\"Mississippi Delta Medical Apprenticeship Program\" (MS DMAP); establish to provide career pathways for students in the Delta.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations A",
+    "Education"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ms-2025-hb408"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred To Education;Appropriations A",
+      "date": "2025-01-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    },
+    {
+      "description": "Died In Committee",
+      "date": "2025-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:47:33Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hines",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hines\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Current version",
+      "links": [
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/html/HB/0400-0499/HB0408IN.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0408IN.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0400-0499/HB0408IN.pdf",
+      "note": ""
+    },
+    {
+      "url": "http://billstatus.ls.state.ms.us/2025/pdf/House_authors/Hines.xml",
+      "note": ""
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/2025/pdf/history/HB/HB0408.xml",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "summary": "AN ACT TO REQUIRE THE STATE BOARD OF EDUCATION, IN CONJUNCTION WITH THE BOARD OF MEDICAL LICENSURE, THE STATE BOARD OF NURSING AND THE MISSISSIPPI HOSPITAL ASSOCIATION, TO ESTABLISH AND IMPLEMENT A PROGRAM KNOWN AS THE \"DELTA MEDICAL APPRENTICESHIP PROGRAM\" (MS DMAP) FOR PUBLIC SCHOOL STUDENTS ENROLLED IN GRADES 9 THROUGH 12 IN SCHOOLS SITUATED IN COUNTIES OF THE MISSISSIPPI DELTA; TO PROVIDE THAT THE PURPOSE OF THE APPRENTICESHIP PROGRAM WILL BE TO PROVIDE CAREER PATHWAYS INTO THE HEALTH CARE AND MEDICAL PROFESSION; TO REQUIRE THE APPRENTICESHIP PROGRAM TO BE CONDUCTED IN CONJUNCTION WITH HEALTH CARE AND MEDICAL FACILITIES IN THOSE DELTA COUNTIES EXPERIENCING CRITICAL SHORTAGES IN HEALTH CARE PROFESSIONAL; TO PRESCRIBE THE ELIGIBILITY REQUIREMENTS FOR PARTICIPATION IN THE APPRENTICESHIP PROGRAM; TO PRESCRIBE THE COMPONENTS TO BE INCLUDED IN THE APPRENTICESHIP PROGRAM; TO REQUIRE THE APPRENTICESHIP PROGRAM TO PROVIDE ACADEMIC AND PRACTICAL APPLICATION INSTRUCTION DURING THE COURSE OF THE PROGRAM; TO REQUIRE PARTICIPATING STUDENTS TO COMPLETE CERTAIN TASKS AND RESEARCH PROJECTS; TO LIMIT PARTICIPATION IN THE APPRENTICESHIP PROGRAM TO MISSISSIPPI RESIDENTS IN GRADES 9 THROUGH 12 WHO ATTEND A PUBLIC SCHOOL; TO REQUIRE ELIGIBLE PERSONS TO SUBMIT AN APPLICATION FOR PARTICIPATION TO THE STATE DEPARTMENT OF EDUCATION; TO REQUIRE THE DEPARTMENT TO MAKE THE APPLICATIONS AVAILABLE TO ALL SCHOOL DISTRICTS BY A CERTAIN DATE AND TO ESTABLISH THE DEADLINE FOR ACCEPTANCE OF APPLICATIONS; TO PROVIDE AN INCENTIVE IN THE FORM OF A STIPEND FOR STUDENTS PARTICIPATING IN THE APPRENTICESHIP PROGRAM; TO ESTABLISH THE MISSISSIPPI DELTA MEDICAL APPRENTICESHIP PROGRAM TRUST FUND IN THE STATE TREASURY TO PROVIDE SUPPORT TO LOCAL SCHOOL DISTRICTS AND THE BOARD OF MEDICAL LICENSURE FOR START-UP COSTS AND COSTS ASSOCIATED WITH IMPLEMENTING AND OPERATING THE APPRENTICESHIP PROGRAM; TO AMEND SECTION 37-71-7, MISSISSIPPI CODE OF 1972, TO MAKE A MINOR NONSUBSTANTIVE CHANGE; TO BRING FORWARD SECTIONS 37-71-9 and 31-71-11, MISSISSIPPI CODE OF 1972, FOR PURPOSES OF POSSIBLE AMENDMENTS; AND FOR RELATED PURPOSES."
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ms/government",
+    "name": "Mississippi",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ms"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:47:33Z"
+  }
+}
