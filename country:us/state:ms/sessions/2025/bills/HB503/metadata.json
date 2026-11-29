@@ -107,6 +107,7 @@
     "division_id": "ocd-division/country:us/state:ms"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-29T16:47:33Z"
+    "logs_latest_update": "2026-11-29T16:47:33Z",
+    "text_extraction_latest_update": "2026-11-29T17:23:52.130852Z"
   }
 }
